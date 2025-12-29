@@ -421,11 +421,12 @@ class Registration extends Component
                 // Send email to user
                 // dispatch(new SendVisitorQrJob($visitorVisitorQr));
                 // End of send email to user
+                // dd($activities);
                 foreach ($activities as $activityId) {
                     VisitorActivity::create([
                         'visitor_id'     => $visitor->id,        // Diambil dari variabel $visitor di atas
                         'visitor_qr_id'  => $visitorVisitorQr->id, // Diambil dari hasil create barusan
-                        'activity_id'    => $activityId,         // Diambil dari loop activities
+                        'activities_id'    => $activityId,         // Diambil dari loop activities
                     ]);
                 }
             }
