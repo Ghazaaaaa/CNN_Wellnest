@@ -8,6 +8,8 @@ use App\Models\VisitorOrderDetail;
 use App\Models\VisitorOrderStatus;
 use App\Models\VisitorProduct;
 use App\Models\VisitorVisitorQr;
+use App\Models\Activity;
+use App\Models\VisitorActivity;
 use App\Services\VisitorService;
 use Database\Seeders\VisitorQr;
 use DB;
@@ -408,6 +410,7 @@ class Registration extends Component
                 throw new Exception('Not enough available QR codes to assign.');
             }
 
+            $activities = Activity::pluck('id');
             foreach ($visitorOrder->visitorOrderDetails as $index => $detail) {
                 $visitorVisitorQr = VisitorVisitorQr::with(['visitor', 'visitorOrderDetail.visitorProduct', 'visitorQr', 'visitorOrder'])->create([
                     'visitor_id' => $visitorOrder->visitor->id,
@@ -418,6 +421,13 @@ class Registration extends Component
                 // Send email to user
                 // dispatch(new SendVisitorQrJob($visitorVisitorQr));
                 // End of send email to user
+                foreach ($activities as $activityId) {
+                    VisitorActivity::create([
+                        'visitor_id'     => $visitor->id,        // Diambil dari variabel $visitor di atas
+                        'visitor_qr_id'  => $visitorVisitorQr->id, // Diambil dari hasil create barusan
+                        'activity_id'    => $activityId,         // Diambil dari loop activities
+                    ]);
+                }
             }
             // End of QR Code to this user
             DB::commit();

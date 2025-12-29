@@ -9,6 +9,7 @@ use App\Http\Controllers\TwoFactorController;
 use App\Http\Livewire\Exhibitor\ExhibitorNavigation;
 use App\Http\Livewire\Exhibitor\OrderNavigation;
 use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Facades\Auth;
 
 /*
 |--------------------------------------------------------------------------
@@ -70,9 +71,10 @@ Route::middleware(['auth', 'verified', 'role_or_permission:admin|event-team|busi
     Route::get('/admin/dashboard/visitor', [\App\Http\Controllers\Admin\VisitorController::class, 'index'])->name('admin.visitor.index');
     Route::get('/admin/dashboard/scanner', [\App\Http\Controllers\Admin\ScannerController::class, 'index'])->name('admin.dashboard.scanner');
 });
-Route::get('visitor-registration', function () {
-    return redirect()->route('event-closed');
-})->name('visitor.index');
+Route::get('visitor-registration', [\App\Http\Controllers\Visitor\RegistrationController::class, 'index'])->name('visitor.index');
+// Route::get('visitor-registration', function () {
+//     return redirect()->route('event-closed');
+// })->name('visitor.index');
 Route::get(
     'visitor-registration-ots',
     function () {

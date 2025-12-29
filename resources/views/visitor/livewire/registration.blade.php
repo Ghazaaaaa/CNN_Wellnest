@@ -288,6 +288,10 @@
                     @endif
                     <h2 class="text-body text-uppercase fw-6 mb-3">Select Tickets :</h2>
                     <div class="d-flex flex-column gap-3">
+                        @php
+                            dump(DB::getQueryLog());
+                            dd($tickets);
+                        @endphp
                         @foreach ($tickets as $ticket)
                             @if (!in_array($ticket->id, $visitorTicketIds))
                                 <label class="ticket-card d-flex justify-content-between align-items-center">
