@@ -1,111 +1,106 @@
-<header>
-    <div class="header-area header-style-one">
-        <div class="container">
-            <div class="row">
-                <div class="col-xl-2 col-lg-12 col-md-12 col-sm-12 col-xs-12 d-xl-flex align-items-center">
-                    <div class="logo d-flex align-items-center justify-content-between">
-                        <a href={{route('home')}}>
-                            <img src={{asset('images/logo_hei_min_crop.png')}} alt="logo" style="max-height: 100px">
-                        </a>
-                        <div class="mobile-menu d-flex ">
-                            <a href="javascript:void(0)" class="hamburger d-block d-xl-none">
-                                <span class="h-top"></span>
-                                <span class="h-middle"></span>
-                                <span class="h-bottom"></span>
-                            </a>
+<!-- ================= HEADER DALAM WRAPPER PUTIH ================= -->
+<div class="content-wrapper mx-auto position-relative" 
+     style="background-color: #fff; max-width: 700px; min-height: 100vh; overflow: hidden;">
 
-                        </div>
-                    </div>
-                </div>
+  <!-- Header -->
+  <header class="bg-white shadow-sm sticky-top" style="z-index: 100;">
+    <nav class="navbar navbar-light container d-flex justify-content-between align-items-center">
+      <!-- Logo -->
+      <a class="navbar-brand d-flex align-items-center" href="{{ route('home') }}">
+        <img src="{{ asset('images/wellnest-logo.png') }}" alt="Logo" style="max-height: 70px;">
+      </a>
 
-                <div class="col-xl-8 col-lg-8 col-md-8 col-sm-6 col-xs-6">
+      <!-- Burger Icon -->
+      <button class="navbar-toggler border-0" type="button" id="sidebarToggle">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </nav>
+  </header>
 
-                    <nav class="main-nav">
-                        <div class="inner-logo d-xl-none">
-                            <a href={{route('home')}}><img src={{asset('images/logo-v2.png')}} width="70%" alt=""></a>
-                        </div>
-                        <ul>
-                            </li>
-                            <li><a href={{route('home')}}>Home <span>01</span></a></li>
-                            <li><a href={{route('about')}}>About <span>01</span></a></li>
-                            <li><a href={{route('event')}}>Events <span>01</span></a></li>
-                            <!--<li><a href={{route('speaker')}}>Speakers <span>01</span></a></li>-->
-                            <!--<li><a href={{route('klinik-halal')}}>Halal Clinic <span>01</span></a></li>-->
-                            <li><a href={{route('contact')}}>Contact <span>01</span></a></li>
-                            <li>
-                                <div class="mb-3">
-                                    <a class="primary-btn-fill" style="padding-block: 10px; padding-inline:15px" href={{route('exhibitor.login')}}>EXHIBITOR</a>
-                                </div>
-                            </li>
+  <!-- Sidebar (✅ overlay di atas konten) -->
+  <div id="sidebarMenu" 
+      class="position-absolute top-0 start-0 bg-white shadow-lg vh-100 p-4"
+      style="
+        width: 250px; 
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+        z-index: 300; /* di atas overlay dan konten */
+        display: none;
+      ">
+    
+    <!-- Tombol close -->
+    <button type="button" 
+            class="btn-close position-absolute top-0 end-0 m-3" 
+            id="sidebarClose" 
+            aria-label="Close"></button>
 
-                            @role('admin')
-                            <li class= "my-1">
-                                <div>
-                                    <a class="primary-btn-fill" style="padding-block: 10px; padding-inline:15px;"  href={{route('admin.dashboard.orders')}}>ADMIN-ORDERS</a>
-                                </div>
-                            </li>                  
-                            <li class= "my-1">
-                                <div>
-                                    <a class="primary-btn-fill" style="padding-block: 10px; padding-inline:15px"  href={{route('admin.dashboard.booths')}}>ADMIN-BOOTHS</a>
-                                </div>
-                            </li>      
-                            <li class= "my-1">
-                                <div>
-                                    <a class="primary-btn-fill" style="padding-block: 10px; padding-inline:15px"  href={{route('admin.dashboard.customers')}}>ADMIN-EXHIBITOR-LIST</a>
-                                </div>
-                            </li>            
+    <!-- Menu List -->
+    <ul class="navbar-nav mt-5 text-start">
+      <li class="nav-item"><a class="nav-link fw-semibold" href="{{ route('home') }}">Home</a></li>
+      <li class="nav-item"><a class="nav-link fw-semibold" href="{{ route('about') }}">About</a></li>
+      <li class="nav-item"><a class="nav-link fw-semibold" href="{{ route('event') }}">Events</a></li>
+      <li class="nav-item"><a class="nav-link fw-semibold" href="{{ route('contact') }}">Contact</a></li>
+      <li class="nav-item mt-3">
+        <a class="btn text-white fw-semibold px-3 py-2 w-100" 
+          href="{{ route('exhibitor.login') }}" 
+          style="background-color: #1AA7A1; border-radius: 10px;">
+          Exhibitor
+        </a>
+      </li>
+    </ul>
+  </div>
 
-     
-                            @endrole
+  <!-- Overlay (✅ di bawah sidebar tapi di atas konten) -->
+  <div id="sidebarOverlay" 
+      class="position-absolute top-0 start-0 w-100 h-100"
+      style="
+        background: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(2px);
+        z-index: 200; 
+        display: none;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      ">
+  </div>
 
-                            @role('admin|business-team|event-team|scanner')
-                            <li class= "my-1">
-                                <div>
-                                    <a class="primary-btn-fill" style="padding-block: 10px; padding-inline:15px"  href={{route('admin.dashboard.scanner')}}>VISITOR-SCANNER</a>
-                                </div>
-                            </li>   
-                            <li class= "my-1">
-                                <div>
-                                    <a class="primary-btn-fill" style="padding-block: 10px; padding-inline:15px"  href={{route('admin.visitor.index')}}>ALL-VISITOR</a>
-                                </div>
-                            </li>            
-                            <li class= "my-1">
-                                <div>
-                                    <a class="primary-btn-fill" style="padding-block: 10px; padding-inline:15px"  href={{route('client.dashboard')}}>CLIENT-DASHBOARD</a>
-                                </div>
-                            </li>                
-                            @endrole
+  <!-- Konten Halaman -->
+  <main class="container py-5">
+    <h2>Contoh Konten Halaman</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, nihil!</p>
+  </main>
 
-                            @role('business-team|event-team')
-                            <li>
-                                <div class="mb-3">
-                                    <a class="primary-btn-fill" style="padding-block: 10px; padding-inline:15px" href={{route('admin.dashboard.orders')}}>ORDER-LIST</a>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="mb-3">
-                                    <a class="primary-btn-fill" style="padding-block: 10px; padding-inline:15px" href={{route('admin.dashboard.booths')}}>BOOTH-LIST</a>
-                                </div>
-                            </li>
-
-                            @endrole
-
-                            @if (Auth::user())
-                            <li>
-                                <form action={{route('logout')}} method="POST">
-                                    @csrf
-                                    <div class="mb-3">
-                                        <button type="submit" class="primary-btn-fill" style="padding-block: 10px; padding-inline:15px" href={{route('logout')}}>Logout</button>
-                                    </div>
-                                </form>
-                            </li>
-                            @endif
-                        </ul>
-                    </nav>
-                </div>
+</div>
 
 
-            </div>
-        </div>
-    </div>
-</header>
+<!-- ================= SCRIPT ================= -->
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const sidebar = document.getElementById("sidebarMenu");
+    const overlay = document.getElementById("sidebarOverlay");
+    const toggle = document.getElementById("sidebarToggle");
+    const close = document.getElementById("sidebarClose");
+
+    // Buka sidebar
+    toggle.addEventListener("click", () => {
+      sidebar.style.display = "block";
+      overlay.style.display = "block";
+      setTimeout(() => {
+        sidebar.style.transform = "translateX(0)";
+        overlay.style.opacity = "1";
+      }, 10);
+    });
+
+    // Tutup sidebar
+    const closeSidebar = () => {
+      sidebar.style.transform = "translateX(-100%)";
+      overlay.style.opacity = "0";
+      setTimeout(() => {
+        sidebar.style.display = "none";
+        overlay.style.display = "none";
+      }, 300);
+    };
+
+    close.addEventListener("click", closeSidebar);
+    overlay.addEventListener("click", closeSidebar);
+  });
+</script>
