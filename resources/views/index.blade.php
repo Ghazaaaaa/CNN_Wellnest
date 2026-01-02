@@ -54,108 +54,6 @@ Indonesia International Halal Festival
       @include('swiper-hero-two-slider')
     </div>
 
-    <!-- ================= Upcoming Event Section ================= -->
-    <section class="pt-4">
-      <div class="container">
-
-        <h4 class="fw-bold mb-3" style="color:#36AFB2;">
-          Upcoming Event
-        </h4>
-
-        <div class="row g-3">
-
-          @php
-            $events = [
-              ['title'=>'Brand Exhibition & Interactive Showcase','image'=>'event-1.png'],
-              ['title'=>'Content & Community Arena','image'=>'event-2.png'],
-              ['title'=>'Music & Performance Stage','image'=>'event-3.png'],
-              ['title'=>'Wellness Experience','image'=>'event-4.png'],
-              ['title'=>'Insight & Talks','image'=>'event-5.png'],
-              ['title'=>'Nutrition & Culinary','image'=>'event-6.png'],
-            ];
-          @endphp
-
-          {{-- GRID 2 KOLOM --}}
-          @foreach ($events as $event)
-            <div class="col-6">
-              <div class="position-relative rounded-4 overflow-hidden upcoming-card"
-                  style="
-                    height:150px;
-                    cursor:pointer;
-                    transition:transform .35s ease;
-                  ">
-
-                <!-- IMAGE -->
-                <img
-                  src="{{ asset('images/' . $event['image']) }}"
-                  alt="{{ $event['title'] }}"
-                  class="w-100 h-100 upcoming-img"
-                  style="
-                    object-fit:cover;
-                    transition:transform .5s ease;
-                  ">
-
-                <!-- OVERLAY -->
-                <div class="position-absolute top-0 start-0 w-100 h-100 d-flex
-                            align-items-center justify-content-center text-center px-2 upcoming-overlay"
-                    style="
-                      background:rgba(0,0,0,0.45);
-                      transition:background .35s ease;
-                    ">
-
-                  <span class="text-white fw-semibold small upcoming-text"
-                        style="
-                          transition:all .35s ease;
-                        ">
-                    {{ $event['title'] }}
-                  </span>
-
-                </div>
-              </div>
-            </div>
-          @endforeach
-
-          {{-- CARD TERAKHIR (TENGAH, TIDAK FULL WIDTH) --}}
-          <div class="col-12 d-flex justify-content-center">
-            <div class="col-6">
-              <div class="position-relative rounded-4 overflow-hidden upcoming-card"
-                  style="
-                    height:150px;
-                    cursor:pointer;
-                    transition:transform .35s ease;
-                  ">
-
-                <img
-                  src="{{ asset('images/event-7.png') }}"
-                  class="w-100 h-100 upcoming-img"
-                  style="
-                    object-fit:cover;
-                    transition:transform .5s ease;
-                  ">
-
-                <div class="position-absolute top-0 start-0 w-100 h-100 d-flex
-                            align-items-center justify-content-center text-center px-2 upcoming-overlay"
-                    style="
-                      background:rgba(0,0,0,0.45);
-                      transition:background .35s ease;
-                    ">
-
-                  <span class="text-white fw-semibold small upcoming-text"
-                        style="transition:all .35s ease;">
-                    Family & Creative Zone
-                  </span>
-
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-    <!-- ================= End Upcoming Event Section ================= -->
-
-
      <!-- ================= Activity Section ================= -->
     <section class="pt-4 pb-4">
       <div class="container">
@@ -167,29 +65,165 @@ Indonesia International Halal Festival
 
           @foreach ([
             [
-              'title'=>'Wellness Main Stage',
-              'image'=>'activity1.png',
-              'desc'=>'Panggung utama dengan fokus pada kesehatan, gaya hidup, dan edukasi publik. Menghadirkan talkshow, diskusi, dan sesi inspiratif bersama pakar.'
+              'title' => 'WELLNESS MAIN STAGE',
+              'image' => 'activity1.png',
+              'is_free' => true,
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+              'content' => [
+                'intro' => 'Panggung utama dengan fokus pada kesehatan, gaya hidup, dan edukasi publik. Menghadirkan rangkaian sesi inspiratif dan interaktif untuk seluruh pengunjung.',
+                'sections' => [
+                  [
+                    'heading' => 'Aktivitas mencakup:',
+                    'bullets' => [
+                      'Talkshow kesehatan & lifestyle',
+                      'Tips make-up & beauty wellness',
+                      'Color analysis session',
+                      'Talkshow finansial keluarga',
+                    ],
+                  ],
+                ],
+              ],
             ],
             [
-              'title'=>'Healthy Talkshow',
-              'image'=>'activity2.png',
-              'desc'=>'Talkshow interaktif seputar nutrisi, kesehatan mental, parenting sehat, dan gaya hidup aktif bersama dokter dan praktisi.'
+              'title' => 'HYROX WITH LIFE COACH',
+              'image' => 'activity2.png',
+              'is_free' => false,
+              'cta_label' => 'Buy Ticket',
+              'cta_url' => null, // kalau free bisa null
+              'content' => [
+                'intro' => 'HYROX with Life Coach adalah area aktivitas highenergy yang menghadirkan pengalaman functional fitness modern dengan pendampingan instruktur profesional dari Life Coach South Quarter. Program ini dirancang fun, inklusif, dan beginner-friendly, sekaligus menjadi magnet engagement dan content engine yang kuat melalui aktivitas fisik terkurasi dan community challenge.',
+                'sections' => [
+                  [
+                    'heading' => 'Why It Matters for Brands:',
+                    'bullets' => [
+                      'Menjangkau urban active consumers (20–40)',
+                      'High-visibility, high-engagement on-ground exposure',
+                      'Social-first activation yang mendorong UGC, Reels, dan TikTok',
+                    ],
+                  ],
+                  [
+                    'heading' => 'Brand Integration Opportunity:',
+                    'bullets' => [
+                      'Sports nutrition & supplements brands',
+                      'Wearable & fitness tech',
+                      'Hydration, recovery, active lifestyle brands',
+                    ],
+                  ],
+                ],
+              ],
             ],
             [
-              'title'=>'Fitness Challenge',
-              'image'=>'activity3.png',
-              'desc'=>'Tantangan kebugaran seru untuk menguji kekuatan dan stamina, cocok untuk pemula hingga atlet profesional.'
+              'title' => 'COLOR ANALYSIS BOOTH',
+              'image' => 'activity3.png',
+              'is_free' => true,
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+              'content' => [
+                'intro' => 'Color Analysis Booth menghadirkan pengalaman personalisasi yang menghubungkan estetika, kepercayaan diri, dan lifestyle wellness. Melalui analisis warna yang aplikatif, pengunjung mendapatkan insight tentang palet warna yang paling sesuai dengan karakter dan tampilan mereka—menciptakan momen “self-discovery” yang kuat dan relevan secara emosional.',
+                'sections' => [
+                  [
+                    'heading' => 'Why It Matters for Brands:',
+                    'bullets' => [
+                      'Menjangkau female & lifestyle-driven audience dengan high brand affinity',
+                      'Pengalaman high-touch & personal, meningkatkan perceived brand value',
+                      'Natural entry point untuk beauty, fashion, dan personal care brands',
+                    ],
+                  ],
+                  [
+                    'heading' => 'Brand Integration Opportunity:',
+                    'bullets' => [
+                      'Beauty & cosmetics',
+                      'Skincare & personal care',
+                      'Fashion & lifestyle brands',
+                    ],
+                  ],
+                ],
+              ],
             ],
             [
-              'title'=>'Family Activity',
-              'image'=>'activity4.png',
-              'desc'=>'Aktivitas menyenangkan dan edukatif untuk keluarga dan anak-anak dengan berbagai permainan interaktif.'
+              'title' => 'WELLNESS MASSAGE',
+              'image' => 'activity4.png',
+              'is_free' => true,
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+              'content' => [
+                'intro' => 'Wellness Massage adalah zona relaksasi dengan sesi singkat namun impactful, dirancang untuk membantu pengunjung meredakan stres dan memulihkan energi di tengah aktivitas festival. Pengalaman ini memperkuat positioning Wellnest Festival sebagai ruang yang tidak hanya aktif, tetapi juga mindful dan restorative.',
+                'sections' => [
+                  [
+                    'heading' => 'Why It Matters for Brands:',
+                    'bullets' => [
+                      'Menyasar audiens yang health-conscious & wellness-oriented',
+                      'Meningkatkan dwell time dan kualitas interaksi brand',
+                      'Relevan untuk brand yang ingin diasosiasikan dengan recovery & self-care',
+                    ],
+                  ],
+                  [
+                    'heading' => 'Brand Integration Opportunity:',
+                    'bullets' => [
+                      'Wellness & recovery products',
+                      'Herbal, aromatherapy, relaxation brands',
+                      'Health & lifestyle services',
+                    ],
+                  ],
+                ],
+              ],
             ],
             [
-              'title'=>'Lifestyle Experience',
-              'image'=>'activity5.png',
-              'desc'=>'Pengalaman gaya hidup sehat melalui pameran, konsultasi, dan demo produk wellness pilihan.'
+              'title' => 'PHOTO BOOTH',
+              'image' => 'activity5.png',
+              'is_free' => true,
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+              'content' => [
+                'intro' => 'Photo Booth menjadi titik konten paling viral dalam Wellnest Festival—menghadirkan visual branded yang aesthetic, fun, dan siap dibagikan. Dengan output instan untuk media sosial, zona ini berfungsi sebagai amplification engine yang memperluas jangkauan brand secara organik.',
+                'sections' => [
+                  [
+                    'heading' => 'Why It Matters for Brands:',
+                    'bullets' => [
+                      'Mendorong UGC secara masif di IG & TikTok',
+                      'High visibility dengan effort rendah bagi pengunjung',
+                      'Ideal untuk brand yang mengejar reach, impressions, dan social buzz',
+                    ],
+                  ],
+                  [
+                    'heading' => 'Brand Integration Opportunity:',
+                    'bullets' => [
+                      'FMCG & lifestyle brands',
+                      'Beauty, fashion, wellness products',
+                      'Campaign-driven or launch-focused brands',
+                    ],
+                  ],
+                ],
+              ],
+            ],
+            [
+              'title' => 'FREE MEDICAL CHECK UP',
+              'image' => 'activity6.png',
+              'is_free' => true,
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+              'content' => [
+                'intro' => 'Free Medical Check Up menghadirkan layanan pemeriksaan kesehatan dasar dan konsultasi singkat sebagai bentuk edukasi kesehatan preventif bagi pengunjung. Aktivasi ini memperkuat positioning Wellnest Festival sebagai platform wellness yang kredibel, berdampak, dan berorientasi pada kesehatan jangka panjang.',
+                'sections' => [
+                  [
+                    'heading' => 'Why It Matters for Brands:',
+                    'bullets' => [
+                      'Menjangkau audiens health-conscious & familyoriented',
+                      'Membangun trust, credibility, dan social impact perception',
+                      'Relevan untuk brand yang ingin diasosiasikan dengan edukasi dan kepedulian kesehatan',
+                    ],
+                  ],
+                  [
+                    'heading' => 'Brand Integration Opportunity:',
+                    'bullets' => [
+                      'Healthcare & pharmaceutical brands',
+                      'Health insurance & medical services',
+                      'Wellness diagnostics & preventive care brands',
+                    ],
+                  ],
+                ],
+              ],
             ],
           ] as $index => $item)
 
@@ -211,7 +245,7 @@ Indonesia International Halal Festival
               <!-- DESKRIPSI -->
               <p class="small mt-3 mb-1 activity-desc"
                 style="color:#36AFB2; text-align: justify;">
-                {{ $item['desc'] }}
+                {{ $item['content']['intro'] }}
               </p>
 
               <!-- SELENGKAPNYA (KANAN) -->
@@ -226,10 +260,21 @@ Indonesia International Halal Festival
                 </button>
               </div>
 
-              <button class="btn text-white fw-semibold py-2 mt-3 mx-auto d-block"
-                style="background:#5A55EA; border-radius:12px; width:75%;">
-                Free
-              </button>
+              @if(($item['is_free'] ?? true) === true)
+                <button type="button"
+                  class="btn text-white fw-semibold py-2 mt-3 mx-auto d-block"
+                  style="background:#5A55EA; border-radius:12px; width:75%;"
+                  data-bs-toggle="modal"
+                  data-bs-target="#activityModal{{ $index }}">
+                  Free
+                </button>
+              @else
+                <a href="{{ $item['cta_url'] ?? '#' }}"
+                  class="btn text-white fw-semibold py-2 mt-3 mx-auto d-block"
+                  style="background:#5A55EA; border-radius:12px; width:75%;">
+                  Buy Ticket
+                </a>
+              @endif
             </div>
           </div>
 
@@ -252,13 +297,26 @@ Indonesia International Halal Festival
                 </div>
 
                 <div class="modal-body">
-                  <img
-                    src="{{ asset('images/' . $item['image']) }}"
-                    class="img-fluid rounded-4 mb-3">
-                  <p style="line-height:1.8;">
-                    {{ $item['desc'] }}
+
+                  {{-- paragraf pembuka --}}
+                  <p class="mb-3" style="line-height:1.8; text-align:justify;">
+                    {{ $item['content']['intro'] }}
                   </p>
+
+                  {{-- section + bullets --}}
+                  @foreach($item['content']['sections'] as $sec)
+                    <p class="fw-semibold mb-2" style="color:#36AFB2;">
+                      {{ $sec['heading'] }}
+                    </p>
+
+                    <ul class="ps-3 mb-3" style="line-height:1.8;">
+                      @foreach($sec['bullets'] as $b)
+                        <li class="mb-1">{{ $b }}</li>
+                      @endforeach
+                    </ul>
+                  @endforeach
                 </div>
+
 
                 <div class="modal-footer border-0">
                   <button class="btn text-white px-4"
@@ -437,6 +495,28 @@ document.addEventListener("DOMContentLoaded", () => {
 .upcoming-card:hover .upcoming-text {
   transform: translateY(-4px);
 }
+
+.modal-body ul {
+  margin-bottom: 12px;
+}
+
+.modal-body li {
+  font-size: 14px;
+}
+
+.modal-body p {
+  font-size: 14px;
+}
+
+.modal-body ul {
+  list-style-type: disc !important;
+  padding-left: 20px !important;
+}
+
+.modal-body li {
+  display: list-item !important;
+}
+
 
 </style>
 

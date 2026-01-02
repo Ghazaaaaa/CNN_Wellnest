@@ -38,10 +38,10 @@
     class="nav nav-pills justify-content-center mb-4"
     role="tablist"
     style="
-      --bs-nav-pills-link-active-bg:#36AFB2;
+      --bs-nav-pills-link-active-bg:#FB953A;
       --bs-nav-pills-link-active-color:#fff;
-      --bs-nav-link-color:#36AFB2;
-      --bs-nav-link-hover-color:#36AFB2;
+      --bs-nav-link-color:#FB953A;
+      --bs-nav-link-hover-color:#FB953A;
     "
   >
     <li class="nav-item">
