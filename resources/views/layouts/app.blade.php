@@ -37,15 +37,11 @@
 
 
 <!-- 🧩 WRAPPER UTAMA -->
-<div class="page-wrapper min-vh-100 py-4" style="background-color: #282828ef;">
+<div class="page-wrapper min-vh-100 pb-4" style="background-color: #282828ef;">
 
     <!-- 🧱 BAGIAN PUTIH DI TENGAH -->
-    <div class="content-wrapper mx-auto py-4" 
-         style="background-color: #f0f0f0ff; max-width: 800px;">
-
-        {{-- ✅ HEADER SEKARANG DI DALAM WRAPPER --}}
-        @include('layouts.header')
-
+    <div class="content-wrapper mx-auto" 
+         style="background:#fff; max-width:700px; width:100%;">
         {{-- ✅ ISI HALAMAN --}}
         @yield('content')
 

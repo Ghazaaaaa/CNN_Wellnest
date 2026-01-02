@@ -1,123 +1,159 @@
-<!-- ===============  Blog area start =============== -->
-<div class="blog-style-two pt-110 position-relative overflow-hidden">
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <div class="container">
-        <div class="row">
-            <div class="section-head-style-two">
-                <h5>Venue</h5>
-                <h3>Layout <span>of Venue</span></h3>
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
 
-            </div>
+  <!-- Swiper -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  />
+
+  <title>Layout Venue</title>
+
+  <style>
+    /* ===== VENUE SWIPER FIX ===== */
+    .venueSwiper {
+      width: 100%;
+      height: auto;
+    }
+
+    .venueSwiper .swiper-wrapper {
+      height: auto;
+    }
+
+    .venueSwiper .swiper-slide {
+      height: auto !important;
+      text-align: center;
+      position: relative;
+      padding: 2px 0;
+    }
+
+    .venue-image-wrapper {
+      max-width: 70%;
+      margin: 0 auto;
+    }
+
+    .venue-image-wrapper img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+  </style>
+</head>
+
+<body style="overflow-x: hidden;">
+
+<div class="upcoming-event-section mt-4">
+  <div class="container">
+
+    <h4 class="fw-bold" style="color:#36AFB2; font-size:2rem;">
+      Layout Venue
+    </h4>
+
+    <!-- Swiper -->
+    <div class="swiper venueSwiper">
+      <div class="swiper-wrapper">
+
+        <!-- SLIDE 1 -->
+        <div class="swiper-slide d-flex align-items-center justify-content-center position-relative">
+
+          <div class="venue-image-wrapper">
+            <img
+              src="{{ asset('images/v2/vanue.png') }}"
+              alt="Venue Layout"
+              class="img-fluid rounded-4"
+            />
+          </div>
+
+          <!-- LABEL (tetap di bawah kiri) -->
+          <div class="position-absolute bottom-0 start-0 m-3" style="z-index:10;">
+            <span
+              class="px-4 py-2 fw-semibold text-white"
+              style="background:#36AFB2; border-radius:10px;"
+            >
+              VENUE
+            </span>
+          </div>
+
         </div>
 
-        <div class="row">
-            <div class="col-lg-12 position-relative">
-                <div class="blog-slider swiper">
-                    <div class="swiper-wrapper">
 
-                        <div class="swiper-slide">
-                            <div class="blog-card-md">
-                                <div class="blog-thumb">
-                                    <a href="blog-details.html"><img src={{asset('images/v2/1-14.png')}}
-                                            alt=""></a>
+        <!-- SLIDE 2 -->
+        <div class="swiper-slide">
 
-                                    <div class="blog-tags">
-                                        <a href="blog.html">Main Stage</a>
-                                    </div>
-                                </div>
-                                <div class="blog-content">
-                                    <!--<h4 class="blog-title"><a href="blog-details.html">Main Stage.</a>
-                                    </h4>
-                                    <div class="blog-bottom">
-                                        <div class="blog-date">
-                                        <p> <i class="bi bi-calendar2-week"></i> <span>02 Septembar, 2021</span></p>
-                                    </div>
-                                        <div class="readme-btn"><a href="blog-details.html">View Large</a></div>
-                                    </div>-->
-                                </div>
-                            </div>
-                        </div>
-                        <div class="swiper-slide">
-                            <div class="blog-card-md">
-                                <div class="blog-thumb">
-                                    <a href="blog-details.html"><img src={{asset('images/v2/1-16.png')}}
-                                            alt=""></a>
+          <div class="venue-image-wrapper">
+            <img
+              src="{{ asset('images/v2/vanue.png') }}"
+              alt="Exhibition Layout"
+              class="img-fluid rounded-4"
+            />
+          </div>
 
-                                    <div class="blog-tags">
-                                        <a href="blog.html">Venue</a>
-                                    </div>
-                                </div>
-                                <div class="blog-content">
-                                    <!--<h4 class="blog-title"><a href="blog-details.html">Venue.</a>
-                                    </h4>
-                                    <div class="blog-bottom">
-                                        <div class="blog-date">
-                                        <p> <i class="bi bi-calendar2-week"></i> <span>02 Septembar, 2021</span></p>
-                                    </div>
-                                        <div class="readme-btn"><a href="blog-details.html">View Large</a></div>
-                                    </div>-->
-                                </div>
-                            </div>
-                        </div>
-                        <div class="swiper-slide">
-                            <div class="blog-card-md">
-                                <div class="blog-thumb">
-                                    <a href="blog-details.html"><img src={{asset('images/v2/1-02.png')}}
-                                            alt=""></a>
+          <div class="position-absolute bottom-0 start-0 m-3" style="z-index:10;">
+            <span
+              class="px-4 py-2 fw-semibold text-white"
+              style="background:#36AFB2; border-radius:10px;"
+            >
+              EXHIBITION
+            </span>
+          </div>
 
-                                    <div class="blog-tags">
-                                        <a href="blog.html">Exhibition's Layout</a>
-                                    </div>
-                                </div>
-                                <div class="blog-content">
-                                    <!--<h4 class="blog-title"><a href="blog-details.html">Exhibition's Layout.</a>
-                                    </h4>
-                                    <div class="blog-bottom">
-                                        <div class="blog-date">
-                                        <p> <i class="bi bi-calendar2-week"></i> <span>02 Septembar, 2021</span></p>
-                                    </div>
-                                        <div class="readme-btn"><a href="blog-details.html">View Large</a></div>
-                                    </div>-->
-                                </div>
-                            </div>
-                        </div>
-                        <div class="swiper-slide">
-                            <div class="blog-card-md">
-                                <div class="blog-thumb">
-                                    <a href="blog-details.html"><img src={{asset('images/v2/1-08.png')}}
-                                            alt=""></a>
-
-                                    <div class="blog-tags">
-                                        <a href="blog.html">Booth's Layout</a>
-                                    </div>
-                                </div>
-                                <div class="blog-content">
-                                    <!--<h4 class="blog-title"><a href="blog-details.html">Exhibition's Layout.</a>
-                                    </h4>
-                                    <div class="blog-bottom">
-                                        <div class="blog-date">
-                                        <p> <i class="bi bi-calendar2-week"></i> <span>02 Septembar, 2021</span></p>
-                                    </div>
-                                        <div class="readme-btn"><a href="blog-details.html">View Large</a></div>
-                                    </div>-->
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
-                <div class="blog-arrows d-xl-block d-none">
-                    <div class="blog-prev swiper-arrow-prev" tabindex="0" role="button"
-                        aria-label="Previous slide"><i class="bi bi-chevron-left"></i></div>
-                    <div class="blog-next swiper-arrow-prev" tabindex="0" role="button" aria-label="Next slide">
-                        <i class="bi bi-chevron-right"></i>
-                    </div>
-                </div>
-
-
-            </div>
         </div>
+
+        <!-- SLIDE 3 -->
+        <div class="swiper-slide">
+
+          <div class="venue-image-wrapper">
+            <img
+              src="{{ asset('images/v2/vanue.png') }}"
+              alt="Stage Layout"
+              class="img-fluid rounded-4"
+            />
+          </div>
+
+          <div class="position-absolute bottom-0 start-0 m-3" style="z-index:10;">
+            <span
+              class="px-4 py-2 fw-semibold text-white"
+              style="background:#36AFB2; border-radius:10px;"
+            >
+              STAGE
+            </span>
+          </div>
+
+        </div>
+
+      </div>
     </div>
+
+  </div>
 </div>
-<!-- ===============  Blog area end =============== -->
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    new Swiper(".venueSwiper", {
+      slidesPerView: 1,
+      spaceBetween: 20,
+      loop: true,
+      centeredSlides: true,
+      autoHeight: true, // 🔥 KUNCI UTAMA
+      grabCursor: true,
+    });
+  });
+</script>
+
+</body>
+</html>
