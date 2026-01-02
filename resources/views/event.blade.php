@@ -6,7 +6,7 @@ Indonesia International Halal Festival
 
 @section('content')
 <!-- ===============  breadcrumb area start =============== -->
-<div class="breadcrumb-area">
+<!-- <div class="breadcrumb-area">
     <div class="container">
         <div class="row align-items-end">
             <div class="col-lg-12">
@@ -23,7 +23,7 @@ Indonesia International Halal Festival
             </div>
         </div>
     </div>
-</div>
+</div> -->
 <!-- ===============  breadcrumb area end =============== -->
 
 <!-- ===============  Event Area start  =============== -->
@@ -31,586 +31,112 @@ Indonesia International Halal Festival
     <div class="container position-relative pt-110">
         <div class="row">
             <div class="col-lg-12">
-                <div class="background-title text-style-one">
-                    <h2>Business</h2>
-                </div>
-                <div class="section-head">
-                    <h3>Popular Event</h3>
+                <div class="section-head text-start ms-3">
+                    <h3 class="text-white">Event</h3>
                 </div>
             </div>
         </div>
         <div class="row">
             <div class="col-lg-12">
-                <div class="event-category-buttons">
-                    <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link active" id="pills-tab1" data-bs-toggle="pill" data-bs-target="#pills-event1" type="button" role="tab" aria-controls="pills-event1" aria-selected="true">Exhibition <span>10</span></button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="pills-tab2" data-bs-toggle="pill" data-bs-target="#pills-event2" type="button" role="tab" aria-controls="pills-event2" aria-selected="false">Coaching Clinic <span>10</span></button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="pills-tab3" data-bs-toggle="pill" data-bs-target="#pills-event3" type="button" role="tab" aria-controls="pills-event3" aria-selected="false">Business Matching <span>10</span></button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="pills-tab4" data-bs-toggle="pill" data-bs-target="#pills-event4" type="button" role="tab" aria-controls="pills-event4" aria-selected="false">Talkshow & Kajian<span>10</span></button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="pills-tab5" data-bs-toggle="pill" data-bs-target="#pills-event5" type="button" role="tab" aria-controls="pills-event5" aria-selected="false">Entertainment <span>10</span></button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="pills-tab6" data-bs-toggle="pill" data-bs-target="#pills-event6" type="button" role="tab" aria-controls="pills-event6" aria-selected="false">Fashion Show <span>10</span></button>
-                        </li>
-                    </ul>
-                </div>
-            </div>
+              <div class="upcoming-event-section d-flex">
+                <div class="container px-3 px-md-5">
+                    <div class="d-flex flex-column align-items-center gap-4 mb-4">
+                    @foreach ([ 
+                        ['event-bg-1.png', 'Brand Exhibition & <br> Interactive Showcase', 'Jelajahi berbagai brand halal terkemuka dengan pameran interaktif yang menarik bagi pengunjung.'],
+                        ['event-bg-2.png', 'Wellness Experience', 'Temukan rahasia hidup sehat dan seimbang melalui sesi kesehatan yang dirancang khusus untuk Anda.'],
+                        ['event-bg-3.png', 'Family & Creative Zone', 'Area kreativitas yang menyenangkan untuk seluruh anggota keluarga dengan berbagai aktivitas seru.'],
+                        ['event-bg-4.png', 'Content & <br> Community Arena', 'Jelajahi berbagai brand halal terkemuka dengan pameran interaktif yang menarik bagi pengunjung.'],
+                        ['event-bg-5.png', 'Music & Performance Stage', 'Temukan rahasia hidup sehat dan seimbang melalui sesi kesehatan yang dirancang khusus untuk Anda.'],
+                        ['event-bg-6.png', 'Insight & Talks', 'Area kreativitas yang menyenangkan untuk seluruh anggota keluarga dengan berbagai aktivitas seru.'],
+                        ['event-bg-7.png', 'Nutrition & Culinary', 'Area kreativitas yang menyenangkan untuk seluruh anggota keluarga dengan berbagai aktivitas seru.'],                        ] as [$img, $title, $desc])
+                    
+                    <div class="event-hover-container w-100">
+                        <div class="card text-white border-0 rounded-5 shadow-lg position-relative w-100 overflow-hidden"
+                            style="
+                                height: 150px;
+                                background: url('{{ asset('images/event/' . $img) }}') center/cover no-repeat;
+                                cursor: pointer;
+                            ">
+                            
+                            <div class="overlay position-absolute top-0 start-0 w-100 h-100"
+                                style="background: rgba(0, 0, 0, 0.4);"></div>
 
-            <div class="col-lg-12">
-                <div class="all-event-cards">
-                    <div class="tab-content" id="pills-tabContent">
-                        <div class="tab-pane fade show active" id="pills-event1" role="tabpanel" aria-labelledby="pills-tab1">
-                            <div class="row">
-
-                                <div class="col-lg-4 col-md-6 wow fadeInUp animated" data-wow-delay="200ms" data-wow-duration="1500ms">
-                                    <div class="event-card-md">
-                                        <div class="event-thumb">
-                                            <img src={{asset('images/speaker/sp-pameran_booth_370_230.png')}} alt="">
-                                            <div class="event-lavel">
-                                                <i class="bi bi-diagram-3"></i> <span>Availability</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="event-content">
-                                            <div class="event-info">
-                                                <div class="event-date"><a href="#"> <i class="bi bi-calendar2-week"></i> June 20-22, 2025</a></div>
-                                                <div class="event-location"><a href="#"> <i class="bi bi-geo-alt"></i> Plenary Hall, JICC</a></div>
-                                            </div>
-                                            <!--<h5 class="event-title"><a href="event-details.html">Proactive transformation requires embrace of technology.</a></h5>-->
-
-                                            <div class="event-bottom">
-                                                <div class="event-readme">
-                                                    <a href={{route('visitor.index')}}>Book Now</a>
-                                                </div>
-
-                                                <div class="event-share-icons">
-                                                    <ul class="share-options">
-                                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                                                    </ul>
-                                                    <div class="share-btn"><i class="bi bi-share"></i></div>
-                                                </div>
-                                            </div>
-                                        </div>
-
-
-                                    </div>
-                                </div>
-
+                            <div class="position-relative z-2 d-flex align-items-center justify-content-center h-100">
+                                <h5 class="fw-bold text-center mb-0" style="color: #ffffff !important;">{!! $title !!}</h5>
                             </div>
                         </div>
-                        <div class="tab-pane fade" id="pills-event2" role="tabpanel" aria-labelledby="pills-tab2">
-                            <div class="row">
-                                <div class="col-lg-4 col-md-6 wow fadeInUp animated" data-wow-delay="200ms" data-wow-duration="1500ms">
-                                    <div class="event-card-md">
-                                        <div class="event-thumb">
-                                            <img src={{asset('images/speaker/sp-business_matching_370_230.png')}} alt="">
-                                            <div class="event-lavel">
-                                                <i class="bi bi-diagram-3"></i> <span>Availability</span>
-                                            </div>
-                                        </div>
 
-                                        <div class="event-content">
-                                            <div class="event-info">
-                                                <div class="event-date"><a href="#"> <i class="bi bi-calendar2-week"></i> June 20-22, 2025</a></div>
-                                                <div class="event-location"><a href="#"> <i class="bi bi-geo-alt"></i> Plenary Hall, JICC</a></div>
-                                            </div>
-                                            <!--<h5 class="event-title"><a href="event-details.html">Media companies need to better one then educate advertisers.</a></h5>-->
-
-                                            <div class="event-bottom">
-                                                <div class="event-readme">
-                                                    <a href={{route('visitor.index')}}>Book Now</a>
-                                                </div>
-
-                                                <div class="event-share-icons">
-                                                    <ul class="share-options">
-                                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                                                    </ul>
-                                                    <div class="share-btn"><i class="bi bi-share"></i></div>
-                                                </div>
-                                            </div>
-                                        </div>
-
-
-                                    </div>
-                                </div>
-
+                        <!-- <div class="description-collapse">
+                            <div class=" bg-white rounded-4 shadow-sm border-start border-info border-4">
+                                <p class="text-dark mb-0">{{ $desc }}</p>
                             </div>
-
-                        </div>
-                        <div class="tab-pane fade" id="pills-event3" role="tabpanel" aria-labelledby="pills-tab3">
-                            <div class="row">
-                                <div class="col-lg-4 col-md-6 wow fadeInUp animated" data-wow-delay="200ms" data-wow-duration="1500ms">
-                                    <div class="event-card-md">
-                                        <div class="event-thumb">
-                                            <img src={{asset('images/speaker/sp-business_matching_370_230.png')}} alt="">
-                                            <div class="event-lavel">
-                                                <i class="bi bi-diagram-3"></i> <span>Availability</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="event-content">
-                                            <div class="event-info">
-                                                <div class="event-date"><a href="#"> <i class="bi bi-calendar2-week"></i> June 20-22, 2025</a></div>
-                                                <div class="event-location"><a href="#"> <i class="bi bi-geo-alt"></i> Plenary Hall, JICC</a></div>
-                                            </div>
-                                            <!--<h5 class="event-title"><a href="event-details.html">Media companies need to better one then educate advertisers.</a></h5>-->
-
-                                            <div class="event-bottom">
-                                                <div class="event-readme">
-                                                    <a href={{route('visitor.index')}}>Book Now</a>
-                                                </div>
-
-                                                <div class="event-share-icons">
-                                                    <ul class="share-options">
-                                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                                                    </ul>
-                                                    <div class="share-btn"><i class="bi bi-share"></i></div>
-                                                </div>
-                                            </div>
-                                        </div>
-
-
-                                    </div>
-                                </div>
-
-                            </div>
-                        </div>
-                        <div class="tab-pane fade" id="pills-event4" role="tabpanel" aria-labelledby="pills-tab4">
-                            <div class="row">
-
-                                <div class="col-lg-4 col-md-6 wow fadeInUp animated" data-wow-delay="400ms" data-wow-duration="1500ms">
-                                    <div class="event-card-md">
-                                        <div class="event-thumb">
-                                            <img src={{asset('images/speaker/seminar_1.png')}} alt="">
-                                            <div class="event-lavel">
-                                                <i class="bi bi-diagram-3"></i> <span>Availability</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="event-content">
-                                            <div class="event-info">
-                                                <div class="event-date"><a href="#"> <i class="bi bi-calendar2-week"></i> June 20-22, 2025</a></div>
-                                                <div class="event-location"><a href="#"> <i class="bi bi-geo-alt"></i> Plenary Hall, JICC</a></div>
-                                            </div>
-                                            <!--<h5 class="event-title"><a href="event-details.html">Proactive transformation requires embrace of technology.</a></h5>-->
-
-                                            <div class="event-bottom">
-                                                <div class="event-readme">
-                                                    <a href={{route('visitor.index')}}>Book Now</a>
-                                                </div>
-
-                                                <div class="event-share-icons">
-                                                    <ul class="share-options">
-                                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                                                    </ul>
-                                                    <div class="share-btn"><i class="bi bi-share"></i></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="col-lg-4 col-md-6 wow fadeInUp animated" data-wow-delay="400ms" data-wow-duration="1500ms">
-                                    <div class="event-card-md">
-                                        <div class="event-thumb">
-                                            <img src={{asset('images/speaker/nasaruddin_umar_370_230.png')}} alt="">
-                                            <div class="event-lavel">
-                                                <i class="bi bi-diagram-3"></i> <span>NASARUDDIN UMAR</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="event-content">
-                                            <div class="event-info">
-                                                <div class="event-date"><a href="#"> <i class="bi bi-calendar2-week"></i> June 20-22, 2025</a></div>
-                                                <div class="event-location"><a href="#"> <i class="bi bi-geo-alt"></i> Plenary Hall, JICC</a></div>
-                                            </div>
-                                            <!--<h5 class="event-title"><a href="event-details.html">Proactive transformation requires embrace of technology.</a></h5>-->
-
-                                            <div class="event-bottom">
-                                                <div class="event-readme">
-                                                    <a href={{route('visitor.index')}}>Book Now</a>
-                                                </div>
-
-                                                <div class="event-share-icons">
-                                                    <ul class="share-options">
-                                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                                                    </ul>
-                                                    <div class="share-btn"><i class="bi bi-share"></i></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="col-lg-4 col-md-6 wow fadeInUp animated" data-wow-delay="400ms" data-wow-duration="1500ms">
-                                    <div class="event-card-md">
-                                        <div class="event-thumb">
-                                            <img src={{asset('images/speaker/hilman-fauzi-1_370_230.png')}} alt="">
-                                            <div class="event-lavel">
-                                                <i class="bi bi-diagram-3"></i> <span>HILMAN FAUZI</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="event-content">
-                                            <div class="event-info">
-                                                <div class="event-date"><a href="#"> <i class="bi bi-calendar2-week"></i> June 20-22, 2025</a></div>
-                                                <div class="event-location"><a href="#"> <i class="bi bi-geo-alt"></i> Plenary Hall, JICC</a></div>
-                                            </div>
-                                            <!--<h5 class="event-title"><a href="event-details.html">Proactive transformation requires embrace of technology.</a></h5>-->
-
-                                            <div class="event-bottom">
-                                                <div class="event-readme">
-                                                    <a href={{route('visitor.index')}}>Book Now</a>
-                                                </div>
-
-                                                <div class="event-share-icons">
-                                                    <ul class="share-options">
-                                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                                                    </ul>
-                                                    <div class="share-btn"><i class="bi bi-share"></i></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="col-lg-4 col-md-6 wow fadeInUp animated" data-wow-delay="400ms" data-wow-duration="1500ms">
-                                    <div class="event-card-md">
-                                        <div class="event-thumb">
-                                            <img src={{asset('images/speaker/dennis-lim_370_230.png')}} alt="">
-                                            <div class="event-lavel">
-                                                <i class="bi bi-diagram-3"></i> <span>DENNIS LIM</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="event-content">
-                                            <div class="event-info">
-                                                <div class="event-date"><a href="#"> <i class="bi bi-calendar2-week"></i> June 20-22, 2025</a></div>
-                                                <div class="event-location"><a href="#"> <i class="bi bi-geo-alt"></i> Plenary Hall, JICC</a></div>
-                                            </div>
-                                            <!--<h5 class="event-title"><a href="event-details.html">Proactive transformation requires embrace of technology.</a></h5>-->
-
-                                            <div class="event-bottom">
-                                                <div class="event-readme">
-                                                    <a href={{route('visitor.index')}}>Book Now</a>
-                                                </div>
-
-                                                <div class="event-share-icons">
-                                                    <ul class="share-options">
-                                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                                                    </ul>
-                                                    <div class="share-btn"><i class="bi bi-share"></i></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-
-                            </div>
-                        </div>
-                        <div class="tab-pane fade" id="pills-event5" role="tabpanel" aria-labelledby="pills-tab5">
-                            <div class="row">
-
-                                <div class="col-lg-4 col-md-6 wow fadeInUp animated" data-wow-delay="200ms" data-wow-duration="1500ms">
-                                    <div class="event-card-md">
-                                        <div class="event-thumb">
-                                            <img src={{asset('images/speaker/el-corona_370_230.png')}} alt="">
-                                            <div class="event-lavel">
-                                                <i class="bi bi-diagram-3"></i> <span>EL CORONA</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="event-content">
-                                            <div class="event-info">
-                                                <div class="event-date"><a href="#"> <i class="bi bi-calendar2-week"></i> June 20, 2025</a></div>
-                                                <div class="event-location"><a href="#"> <i class="bi bi-geo-alt"></i> Plenary Hall, JICC</a></div>
-                                            </div>
-                                            <!--<h5 class="event-title"><a href="event-details.html">Media companies need to better one then educate advertisers.</a></h5>-->
-
-                                            <div class="event-bottom">
-                                                <div class="event-readme">
-                                                    <a href={{route('visitor.index')}}>Book Now</a>
-                                                </div>
-
-                                                <div class="event-share-icons">
-                                                    <ul class="share-options">
-                                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                                                    </ul>
-                                                    <div class="share-btn"><i class="bi bi-share"></i></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-lg-4 col-md-6 wow fadeInUp animated" data-wow-delay="200ms" data-wow-duration="1500ms">
-                                    <div class="event-card-md">
-                                        <div class="event-thumb">
-                                            <img src={{asset('images/speaker/raim_laode_370_230.png')}} alt="">
-                                            <div class="event-lavel">
-                                                <i class="bi bi-diagram-3"></i> <span>RAIM LAODE</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="event-content">
-                                            <div class="event-info">
-                                                <div class="event-date"><a href="#"> <i class="bi bi-calendar2-week"></i> June 20-22, 2025</a></div>
-                                                <div class="event-location"><a href="#"> <i class="bi bi-geo-alt"></i> Plenary Hall, JICC</a></div>
-                                            </div>
-                                            <!--<h5 class="event-title"><a href={{route('visitor.index')}}>companies share strategies to Then capture audiences on mobile.</a></h5>-->
-
-                                            <div class="event-bottom">
-                                                <div class="event-readme">
-                                                    <a href={{route('visitor.index')}}>Book Now</a>
-                                                </div>
-
-                                                <div class="event-share-icons">
-                                                    <ul class="share-options">
-                                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                                                    </ul>
-                                                    <div class="share-btn"><i class="bi bi-share"></i></div>
-                                                </div>
-                                            </div>
-                                        </div>
-
-
-                                    </div>
-                                </div>
-                                <div class="col-lg-4 col-md-6 wow fadeInUp animated" data-wow-delay="200ms" data-wow-duration="1500ms">
-                                    <div class="event-card-md">
-                                        <div class="event-thumb">
-                                            <img src={{asset('images/speaker/sp-fabio_asher_370_230.png')}} alt="">
-                                            <div class="event-lavel">
-                                                <i class="bi bi-diagram-3"></i> <span>FABIO ASHER</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="event-content">
-                                            <div class="event-info">
-                                                <div class="event-date"><a href="#"> <i class="bi bi-calendar2-week"></i> June 20-22, 2025</a></div>
-                                                <div class="event-location"><a href="#"> <i class="bi bi-geo-alt"></i> Plenary Hall, JICC</a></div>
-                                            </div>
-                                            <!--<h5 class="event-title"><a href="event-details.html">Proactive transformation requires embrace of technology.</a></h5>-->
-
-                                            <div class="event-bottom">
-                                                <div class="event-readme">
-                                                    <a href={{route('visitor.index')}}>Book Now</a>
-                                                </div>
-
-                                                <div class="event-share-icons">
-                                                    <ul class="share-options">
-                                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                                                    </ul>
-                                                    <div class="share-btn"><i class="bi bi-share"></i></div>
-                                                </div>
-                                            </div>
-                                        </div>
-
-
-                                    </div>
-                                </div>
-
-                                <div class="col-lg-4 col-md-6 wow fadeInUp animated" data-wow-delay="400ms" data-wow-duration="1500ms">
-                                    <div class="event-card-md">
-                                        <div class="event-thumb">
-                                            <img src={{asset('images/speaker/sp-games_370_230.png')}} alt="">
-                                            <div class="event-lavel">
-                                                <i class="bi bi-diagram-3"></i> <span>Availability</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="event-content">
-                                            <div class="event-info">
-                                                <div class="event-date"><a href="#"> <i class="bi bi-calendar2-week"></i> June 20-22, 2025</a></div>
-                                                <div class="event-location"><a href="#"> <i class="bi bi-geo-alt"></i> Plenary Hall, JICC</a></div>
-                                            </div>
-                                            <!--<h5 class="event-title"><a href="event-details.html">Proactive transformation requires embrace of technology.</a></h5>-->
-
-                                            <div class="event-bottom">
-                                                <div class="event-readme">
-                                                    <a href={{route('visitor.index')}}>Book Now</a>
-                                                </div>
-
-                                                <div class="event-share-icons">
-                                                    <ul class="share-options">
-                                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                                                    </ul>
-                                                    <div class="share-btn"><i class="bi bi-share"></i></div>
-                                                </div>
-                                            </div>
-                                        </div>
-
-
-                                    </div>
-                                </div>
-                                <div class="col-lg-4 col-md-6 wow fadeInUp animated" data-wow-delay="200ms" data-wow-duration="1500ms">
-                                    <div class="event-card-md">
-                                        <div class="event-thumb">
-                                            <img src={{asset('images/speaker/sp-fun_zone_370_230.png')}} alt="">
-                                            <div class="event-lavel">
-                                                <i class="bi bi-diagram-3"></i> <span>Availability</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="event-content">
-                                            <div class="event-info">
-                                                <div class="event-date"><a href="#"> <i class="bi bi-calendar2-week"></i> June 20-22, 2025</a></div>
-                                                <div class="event-location"><a href="#"> <i class="bi bi-geo-alt"></i> Plenary Hall, JICC</a></div>
-                                            </div>
-                                            <!--<h5 class="event-title"><a href="event-details.html">Media companies need to better one then educate advertisers.</a></h5>-->
-
-                                            <div class="event-bottom">
-                                                <div class="event-readme">
-                                                    <a href={{route('visitor.index')}}>Book Now</a>
-                                                </div>
-
-                                                <div class="event-share-icons">
-                                                    <ul class="share-options">
-                                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                                                    </ul>
-                                                    <div class="share-btn"><i class="bi bi-share"></i></div>
-                                                </div>
-                                            </div>
-                                        </div>
-
-
-                                    </div>
-                                </div>
-                                <div class="col-lg-4 col-md-6 wow fadeInUp animated" data-wow-delay="200ms" data-wow-duration="1500ms">
-                                    <div class="event-card-md">
-                                        <div class="event-thumb">
-                                            <img src={{asset('images/speaker/sp-photo_booth_370_230.png')}} alt="">
-                                            <div class="event-lavel">
-                                                <i class="bi bi-diagram-3"></i> <span>Availability</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="event-content">
-                                            <div class="event-info">
-                                                <div class="event-date"><a href="#"> <i class="bi bi-calendar2-week"></i> June 20-22, 2025</a></div>
-                                                <div class="event-location"><a href="#"> <i class="bi bi-geo-alt"></i> Plenary Hall, JICC</a></div>
-                                            </div>
-                                            <!--<h5 class="event-title"><a href="event-details.html">companies share strategies to Then capture audiences on mobile.</a></h5>-->
-
-                                            <div class="event-bottom">
-                                                <div class="event-readme">
-                                                    <a href={{route('visitor.index')}}>Book Now</a>
-                                                </div>
-
-                                                <div class="event-share-icons">
-                                                    <ul class="share-options">
-                                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                                                    </ul>
-                                                    <div class="share-btn"><i class="bi bi-share"></i></div>
-                                                </div>
-                                            </div>
-                                        </div>
-
-
-                                    </div>
-                                </div>
-
-                            </div>
-
-
-                        </div>
-                        <div class="tab-pane fade" id="pills-event6" role="tabpanel" aria-labelledby="pills-tab6">
-
-                            <div class="row">
-                                <div class="col-lg-4 col-md-6 wow fadeInUp animated" data-wow-delay="400ms" data-wow-duration="1500ms">
-                                    <div class="event-card-md">
-                                        <div class="event-thumb">
-                                            <img src={{asset('images/speaker/sp-pashion_show_370_230.png')}} alt="">
-                                            <div class="event-lavel">
-                                                <i class="bi bi-diagram-3"></i> <span>Availability</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="event-content">
-                                            <div class="event-info">
-                                                <div class="event-date"><a href="#"> <i class="bi bi-calendar2-week"></i> June 20-22, 2025</a></div>
-                                                <div class="event-location"><a href="#"> <i class="bi bi-geo-alt"></i> Plenary Hall, JICC</a></div>
-                                            </div>
-                                            <!--<h5 class="event-title"><a href="event-details.html">Proactive transformation requires embrace of technology.</a></h5>-->
-
-                                            <div class="event-bottom">
-                                                <div class="event-readme">
-                                                    <a href={{route('visitor.index')}}>Book Now</a>
-                                                </div>
-
-                                                <div class="event-share-icons">
-                                                    <ul class="share-options">
-                                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                                                    </ul>
-                                                    <div class="share-btn"><i class="bi bi-share"></i></div>
-                                                </div>
-                                            </div>
-                                        </div>
-
-
-                                    </div>
-                                </div>
-                            </div>
-
-                        </div>
-
+                        </div> -->
                     </div>
+
+                    @endforeach
                 </div>
+                </div>
+              </div>
             </div>
         </div>
     </div>
 </div>
 <!-- ===============  Event Area end  =============== -->
+
+<style>
+    .event-area {
+        background: #36AFB2 !important;
+    }
+
+    /* Menghilangkan pseudo-element bawaan tema jika ada */
+    .event-area::before,
+    .event-area::after {
+        display: none !important;
+    }
+
+    /* Pengaturan awal penjelasan (tersembunyi) */
+    .description-collapse {
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+        transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); /* Transisi halus */
+        transform: translateY(-10px);
+    }
+
+    /* Efek saat container di-hover */
+    .event-hover-container:hover .description-collapse {
+        max-height: 200px; /* Batas maksimal tinggi penjelasan */
+        opacity: 1;
+        transform: translateY(0);
+        margin-top: 10px;
+    }
+
+    /* Opsional: Sedikit animasi zoom pada kartu saat hover */
+    .event-hover-container:hover .card {
+        transform: scale(1.01);
+        transition: transform 0.3s ease;
+    }
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const cards = document.querySelectorAll('.event-card');
+
+    cards.forEach(card => {
+        const targetId = card.getAttribute('data-target');
+        const targetCollapse = document.getElementById(targetId);
+
+        // Saat Mouse Masuk (Hover)
+        card.addEventListener('mouseenter', () => {
+            targetCollapse.classList.add('show');
+        });
+
+        // Saat Mouse Keluar
+        card.addEventListener('mouseleave', () => {
+            targetCollapse.classList.remove('show');
+        });
+    });
+});
+</script>
 
 @endsection
