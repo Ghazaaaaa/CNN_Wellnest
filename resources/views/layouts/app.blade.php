@@ -42,6 +42,7 @@
     <!-- 🧱 BAGIAN PUTIH DI TENGAH -->
     <div class="content-wrapper mx-auto" 
          style="background:#fff; max-width:700px; width:100%;">
+         @include('layouts.header')
         {{-- ✅ ISI HALAMAN --}}
         @yield('content')
 
