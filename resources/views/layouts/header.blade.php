@@ -9,7 +9,7 @@
     </nav>
 
    <!-- ✅ MENU DROPDOWN MUNCUL DI BAWAH HEADER -->
-    <div id="dropdownMenu" 
+    <div id="dropdownMenu"
         class="bg-white shadow-sm w-100 text-start position-fixed mt-3"
         style="
         display: none;
@@ -24,11 +24,11 @@
     <ul class="navbar-nav px-4 py-3">
         <li class="nav-item"><a class="nav-link fw-semibold" style="color:#36AFB2" href="{{ route('home') }}">HOME</a></li>
         <li class="nav-item"><a class="nav-link fw-semibold" style="color:#36AFB2" href="{{ route('about') }}">ABOUT</a></li>
-        <li class="nav-item"><a class="nav-link fw-semibold" style="color:#36AFB2" href="{{ route('event') }}">EVENTS</a></li>
+        {{-- <li class="nav-item"><a class="nav-link fw-semibold" style="color:#36AFB2" href="{{ route('event') }}">EVENTS</a></li> --}}
         <li class="nav-item"><a class="nav-link fw-semibold" style="color:#36AFB2" href="{{ route('contact') }}">CONTACT</a></li>
         <li class="nav-item mt-3">
-        <!-- <a class="btn text-white fw-semibold px-3 py-2 w-100" 
-            href="{{ route('exhibitor.login') }}" 
+        <!-- <a class="btn text-white fw-semibold px-3 py-2 w-100"
+            href="{{ route('exhibitor.login') }}"
             style="background-color: #1AA7A1; border-radius: 10px;">
             Exhibitor
         </a> -->
