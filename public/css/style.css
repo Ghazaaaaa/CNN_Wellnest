@@ -2,10 +2,10 @@
 Template name : Eventlab - Event & Conference Organization HTML Template
 Author : Egens lab
 Version : 1.0
-Created : 
-Last update : 
+Created :
+Last update :
 ================= */
-/* CSS Index 
+/* CSS Index
 -----------------------------------
 1. Global CSS
 2. Reuseable Component
@@ -61,7 +61,7 @@ Last update :
 /* SASS/CSS Variable */
 :root {
   --font-primary: "Barlow", sans-serif;
-  --font-secondary: "Poppins", sans-serif;
+  --font-secondary: "Raleway", sans-serif;
   --color-primary: #2d373c;
   --color-secondary: #9a7526;
   --color-tertiary: #515154;
@@ -92,10 +92,6 @@ p {
 
 .pt-120 {
   padding-top: 120px;
-}
-
-.pt-100 {
-  padding-top: 100px;
 }
 
 .mt-120 {
@@ -383,7 +379,7 @@ Custom Cursor
 }
 
 .breadcrumb-area .breadcrumb-content {
-  padding: 100px 0 105px 0;
+  padding: 235px 0 105px 0;
   position: relative;
 }
 
@@ -862,7 +858,7 @@ button[type="submit"].primary-edit:hover {
   animation: 500ms ease-in-out 0s normal none 1 running fadeInDown;
   -webkit-box-shadow: 0 2px 28px 0 rgba(0, 0, 0, 0.1);
   box-shadow: 0 2px 28px 0 rgba(0, 0, 0, 0.1);
-  background: #312b26;
+  background: #312b26
     /* #1b1b1b; by_didin */
     background-repeat: no-repeat;
   background-size: cover;
@@ -1325,7 +1321,7 @@ header .header-style-one .main-nav ul li ul.sub-menu>li a {
 }
 
 header .header-style-one .main-nav ul li ul.sub-menu>li a.active {
-  color: #ad974f;
+  color: #ad974f
     /* #d21756; by_didin*/
     font-weight: 500;
 }
@@ -1355,7 +1351,7 @@ header .header-style-one .nav-right ul li a.search-btn i:before {
 }
 
 header .header-style-one .main-nav>ul>li>a.active {
-  color: #ad974f;
+  color: #ad974f
     /*#d21756; by_didin */
     font-weight: 500;
   font-size: 16px;
@@ -2258,7 +2254,7 @@ header .header-style-two .main-nav ul li a.active span {
 }
 
 /* =============================
-      Hero area end 
+      Hero area end
 ==============================*/
 /* =============================
    7. Main searchbar area start
@@ -6387,7 +6383,7 @@ header .header-style-two .main-nav ul li a.active span {
 }
 
 .footer-area .footer-widget .footer-links .link-list .contact-box::after {
-  content: none; 
+  content: none;
 }
 
 
@@ -6421,14 +6417,14 @@ header .header-style-two .main-nav ul li a.active span {
   color: #ffffff;
 }
 .footer-area .footer-about .footer-social-icon {
-  display: flex;                 
+  display: flex;
   /* justify-content: center; */
   margin-top: 25px;
   flex-wrap: wrap;
 }
 
 .footer-area .footer-about .footer-social-icon li {
-  margin-right: 16px;          
+  margin-right: 16px;
   margin-top: 10px;
 }
 
@@ -6437,7 +6433,7 @@ header .header-style-two .main-nav ul li a.active span {
 }
 
 .footer-area .footer-about .footer-social-icon li a {
-  display: flex;                 
+  display: flex;
   align-items: center;
   justify-content: center;
   width: 40px;
@@ -7004,16 +7000,16 @@ header .header-style-two .main-nav ul li a.active span {
  21. Contact wrapper start
 ==============================*/
 .contact-card {
-  background: #36AFB2;
+  background: #ffffff;
   -webkit-box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.04);
-  /* box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.04); */
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.04);
   border-radius: 5px;
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
-  padding: 10px 10px;
+  padding: 30px 40px;
   position: relative;
-  /* margin-top: 40px; */
+  margin-top: 40px;
 }
 
 .contact-card:hover .contact-box-corner2 {
@@ -7047,13 +7043,12 @@ header .header-style-two .main-nav ul li a.active span {
 }
 
 .contact-card .contact-info .contact-title {
-  font-weight: 700;
+  font-weight: 800;
   font-size: 35px;
-  letter-spacing: 3px;
-  /* text-transform: uppercase; */
-  color: #ffffff;
-  /* -webkit-text-stroke: 1px #ffffff;
-  -webkit-text-fill-color: transparent; */
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  -webkit-text-stroke: 1px #2d373c;
+  -webkit-text-fill-color: transparent;
   margin-bottom: 15px;
 }
 
@@ -7062,7 +7057,7 @@ header .header-style-two .main-nav ul li a.active span {
   font-size: 18px;
   line-height: 30px;
   letter-spacing: 0.01em;
-  color: #ffffff;
+  color: #515154;
   font-family: var(--font-secondary);
   display: block;
 }
@@ -7095,14 +7090,13 @@ header .header-style-two .main-nav ul li a.active span {
 .contact-map-wrap .mapouter {
   position: relative;
   text-align: right;
-  height: 500px;
+  height: 715px;
   width: 100%;
 }
 
 .contact-map-wrap iframe {
   width: 100%;
-  height: 500px;
-  padding: 25px;
+  height: 715px;
 }
 
 /* =============================
