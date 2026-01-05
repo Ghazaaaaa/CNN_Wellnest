@@ -1,106 +1,74 @@
-<!-- ================= HEADER DALAM WRAPPER PUTIH ================= -->
-<div class="content-wrapper mx-auto position-relative" 
-     style="background-color: #fff; max-width: 700px; min-height: 100vh; overflow: hidden;">
-
-  <!-- Header -->
-  <header class="bg-white shadow-sm sticky-top" style="z-index: 100;">
-    <nav class="navbar navbar-light container d-flex justify-content-between align-items-center">
-      <!-- Logo -->
-      <a class="navbar-brand d-flex align-items-center" href="{{ route('home') }}">
+  <header id="mainHeader" class="bg-white shadow-sm position-sticky top-0" style="z-index: 100;">
+    <nav class="navbar navbar-light d-flex justify-content-between align-items-center px-3">
+      <a class="navbar-brand d-flex" href="{{ route('home') }}">
         <img src="{{ asset('images/wellnest-logo.png') }}" alt="Logo" style="max-height: 70px;">
       </a>
-
-      <!-- Burger Icon -->
-      <button class="navbar-toggler border-0" type="button" id="sidebarToggle">
+      <button class="navbar-toggler border-0" type="button" id="menuToggle">
         <span class="navbar-toggler-icon"></span>
       </button>
     </nav>
+
+   <!-- ✅ MENU DROPDOWN MUNCUL DI BAWAH HEADER -->
+    <div id="dropdownMenu" 
+        class="bg-white shadow-sm w-100 text-start position-fixed mt-3"
+        style="
+        display: none;
+        transition: all 0.3s ease;
+        overflow: hidden;
+        top: 70px; /* tinggi header */
+        left: 50%;
+        transform: translateX(-50%);
+        max-width: 700px; /* sesuai lebar wrapper */
+        z-index: 999; /* pastikan muncul di atas */
+        ">
+    <ul class="navbar-nav px-4 py-3">
+        <li class="nav-item"><a class="nav-link fw-semibold" style="color:#36AFB2" href="{{ route('home') }}">HOME</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" style="color:#36AFB2" href="{{ route('about') }}">ABOUT</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" style="color:#36AFB2" href="{{ route('event') }}">EVENTS</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" style="color:#36AFB2" href="{{ route('contact') }}">CONTACT</a></li>
+        <li class="nav-item mt-3">
+        <!-- <a class="btn text-white fw-semibold px-3 py-2 w-100" 
+            href="{{ route('exhibitor.login') }}" 
+            style="background-color: #1AA7A1; border-radius: 10px;">
+            Exhibitor
+        </a> -->
+        </li>
+    </ul>
+    </div>
+
   </header>
 
-  <!-- Sidebar (✅ overlay di atas konten) -->
-  <div id="sidebarMenu" 
-      class="position-absolute top-0 start-0 bg-white shadow-lg vh-100 p-4"
-      style="
-        width: 250px; 
-        transform: translateX(-100%);
-        transition: transform 0.3s ease;
-        z-index: 300; /* di atas overlay dan konten */
-        display: none;
-      ">
-    
-    <!-- Tombol close -->
-    <button type="button" 
-            class="btn-close position-absolute top-0 end-0 m-3" 
-            id="sidebarClose" 
-            aria-label="Close"></button>
-
-    <!-- Menu List -->
-    <ul class="navbar-nav mt-5 text-start">
-      <li class="nav-item"><a class="nav-link fw-semibold" href="{{ route('home') }}">Home</a></li>
-      <li class="nav-item"><a class="nav-link fw-semibold" href="{{ route('about') }}">About</a></li>
-      <li class="nav-item"><a class="nav-link fw-semibold" href="{{ route('event') }}">Events</a></li>
-      <li class="nav-item"><a class="nav-link fw-semibold" href="{{ route('contact') }}">Contact</a></li>
-      <li class="nav-item mt-3">
-        <a class="btn text-white fw-semibold px-3 py-2 w-100" 
-          href="{{ route('exhibitor.login') }}" 
-          style="background-color: #1AA7A1; border-radius: 10px;">
-          Exhibitor
-        </a>
-      </li>
-    </ul>
-  </div>
-
-  <!-- Overlay (✅ di bawah sidebar tapi di atas konten) -->
-  <div id="sidebarOverlay" 
-      class="position-absolute top-0 start-0 w-100 h-100"
-      style="
-        background: rgba(0, 0, 0, 0.4);
-        backdrop-filter: blur(2px);
-        z-index: 200; 
-        display: none;
-        opacity: 0;
-        transition: opacity 0.3s ease;
-      ">
-  </div>
-
-  <!-- Konten Halaman -->
-  <main class="container py-5">
-    <h2>Contoh Konten Halaman</h2>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, nihil!</p>
-  </main>
-
-</div>
-
-
-<!-- ================= SCRIPT ================= -->
 <script>
-  document.addEventListener("DOMContentLoaded", () => {
-    const sidebar = document.getElementById("sidebarMenu");
-    const overlay = document.getElementById("sidebarOverlay");
-    const toggle = document.getElementById("sidebarToggle");
-    const close = document.getElementById("sidebarClose");
+document.addEventListener("DOMContentLoaded", () => {
 
-    // Buka sidebar
-    toggle.addEventListener("click", () => {
-      sidebar.style.display = "block";
-      overlay.style.display = "block";
-      setTimeout(() => {
-        sidebar.style.transform = "translateX(0)";
-        overlay.style.opacity = "1";
-      }, 10);
+  /* ================= MENU TOGGLE ================= */
+  const menuToggle = document.getElementById("menuToggle");
+  const dropdownMenu = document.getElementById("dropdownMenu");
+  let menuOpen = false;
+
+  if (menuToggle && dropdownMenu) {
+    menuToggle.addEventListener("click", () => {
+      menuOpen = !menuOpen;
+
+      if (menuOpen) {
+        dropdownMenu.style.display = "block";
+        dropdownMenu.style.maxHeight = dropdownMenu.scrollHeight + "px";
+      } else {
+        dropdownMenu.style.maxHeight = "0";
+        setTimeout(() => {
+          dropdownMenu.style.display = "none";
+        }, 300);
+      }
     });
 
-    // Tutup sidebar
-    const closeSidebar = () => {
-      sidebar.style.transform = "translateX(-100%)";
-      overlay.style.opacity = "0";
-      setTimeout(() => {
-        sidebar.style.display = "none";
-        overlay.style.display = "none";
-      }, 300);
-    };
-
-    close.addEventListener("click", closeSidebar);
-    overlay.addEventListener("click", closeSidebar);
-  });
+    dropdownMenu.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        menuOpen = false;
+        dropdownMenu.style.maxHeight = "0";
+        setTimeout(() => dropdownMenu.style.display = "none", 300);
+      });
+    });
+  }
+});
 </script>
+
