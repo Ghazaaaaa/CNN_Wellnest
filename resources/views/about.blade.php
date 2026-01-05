@@ -1,247 +1,297 @@
 @extends('layouts.app')
-@section('title')
-Indonesia International Halal Festival
-@endsection
-
-
-@section('styles')
-
-@endsection
-
-
 @section('content')
-
-<!-- ===============  breadcrumb area start =============== -->
-<div class="breadcrumb-area">
-    <div class="container">
-        <div class="row align-items-end">
-            <div class="col-lg-12">
-                <div class="breadcrumb-content">
-                    <div class="page-outlined-text">
-                        <h1>about event</h1>
+<div class="about-wrapper">
+    <!-- Section 1: About Wellnest Festival -->
+    <div class="about-section section-teal">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-10">
+                    <div class="content-box">
+                        <div class="section-header fade-in">
+                            <h4 class="section-subtitle">About</h4>
+                            <h2 class="section-title mb-4 mb-md-5">Wellnest Festival</h2>
+                        </div>
+                        
+                        <div class="image-container mb-4 mb-md-5">
+                            <div class="image-wrapper">
+                                <img 
+                                    src="{{ asset('asset/about.png') }}" 
+                                    alt="Wellnest Festival" 
+                                    class="main-image"
+                                >
+                            </div>
+                        </div>
+                        
+                        <div class="text-content">
+                            <p class="description-text text-white">
+                                CNN Indonesia Wellnest Festival adalah platform wellness publik yang menghadirkan edukasi kesehatan holistik — tubuh,
+                                pikiran, nutrisi, dan gaya hidup. Menggabungkan aktivitas interaktif, pengalaman inspiratif, dan konten edukatif
+                                dalam satu ruang bersama. Inisiatif ini menjadi wujud komitmen CNN Indonesia dalam memperluas literasi kesehatan
+                                keluarga melalui event engagement dan penguatan multi-platform content.
+                            </p>
+                        </div>
                     </div>
-                    <h2 class="page-title">About Event</h2>
-                    <ul class="page-switcher">
-                        <li><a href="index.html">Home <i class="bi bi-caret-right"></i></a></li>
-                        <li>About Event</li>
-                    </ul>
                 </div>
             </div>
         </div>
+        
+        <!-- Decorative Elements -->
+        <div class="decoration-circle circle-1"></div>
+        <div class="decoration-circle circle-2"></div>
+    </div>
+    
+    <!-- Section 2: Why Does This Festival Matter -->
+    <div class="about-section section-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-10">
+                    <div class="content-box">
+                        <div class="section-header fade-in">
+                            <h4 class="section-subtitle text-teal">Why Does This Festival</h4>
+                            <h2 class="section-title text-teal mb-4 mb-md-5">Matter Now?</h2>
+                        </div>
+                        
+                        <div class="image-container mb-4 mb-md-5">
+                            <div class="image-wrapper">
+                                <img 
+                                    src="{{ asset('asset/wellnest.png') }}" 
+                                    alt="Why Wellnest Festival Matters" 
+                                    class="main-image"
+                                >
+                            </div>
+                        </div>
+                        
+                        <div class="text-content">
+                            <p class="description-text text-teal">
+                                Masyarakat kini menuntut kesehatan yang lebih holistik: fisik, mental, nutrisi, hingga gaya hidup. 
+                                Keluarga muda dan perempuan urban mencari ruang publik yang memberi panduan dan pengalaman wellness yang relevan. 
+                                Di saat yang sama, brand membutuhkan platform kredibel untuk edukasi dan engagement. Wellnest Festival hadir 
+                                menjawab kebutuhan publik dan brand pada momentum ketika wellness menjadi kebutuhan utama.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Decorative Elements -->
+        <div class="decoration-circle circle-3"></div>
+        <div class="decoration-circle circle-4"></div>
     </div>
 </div>
-<!-- ===============  breadcrumb area end =============== -->
 
-
-<!-- =============== About wrapper start =============== -->
-<div class="about-wrapper mt-96">
-    <div class="container">
-        <div class="about-company">
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="company-info">
-                        <h5>About</h5>
-                        <h2>Indonesia International Halal Festifal.</h2>
-                        <p>BADAN PENYELENGARA JAMINAN PRODUK HALAL OR BPJPH IN COLLABORATION WITH CNN INDONESIA CREATED THE HALAL EXPO EVENT. THIS EVENT IS SET TO INVIGORATE THE HALAL ECOSYSTEM IN INDONESIA BY UNITING INDUSTRY LEADERS/ SCHOLARS,\ AND THE COMMUNITY IN A COLLABORATIVE SPACE FOR KNOWLEDGE SHARING AND INNOVATION// ATTENDEES CAN LOOK FORWARD TO AN ARRAY OF ENGAGING ACTIVITIES CRAFTED TO DEEPEN THEIR UNDERSTANDING OF HALAL PRODUCTS AND THE INTRICACIES OF THE CERTIFICATION PROCESS</p>
-
-                        <div class="row">
-                            <div class="col-sm-4 col-6">
-                                <div class="about-infobox">
-                                    <div class="info-icon">
-                                        <img src={{asset('images/icons/speaker-sm.png')}} alt="">
-                                    </div>
-                                    <div class="info-content">
-                                        <h3>100+</h3>
-                                        <h6>Speaker</h6>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-sm-4 col-6">
-                                <div class="about-infobox">
-                                    <div class="info-icon">
-                                        <img src={{asset('images/icons/event-sm.png')}} alt="">
-                                    </div>
-                                    <div class="info-content">
-                                        <h3>400+</h3>
-                                        <h6>Event</h6>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-sm-4 col-6">
-                                <div class="about-infobox">
-                                    <div class="info-icon">
-                                        <img src={{asset('images/icons/sed-sm.png')}} alt="">
-                                    </div>
-                                    <div class="info-content">
-                                        <h3>100+</h3>
-                                        <h6>Schedule</h6>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!--<div class="about-more-btn">
-                            <a href="#" class="primary-btn-fill">Read More</a>
-                        </div>-->
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="company-mini-gallary">
-                        <div class="Gallary-item1 Gallary-item">
-                            <img src={{asset('images/about/a-mini1_260_146.png')}} alt="" class="img-fluid">
-                        </div>
-                        <div class="Gallary-item2 Gallary-item">
-                            <img src={{asset('images/about/a-mini2_260_146.png')}} alt="" class="img-fluid">
-                        </div>
-                        <div class="Gallary-item3 Gallary-item Gallary-video">
-                            <img src={{asset('images/about/a-mini-video_260_375.png')}} alt="" class="img-fluid">
-
-                            <div class="video-icon">
-                                <a data-fancybox href="https://www.youtube.com/watch?v=_sI_Ps7JSEk" class="video-popup"><img src="assets/images/shapes/play-btn.png" alt=""></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="company-feature mt-96">
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="row">
-                        <div class="col-lg-6">
-                            <div class="company-feature-box">
-                                <div class="feature-icon">
-                                    <img src={{asset('images/icons/speaker-md.png')}} alt="">
-                                </div>
-                                <h5>Menemukan inovasi terbaru dalam industri halal</h5>
-                            </div>
-                        </div>
-                        <div class="col-lg-6">
-                            <div class="company-feature-box">
-                                <div class="feature-icon">
-                                    <img src={{asset('images/icons/sound-md.png')}} alt="">
-                                </div>
-                                <h5>Ajang untuk menjalin kerja sama dan kolaborasi antara pelaku bisnis</h5>
-                            </div>
-                        </div>
-                        <div class="col-lg-6">
-                            <div class="company-feature-box">
-                                <div class="feature-icon">
-                                    <img src={{asset('images/icons/gaust-md.png')}} alt="">
-                                </div>
-                                <h5>Bertemu pelanggan yang tertarik dengan produk dan layanan yang ditawarkan</h5>
-                            </div>
-                        </div>
-                        <div class="col-lg-6">
-                            <div class="company-feature-box">
-                                <div class="feature-icon">
-                                    <img src={{asset('images/icons/speaker-md.png')}} alt="">
-                                </div>
-                                <h5>Menjadi platform untuk menemukan tren pasar baru</h5>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-6">
-                    <div class="feature-info">
-                        <h5>Why Choose us</h5>
-                        <h2>We have any events.</h2>
-                        <h5>Exhibition.</h5>
-                        <p>Pameran produk halal mulai dari makanan minuman, skin care dan kosmetik, travel serta Obat dan Vitamin.</p>
-                        <h5>Coaching Clinic.</h5>
-                        <p>program intensif yang dirancang untuk memberikan panduan komprehensif dan praktis bagi para pelaku usaha, khususnya UMKM, dalam memahami dan menerapkan sistem jaminan produk halal (SJPH). Program ini bertujuan untuk meningkatkan kesadaran akan pentingnya sertifikasi halal, memberikan pengetahuan mendalam mengenai persyaratan dan proses sertifikasi halal.</p>
-                        <h5>Business Matching.</h5>
-                        <p>Business Matching menjadi pusat pertemuan yang menghubungkan produsen Internasional dengan para pembeli ataupun importir lokal.
-                            Produk dari produsen yang akan masuk indonesia tentunya harus mendapatkan sertifikasi halal dari BPJPH untuk menjamin kelayakan produk untuk seluruh warga indonesia.</p>
-                        <h5>Seminar.</h5>
-                        <p>Memberikan solusi dan strategi bagi pelaku usaha untuk meningkatkan daya saing produk halal di pasar global.</p>
-                        <h5>Kajian.</h5>
-                        <p>Kajian Bersama Hanan Attaki.</p>
-                        <h5>Entertainment.</h5>
-                        <p>Mendatangkan musisi ternama di Indonesia untuk seluruh pengunjung Indonesia Halal Expo.</p>
-
-                        <!--<div class="feature-list row ">
-                            <div class="col-xl-4 col-sm-6">
-                                <div class="single-feature"><i class="bi bi-check"></i> <span>Free Certificate</span></div>
-                            </div>
-                            <div class="col-xl-4 col-sm-6">
-                                <div class="single-feature"><i class="bi bi-check"></i> <span>Conference Lunch</span></div>
-                            </div>
-                            <div class="col-xl-4 col-sm-6">
-                                <div class="single-feature"><i class="bi bi-check"></i> <span>Conference Snaks</span></div>
-                            </div>
-                            <div class="col-xl-4 col-sm-6">
-                                <div class="single-feature"><i class="bi bi-check"></i> <span>24/7 Support </span></div>
-                            </div>
-                            <div class="col-xl-4 col-sm-6">
-                                <div class="single-feature"><i class="bi bi-check"></i> <span>All Type Event</span></div>
-                            </div>
-                        </div>-->
-
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!--<div class="about-history position-relative mt-120">
-                <h3 class="float-title position-absolute">Exhibition Story</h3>
-                <div class="qoute-icon position-absolute"><img src="assets/images/icons/qoute-icon.png" alt=""></div>
-                <p>Cras semper, massa vel aliquam luctus, eros odio tempor turpis, ac placerat metus tortor eget magna. Donec mattis posuere pharetra. Donec vestibulum ornare velit ut sollicitudin. Pellentesque in faucibus purus.Nulla nisl tellus, hendrerit nec dignissim pellentesque, posuere in est. Suspendisse bibendum vestibulum elit eu placerat. In ut ipsum in odio euismod tincidunt non lacinia nunc. Donec ligula augue, mattis eu varius ac, tempus vel ex. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nam viverra porttitor urna, quis ultricies turpis euismod et. Ut sapien quam, iaculis eu purus at, egestas pharetra nisi. Cras tristique.</p>
-                <p>mauris convallis molestie lacinia, orci massa lobortis felis, at auctor ipsum leo sit amet diam. Donec vel euismod erat, at gravida metus. Quisque nunc quam, pretium ornare tristique sed, porttitor id dolor.Nulla nisl tellus, hendrerit nec dignissim pellentesque, posuere in est. Suspendisse bibendum vestibulum elit eu placerat. In ut ipsum in odio euismod tincidunt non lacinia nunc. Donec ligula augue, mattis eu varius ac, tempus vel ex. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nam viverra porttitor urna, quis ultricies turpis euismod et. Ut sapien quam Nulla nisl tellus, hendrerit nec dignissim.</p>
-            </div>-->
-    </div>
-</div>
-<!-- =============== About wrapper end =============== -->
-
-
-
-<!-- ===============  achievement area start  =============== -->
-<!--<div class="achievement-area pt-120">
-                <div class="achievement-overlay">
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-lg-3 col-md-6 com-sm-6">
-                                <div class="single-achievement">
-                                    <div class="achievement-icon">
-                                        <img src="assets/images/icons/speaker.png" alt="">
-                                    </div>
-                                    <h2><span class="number">150</span>+</h2>
-                                    <h5>Best Speaker</h5>
-                                </div>
-                            </div>
-                            <div class="col-lg-3 col-md-6 com-sm-6">
-                                <div class="single-achievement">
-                                    <div class="achievement-icon">
-                                        <img src="assets/images/icons/calander.png" alt="">
-                                    </div>
-                                    <h2><span class="number">300</span>+</h2>
-                                    <h5>Ideal Event</h5>
-                                </div>
-                            </div>
-                            <div class="col-lg-3 col-md-6 com-sm-6">
-                                <div class="single-achievement">
-                                    <div class="achievement-icon">
-                                        <img src="assets/images/icons/schedule.png" alt="">
-                                    </div>
-                                    <h2><span class="number">500</span>+</h2>
-                                    <h5>New Schedule</h5>
-                                </div>
-                            </div>
-                            <div class="col-lg-3 col-md-6 com-sm-6">
-                                <div class="single-achievement">
-                                    <div class="achievement-icon">
-                                        <img src="assets/images/icons/people.png" alt="">
-                                    </div>
-                                    <h2><span class="number">700</span>+</h2>
-                                    <h5>Participants</h5>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-        </div>-->
-<!-- ===============  achievement area end  =============== -->
-
+<style>
+    /* Global Styles */
+    .about-wrapper {
+        overflow: hidden;
+    }
+    
+    .about-section {
+        position: relative;
+        width: 100%;
+        padding: 4rem 0;
+        transition: all 0.3s ease;
+    }
+    
+    .section-teal {
+        background: linear-gradient(135deg, #36AFB2 0%, #2d9599 100%);
+    }
+    
+    .section-white {
+        background: #FFFFFF;
+    }
+    
+    .content-box {
+        padding: 2rem 1rem;
+    }
+    
+    /* Header Styles */
+    .section-header {
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    
+    .section-subtitle {
+        font-size: clamp(18px, 3vw, 24px);
+        font-weight: 600;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        margin-bottom: 0.5rem;
+        opacity: 0.9;
+    }
+    
+    .section-title {
+        font-size: clamp(32px, 6vw, 56px);
+        font-weight: 700;
+        line-height: 1.2;
+        letter-spacing: -0.5px;
+    }
+    
+    /* Image Styles */
+    .image-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .image-wrapper {
+        position: relative;
+        width: 100%;
+        max-width: 700px;
+        border-radius: 24px;
+        overflow: hidden;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .image-wrapper:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.2);
+    }
+    
+    .main-image {
+        width: 100%;
+        height: auto;
+        display: block;
+        transition: transform 0.3s ease;
+    }
+    
+    .image-wrapper:hover .main-image {
+        transform: scale(1.05);
+    }
+    
+    /* Text Styles */
+    .text-content {
+        max-width: 900px;
+        margin: 0 auto;
+    }
+    
+    .description-text {
+        font-size: clamp(16px, 2.2vw, 22px);
+        line-height: 1.8;
+        text-align: justify;
+        font-weight: 400;
+    }
+    
+    .text-teal {
+        color: #36AFB2;
+    }
+    
+    /* Decorative Elements */
+    .decoration-circle {
+        position: absolute;
+        border-radius: 50%;
+        opacity: 0.1;
+        pointer-events: none;
+    }
+    
+    .circle-1 {
+        width: 300px;
+        height: 300px;
+        background: #ffffff;
+        top: -100px;
+        left: -100px;
+    }
+    
+    .circle-2 {
+        width: 200px;
+        height: 200px;
+        background: #ffffff;
+        bottom: -50px;
+        right: -50px;
+    }
+    
+    .circle-3 {
+        width: 250px;
+        height: 250px;
+        background: #36AFB2;
+        top: -80px;
+        right: -80px;
+    }
+    
+    .circle-4 {
+        width: 180px;
+        height: 180px;
+        background: #36AFB2;
+        bottom: -60px;
+        left: -60px;
+    }
+    
+    /* Animation */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    .fade-in {
+        animation: fadeIn 0.8s ease-out;
+    }
+    
+    /* Tablet Styles */
+    @media (min-width: 768px) {
+        .about-section {
+            padding: 5rem 0;
+        }
+        
+        .content-box {
+            padding: 3rem 2rem;
+        }
+        
+        .description-text {
+            line-height: 2;
+        }
+    }
+    
+    /* Desktop Styles */
+    @media (min-width: 992px) {
+        .about-section {
+            padding: 6rem 0;
+        }
+        
+        .content-box {
+            padding: 4rem 2rem;
+        }
+        
+        .description-text {
+            line-height: 2.2;
+        }
+    }
+    
+    /* Mobile Specific */
+    @media (max-width: 767px) {
+        .about-section {
+            padding: 3rem 0;
+        }
+        
+        .content-box {
+            padding: 1.5rem 1rem;
+        }
+        
+        .description-text {
+            text-align: left;
+            line-height: 1.7;
+        }
+        
+        .section-header {
+            margin-bottom: 1.5rem;
+        }
+        
+        .decoration-circle {
+            opacity: 0.05;
+        }
+    }
+    
+    /* Extra Small Mobile */
+    @media (max-width: 576px) {
+        .image-wrapper {
+            border-radius: 16px;
+        }
+    }
+</style>
 @endsection
