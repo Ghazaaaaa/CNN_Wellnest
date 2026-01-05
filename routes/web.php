@@ -195,3 +195,7 @@ Route::get('/event-closed', function () {
 Route::get('/lps', function () {
     return view('lps.index');
 })->name('lps');
+
+Route::get('/activity-status', function () {
+    return view('status.visitor-activity-status');
+})->name('visitor-activity-status');
