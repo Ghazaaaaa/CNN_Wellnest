@@ -66,7 +66,7 @@
       width: 40px;
       height: 40px;
       border-radius: 50%;
-      background: #36AFB2;
+      background: #7f8b95;
       display: flex;
       align-items: center;
       justify-content: center;
