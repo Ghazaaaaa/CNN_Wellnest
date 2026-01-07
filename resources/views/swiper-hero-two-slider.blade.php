@@ -46,8 +46,8 @@
 
   <!-- CONTENT -->
   <div
-    class="d-flex flex-column justify-content-center 
-       align-items-start text-start 
+    class="d-flex flex-column justify-content-center
+       align-items-start text-start
        align-items-md-start text-md-start
        position-relative"
     style="min-height: 350px; z-index: 3;"
@@ -92,7 +92,7 @@
 
         <div class="col-auto">
           <a
-            href="{{ route('visitor.index') }}"
+            href="https://event-registration.cnn.co.id"
             class="btn btn-primary rounded-2 px-3 py-1 fw-semibold"
             style="font-size: 0.9rem;">
             Activity Registration
