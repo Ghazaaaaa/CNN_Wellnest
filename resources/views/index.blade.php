@@ -14,7 +14,7 @@ Indonesia International Halal Festival
     </div>
 
      <!-- ================= Activity Section ================= -->
-    <section class="pt-4 pb-4">
+    <section class="pt-4">
       <div class="container">
 
         <h4 class="fw-bold mb-3" style="color:#36AFB2;">Activity</h4>
@@ -314,90 +314,72 @@ Indonesia International Halal Festival
 <script>
 document.addEventListener("DOMContentLoaded", () => {
 
-  /* ================= MENU TOGGLE ================= */
-  const menuToggle = document.getElementById("menuToggle");
-  const dropdownMenu = document.getElementById("dropdownMenu");
-  let menuOpen = false;
+  const slider = document.getElementById("activityScroll");
+  if (!slider) return;
 
-  if (menuToggle && dropdownMenu) {
-    menuToggle.addEventListener("click", () => {
-      menuOpen = !menuOpen;
+  let isDown = false;
+  let startX = 0;
+  let scrollLeft = 0;
+  let velocity = 0;
+  let rafId = null;
 
-      if (menuOpen) {
-        dropdownMenu.style.display = "block";
-        dropdownMenu.style.maxHeight = dropdownMenu.scrollHeight + "px";
-      } else {
-        dropdownMenu.style.maxHeight = "0";
-        setTimeout(() => {
-          dropdownMenu.style.display = "none";
-        }, 300);
-      }
-    });
+  const momentum = () => {
+    slider.scrollLeft += velocity;
+    velocity *= 0.95; // friction
 
-    dropdownMenu.querySelectorAll("a").forEach(link => {
-      link.addEventListener("click", () => {
-        menuOpen = false;
-        dropdownMenu.style.maxHeight = "0";
-        setTimeout(() => dropdownMenu.style.display = "none", 300);
-      });
-    });
-  }
-
-  /* ================= ACTIVITY DOTS ================= */
-  const scroller = document.getElementById("activityScroll");
-  const dotsWrap = document.getElementById("activityDots");
-  const cards = document.querySelectorAll(".activity-card");
-
-  if (scroller && dotsWrap && cards.length) {
-
-    dotsWrap.innerHTML = "";
-
-    cards.forEach((_, i) => {
-      const dot = document.createElement("span");
-      dot.className = "dot" + (i === 0 ? " active" : "");
-      dot.addEventListener("click", () => {
-        cards[i].scrollIntoView({ behavior: "smooth", inline: "start" });
-      });
-      dotsWrap.appendChild(dot);
-    });
-
-    const dots = dotsWrap.querySelectorAll(".dot");
-
-    scroller.addEventListener("scroll", () => {
-      let index = 0;
-      let min = Infinity;
-
-      cards.forEach((card, i) => {
-        const dist = Math.abs(card.offsetLeft - scroller.scrollLeft);
-        if (dist < min) {
-          min = dist;
-          index = i;
-        }
-      });
-
-      dots.forEach(d => d.classList.remove("active"));
-      if (dots[index]) dots[index].classList.add("active");
-    });
-  }
-
-  /* ================= SELENGKAPNYA CHECK ================= */
-  document.querySelectorAll(".activity-desc").forEach(desc => {
-    const moreBtn = desc.nextElementSibling;
-    if (desc.scrollHeight > desc.clientHeight) {
-      moreBtn.style.display = "inline";
+    if (Math.abs(velocity) > 0.5) {
+      rafId = requestAnimationFrame(momentum);
     }
+  };
+
+  slider.addEventListener("mousedown", (e) => {
+    isDown = true;
+    slider.classList.add("dragging");
+    startX = e.pageX;
+    scrollLeft = slider.scrollLeft;
+    velocity = 0;
+    cancelAnimationFrame(rafId);
   });
+
+  slider.addEventListener("mousemove", (e) => {
+    if (!isDown) return;
+    e.preventDefault();
+
+    const dx = e.pageX - startX;
+    slider.scrollLeft = scrollLeft - dx;
+    velocity = -dx * 0.2;
+  });
+
+  const stopDrag = () => {
+    if (!isDown) return;
+    isDown = false;
+    slider.classList.remove("dragging");
+    rafId = requestAnimationFrame(momentum);
+  };
+
+  slider.addEventListener("mouseup", stopDrag);
+  slider.addEventListener("mouseleave", stopDrag);
 
 });
 </script>
 
+
 <style>
-.activity-scroll{
-  overflow-x:auto;
-  overflow-y:hidden;
-  scroll-snap-type:x mandatory;
-  -webkit-overflow-scrolling:touch;
-  scrollbar-width:none;
+.activity-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  cursor: grab;
+}
+
+.activity-scroll.dragging {
+  cursor: grabbing;
+  scroll-snap-type: none; /* 🔥 MATIKAN SNAP SAAT DRAG */
+}
+
+.activity-scroll::-webkit-scrollbar {
+  display: none;
 }
 .activity-scroll::-webkit-scrollbar{display:none;}
 
@@ -475,7 +457,13 @@ document.addEventListener("DOMContentLoaded", () => {
 .modal-body li {
   display: list-item !important;
 }
+#activityScroll {
+  cursor: grab;              /* tampil tangan saat hover */
+}
 
+#activityScroll:active {
+  cursor: grabbing;          /* saat drag/klik tahan */
+}
 
 </style>
 
