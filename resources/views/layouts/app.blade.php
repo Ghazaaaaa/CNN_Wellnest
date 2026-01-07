@@ -30,7 +30,7 @@
 <!-- Start Preloader Area -->
 <div class="preloader">
     <div class="loader">
-        <span></span><span></span><span></span><span></span>
+        <img src="{{ asset('asset/wellnest.png') }}" alt="Wellnest Logo">
     </div>
 </div>
 <!-- End Preloader Area -->
