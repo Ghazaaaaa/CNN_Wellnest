@@ -12,14 +12,99 @@
 
   <title>Event Rundown</title>
 
-  <!-- 🔥 HIDE SCROLLBAR (BUT KEEP SCROLL) -->
   <style>
     .hide-scrollbar {
-      scrollbar-width: none;        /* Firefox */
-      -ms-overflow-style: none;     /* IE & Edge lama */
+      scrollbar-width: none;
+      -ms-overflow-style: none;
     }
     .hide-scrollbar::-webkit-scrollbar {
-      display: none;                /* Chrome, Safari, Opera */
+      display: none;
+    }
+
+    /* Time column styling */
+    .time-col {
+      min-width: 80px;
+    }
+
+    /* Mobile responsive time */
+    @media (max-width: 576px) {
+      .time-col {
+        text-align: left !important;
+        padding-right: 8px !important;
+        min-width: 70px;
+        font-size: 0.75rem;
+      }
+      
+      .row.mb-4 {
+        align-items: flex-start;
+      }
+    }
+
+    /* Scroll Indicators */
+    .scroll-indicator {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10;
+      transition: opacity 0.3s ease;
+      cursor: pointer;
+    }
+
+    .scroll-indicator-top {
+      top: 0;
+      background: linear-gradient(to bottom, rgba(255,255,255,0.95), transparent);
+      padding: 10px 0 30px 0;
+    }
+
+    .scroll-indicator-bottom {
+      bottom: 0;
+      background: linear-gradient(to top, rgba(255,255,255,0.95), transparent);
+      padding: 30px 0 10px 0;
+    }
+
+    .scroll-arrow {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #36AFB2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 8px rgba(54, 175, 178, 0.3);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .scroll-arrow:hover {
+      background: #2a8a8d;
+      transform: scale(1.1);
+    }
+
+    .scroll-arrow:active {
+      transform: scale(0.95);
+    }
+
+    .scroll-arrow svg {
+      width: 20px;
+      height: 20px;
+      fill: white;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(5px); }
+    }
+
+    .scroll-indicator-bottom .scroll-arrow {
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes bounceUp {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    .scroll-indicator-top .scroll-arrow {
+      animation: bounceUp 2s infinite;
     }
   </style>
 </head>
@@ -71,357 +156,499 @@
 
     <!-- DAY 1 -->
     <div class="tab-pane fade show active" id="day1">
+      <div style="position: relative;">
+        
+        <!-- Top Scroll Indicator -->
+        <div class="scroll-indicator scroll-indicator-top" id="scrollTopDay1" style="opacity: 0;">
+          <div class="scroll-arrow">
+            <svg viewBox="0 0 24 24">
+              <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/>
+            </svg>
+          </div>
+        </div>
 
-      <!-- 🔥 SCROLL AREA (VERTICAL, NO INDICATOR) -->
-      <div
-        class="hide-scrollbar"
-        style="
-          height: 55vh;
-          overflow-y: auto;
-          overflow-x: hidden;
-          padding-right: 8px;
-          -webkit-overflow-scrolling: touch;
-        "
-      >
-        <!-- FIX BOOTSTRAP ROW NEGATIVE MARGIN -->
-        <div class="container-fluid px-0">
+        <!-- SCROLL AREA -->
+        <div
+          class="hide-scrollbar scroll-content"
+          id="scrollDay1"
+          style="
+            height: 55vh;
+            overflow-y: auto;
+            overflow-x: hidden;
+            padding-right: 8px;
+            -webkit-overflow-scrolling: touch;
+          "
+        >
+          <div class="container-fluid px-0">
 
-          <!-- Label -->
-        <div class="d-flex justify-content-center align-items-center mb-4">
+            <!-- Label -->
+            <div class="d-flex justify-content-center align-items-center mb-4">
             <img
                 src="{{ asset('images/schedule/day-1.png') }}"
                 alt="Day 1"
                 style="height: 150px; width: auto;"
             />
+            </div>
+
+            <!-- ITEM -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                11.00 – 11.45
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white" style="background:#36AFB2;">
+                  <div class="card-body py-2">
+                    <small class="fw-bold">Hari ke 1</small>
+                    <p class="small mb-0">
+                      Talkshow 1 – Gizi Anak untuk Masa Depan BGN<br>
+                      (RS Brawijaya – dr. Gizi – Tasya Kamila)
+                    </p>
+
+                    <div class="border-top border-white border-2 my-3"></div>
+
+                    <small class="fw-bold">Hari ke 2</small>
+                    <p class="small mb-0">
+                      Kulit Sehat, Anak Hebat – BeeMe<br>
+                      (Annisa Azizah – Kemenkes)
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- BREAK -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                11.00 - 11.45
+              </div>
+              <div class="col-9 col-sm-9">
+                <span
+                  class="badge rounded-pill px-4 py-2 fw-semibold"
+                  style="background:#e0f5f6; color:#36AFB2;"
+                >
+                  Istirahat / Games
+                </span>
+              </div>
+            </div>
+
+            <!-- ITEM -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                12.00 – 12.45
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white" style="background:#36AFB2;">
+                  <div class="card-body py-2">
+                    <small class="fw-bold">Hari ke 1</small>
+                    <p class="small mb-0">
+                      Talkshow 2 – Tampil Maksimal di Tahun Baru<br>
+                      (Benings – dr. Okky – BPOM)
+                    </p>
+
+                    <div class="border-top border-white border-2 my-3"></div>
+
+                    <small class="fw-bold">Hari ke 2</small>
+                    <p class="small mb-0">
+                      Resep Diet Anti Gagal – Hotto / Flimty<br>
+                      (Founder + Saykoji)
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- BREAK -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                12.45 - 13.00
+              </div>
+              <div class="col-9 col-sm-9">
+                <span
+                  class="badge rounded-pill px-4 py-2 fw-semibold"
+                  style="background:#e0f5f6; color:#36AFB2;"
+                >
+                  Istirahat / Games
+                </span>
+              </div>
+            </div>
+
+            <!-- ITEM -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                13.00 - 13.45
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white" style="background:#36AFB2;">
+                  <div class="card-body py-2">
+                    <small class="fw-bold">Hari ke 1</small>
+                    <p class="small mb-0">
+                      Talkshow 3 - Finansial Sehat, Karir Melesat<br>
+                      (Prita Ghozie) Pegadaian / Asuransi
+                    </p>
+
+                    <div class="border-top border-white border-2 my-3"></div>
+
+                    <small class="fw-bold">Hari ke 2</small>
+                    <p class="small mb-0">
+                      Talkshow 3 - Embrace Your Beauty, Age Gracefully Aesthetic<br>
+                      (dr Ayu) Heny Harun
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- BREAK -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                13.45 - 14.00
+              </div>
+              <div class="col-9 col-sm-9">
+                <span
+                  class="badge rounded-pill px-4 py-2 fw-semibold"
+                  style="background:#e0f5f6; color:#36AFB2;"
+                >
+                  Istirahat / Games
+                </span>
+              </div>
+            </div>
+
+            <!-- BOOTH -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                14.00 – 16.30
+              </div>
+              <div class="col-9 col-sm-9">
+                <span
+                  class="badge rounded-pill px-4 py-2 fw-semibold text-white"
+                  style="background:#36AFB2;"
+                >
+                  Booth Activation
+                </span>
+              </div>
+            </div>
+
+            <!-- ITEM -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                16.30 - 18.00
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white" style="background:#36AFB2;">
+                  <div class="card-body py-2">
+                    <small class="fw-bold">Hari ke 1</small>
+                    <p class="small mb-0">
+                      Talkshow 4 - Smart and Happy Parenting<br>
+                      (dr Aisah Dahlan)
+                    </p>
+
+                    <div class="border-top border-white border-2 my-3"></div>
+
+                    <small class="fw-bold">Hari ke 2</small>
+                    <p class="small mb-0">
+                      Talkshow 4 - Badan Anti Tumbang di Tahun Baru<br>
+                      Brian Bildt - Prima Fit Life Coach *dr Adrian Setiaji (@DokterMedok)*
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
         </div>
 
-
-          <!-- ITEM -->
-          <div class="row mb-4 ">
-            <div class="col-2 text-end text-muted small">
-              11.00 – 11.45
-            </div>
-            <div class="col-9" style="w-100%">
-              <div class="card border-0 text-white" style="background:#36AFB2;">
-                <div class="card-body py-2">
-                  <small class="fw-bold">Hari ke 1</small>
-                  <p class="small mb-0">
-                    Talkshow 1 – Gizi Anak untuk Masa Depan BGN<br>
-                    (RS Brawijaya – dr. Gizi – Tasya Kamila)
-                  </p>
-
-                  <div class="border-top border-white border-2 my-3"></div>
-
-                  <small class="fw-bold">Hari ke 2</small>
-                  <p class="small mb-0">
-                    Kulit Sehat, Anak Hebat – BeeMe<br>
-                    (Annisa Azizah – Kemenkes)
-                  </p>
-                </div>
-              </div>
-            </div>
+        <!-- Bottom Scroll Indicator -->
+        <div class="scroll-indicator scroll-indicator-bottom" id="scrollBottomDay1">
+          <div class="scroll-arrow">
+            <svg viewBox="0 0 24 24">
+              <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+            </svg>
           </div>
-
-          <!-- BREAK -->
-          <div class="row mb-4">
-            <div class="col-2 text-end text-muted small">
-              11.00 - 11.45
-            </div>
-            <div class="col-9">
-              <span
-                class="badge rounded-pill px-4 py-2 fw-semibold"
-                style="background:#e0f5f6; color:#36AFB2;"
-              >
-                Istirahat / Games
-              </span>
-            </div>
-          </div>
-
-          <!-- ITEM -->
-          <div class="row mb-4">
-            <div class="col-2 text-end text-muted small">
-              12.00 – 12.45
-            </div>
-            <div class="col-9">
-              <div class="card border-0 text-white" style="background:#36AFB2;">
-                <div class="card-body py-2">
-                  <small class="fw-bold">Hari ke 1</small>
-                  <p class="small mb-0">
-                    Talkshow 2 – Tampil Maksimal di Tahun Baru<br>
-                    (Benings – dr. Okky – BPOM)
-                  </p>
-
-                  <div class="border-top border-white border-2 my-3"></div>
-
-                  <small class="fw-bold">Hari ke 2</small>
-                  <p class="small mb-0">
-                    Resep Diet Anti Gagal – Hotto / Flimty<br>
-                    (Founder + Saykoji)
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- BREAK -->
-          <div class="row mb-4">
-            <div class="col-2 text-end text-muted small">
-              12.45 - 13.00
-            </div>
-            <div class="col-9">
-              <span
-                class="badge rounded-pill px-4 py-2 fw-semibold"
-                style="background:#e0f5f6; color:#36AFB2;"
-              >
-                Istirahat / Games
-              </span>
-            </div>
-          </div>
-
-          <!-- ITEM -->
-          <div class="row mb-4">
-            <div class="col-2 text-end text-muted small">
-              13.00 - 13.45
-            </div>
-            <div class="col-9">
-              <div class="card border-0 text-white" style="background:#36AFB2;">
-                <div class="card-body py-2">
-                  <small class="fw-bold">Hari ke 1</small>
-                  <p class="small mb-0">
-                    Talkshow 3 - Finansial Sehat, Karir Melesat<br>
-                    (Prita Ghozie) Pegadaian / Asuransi
-                  </p>
-
-                  <div class="border-top border-white border-2 my-3"></div>
-
-                  <small class="fw-bold">Hari ke 2</small>
-                  <p class="small mb-0">
-                    Talkshow 3 - Embrace Your Beauty, Age Gracefully Aesthetic<br>
-                    (dr Ayu) Heny Harun
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- BREAK -->
-          <div class="row mb-4">
-            <div class="col-2 text-end text-muted small">
-              13.45 - 14.00
-            </div>
-            <div class="col-9">
-              <span
-                class="badge rounded-pill px-4 py-2 fw-semibold"
-                style="background:#e0f5f6; color:#36AFB2;"
-              >
-                Istirahat / Games
-              </span>
-            </div>
-          </div>
-
-          <!-- BOOTH -->
-          <div class="row mb-4">
-            <div class="col-2 text-end text-muted small">
-              14.00 – 16.30
-            </div>
-            <div class="col-9">
-              <span
-                class="badge rounded-pill px-4 py-2 fw-semibold text-white"
-                style="background:#36AFB2;"
-              >
-                Booth Activation
-              </span>
-            </div>
-          </div>
-
-          <!-- ITEM -->
-          <div class="row mb-4">
-            <div class="col-2 text-end text-muted small">
-              16.30 - 18.00
-            </div>
-            <div class="col-9">
-              <div class="card border-0 text-white" style="background:#36AFB2;">
-                <div class="card-body py-2">
-                  <small class="fw-bold">Hari ke 1</small>
-                  <p class="small mb-0">
-                    Talkshow 4 - Smart and Happy Parenting<br>
-                    (dr Aisah Dahlan)
-                  </p>
-
-                  <div class="border-top border-white border-2 my-3"></div>
-
-                  <small class="fw-bold">Hari ke 2</small>
-                  <p class="small mb-0">
-                    Talkshow 4 - Badan Anti Tumbang di Tahun Baru<br>
-                    Brian Bildt - Prima Fit Life Coach *dr Adrian Setiaji (@DokterMedok)*
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
         </div>
+
       </div>
-      <!-- END SCROLL AREA -->
-
     </div>
 
     <!-- DAY 2 -->
     <div class="tab-pane fade" id="day2">
-      <!-- 🔥 SCROLL AREA (VERTICAL, NO INDICATOR) -->
-      <div
-        class="hide-scrollbar"
-        style="
-          height: 55vh;
-          overflow-y: auto;
-          overflow-x: hidden;
-          padding-right: 8px;
-          -webkit-overflow-scrolling: touch;
-        "
-      >
-        <!-- FIX BOOTSTRAP ROW NEGATIVE MARGIN -->
-        <div class="container-fluid px-0">
+      <div style="position: relative;">
+        
+        <!-- Top Scroll Indicator -->
+        <div class="scroll-indicator scroll-indicator-top" id="scrollTopDay2" style="opacity: 0;">
+          <div class="scroll-arrow">
+            <svg viewBox="0 0 24 24">
+              <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/>
+            </svg>
+          </div>
+        </div>
 
-          <!-- Label -->
-        <div class="d-flex justify-content-center align-items-center mb-4">
+        <!-- SCROLL AREA -->
+        <div
+          class="hide-scrollbar scroll-content"
+          id="scrollDay2"
+          style="
+            height: 55vh;
+            overflow-y: auto;
+            overflow-x: hidden;
+            padding-right: 8px;
+            -webkit-overflow-scrolling: touch;
+          "
+        >
+          <div class="container-fluid px-0">
+
+            <!-- Label -->
+            <div class="d-flex justify-content-center align-items-center mb-4">
             <img
                 src="{{ asset('images/schedule/day-2.png') }}"
                 alt="Day 1"
                 style="height: 150px; width: auto;"
             />
+            </div>
+
+            <!-- ITEM -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                09.00 - 11.00
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white" style="background:#36AFB2;">
+                  <div class="card-body py-2">
+                    <small class="fw-bold">Hari ke 1</small>
+                    <p class="small mb-0">
+                      Challenge Hyrox #1 Double Mix - 50
+                    </p>
+
+                    <div class="border-top border-white border-2 my-3"></div>
+
+                    <small class="fw-bold">Hari ke 2</small>
+                    <p class="small mb-0">
+                      Challenge Hyrox #4 Single - 50
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- BREAK -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                11.00 - 11.30
+              </div>
+              <div class="col-9 col-sm-9">
+                <span
+                  class="badge rounded-pill px-4 py-2 fw-semibold"
+                  style="background:#e0f5f6; color:#36AFB2;"
+                >
+                  Istirahat / Games
+                </span>
+              </div>
+            </div>
+
+            <!-- ITEM -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                11.30 - 14.00
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white" style="background:#36AFB2;">
+                  <div class="card-body py-2">
+                    <small class="fw-bold">Hari ke 1</small>
+                    <p class="small mb-0">
+                      Challenge / Games untuk pengunjung
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ITEM -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                14.00 - 16.00
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white" style="background:#36AFB2;">
+                  <div class="card-body py-2">
+                    <small class="fw-bold">Hari ke 1</small>
+                    <p class="small mb-0">
+                      Challenge Hyrox #2 Double Man - 50
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- BREAK -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                16.00 - 16.30
+              </div>
+              <div class="col-9 col-sm-9">
+                <span
+                  class="badge rounded-pill px-4 py-2 fw-semibold"
+                  style="background:#e0f5f6; color:#36AFB2;"
+                >
+                  Istirahat / Games
+                </span>
+              </div>
+            </div>
+
+            <!-- ITEM -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                16.30 - 19.00
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white" style="background:#36AFB2;">
+                  <div class="card-body py-2">
+                    <small class="fw-bold">Hari ke 1</small>
+                    <p class="small mb-0">
+                      Challenge / Games untuk pengunjung
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ITEM -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                19.00 - 21.00
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white" style="background:#36AFB2;">
+                  <div class="card-body py-2">
+                    <small class="fw-bold">Hari ke 1</small>
+                    <p class="small mb-0">
+                      Challenge Hyrox #3 Double Woman - 50
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
 
-          <!-- ITEM -->
-          <div class="row mb-4">
-            <div class="col-2 text-end text-muted small">
-              09.00 - 11.00
-            </div>
-            <div class="col-9">
-              <div class="card border-0 text-white" style="background:#36AFB2;">
-                <div class="card-body py-2">
-                  <small class="fw-bold">Hari ke 1</small>
-                  <p class="small mb-0">
-                    Challenge Hyrox #1 Double Mix - 50
-                  </p>
-
-                  <div class="border-top border-white border-2 my-3"></div>
-
-                  <small class="fw-bold">Hari ke 2</small>
-                  <p class="small mb-0">
-                    Challenge Hyrox #4 Single - 50
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- BREAK -->
-          <div class="row mb-4">
-            <div class="col-2 text-end text-muted small">
-              11.00 - 11.30
-            </div>
-            <div class="col-9">
-              <span
-                class="badge rounded-pill px-4 py-2 fw-semibold"
-                style="background:#e0f5f6; color:#36AFB2;"
-              >
-                Istirahat / Games
-              </span>
-            </div>
-          </div>
-
-          <!-- ITEM -->
-          <div class="row mb-4">
-            <div class="col-2 text-end text-muted small">
-              11.30 - 14.00
-            </div>
-            <div class="col-9">
-              <div class="card border-0 text-white" style="background:#36AFB2;">
-                <div class="card-body py-2">
-                  <small class="fw-bold">Hari ke 1</small>
-                  <p class="small mb-0">
-                    Challenge / Games untuk pengunjung
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- ITEM -->
-          <div class="row mb-4">
-            <div class="col-2 text-end text-muted small">
-              14.00 - 16.00
-            </div>
-            <div class="col-9">
-              <div class="card border-0 text-white" style="background:#36AFB2;">
-                <div class="card-body py-2">
-                  <small class="fw-bold">Hari ke 1</small>
-                  <p class="small mb-0">
-                    Challenge Hyrox #2 Double Man - 50
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- BREAK -->
-          <div class="row mb-4">
-            <div class="col-2 text-end text-muted small">
-              16.00 - 16.30
-            </div>
-            <div class="col-9">
-              <span
-                class="badge rounded-pill px-4 py-2 fw-semibold"
-                style="background:#e0f5f6; color:#36AFB2;"
-              >
-                Istirahat / Games
-              </span>
-            </div>
-          </div>
-
-          <!-- ITEM -->
-          <div class="row mb-4">
-            <div class="col-2 text-end text-muted small">
-              16.30 - 19.00
-            </div>
-            <div class="col-9">
-              <div class="card border-0 text-white" style="background:#36AFB2;">
-                <div class="card-body py-2">
-                  <small class="fw-bold">Hari ke 1</small>
-                  <p class="small mb-0">
-                    Challenge / Games untuk pengunjung
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- ITEM -->
-          <div class="row mb-4">
-            <div class="col-2 text-end text-muted small">
-              19.00 - 21.00
-            </div>
-            <div class="col-9">
-              <div class="card border-0 text-white" style="background:#36AFB2;">
-                <div class="card-body py-2">
-                  <small class="fw-bold">Hari ke 1</small>
-                  <p class="small mb-0">
-                    Challenge Hyrox #3 Double Woman - 50
-                  </p>
-                </div>
-              </div>
-            </div>
+        <!-- Bottom Scroll Indicator -->
+        <div class="scroll-indicator scroll-indicator-bottom" id="scrollBottomDay2">
+          <div class="scroll-arrow">
+            <svg viewBox="0 0 24 24">
+              <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+            </svg>
           </div>
         </div>
+
       </div>
-      <!-- END SCROLL AREA -->
     </div>
 
   </div>
 </div>
 
 <!-- Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+
+<script>
+  function updateScrollIndicators(scrollEl, topIndicator, bottomIndicator) {
+    const scrollTop = scrollEl.scrollTop;
+    const scrollHeight = scrollEl.scrollHeight;
+    const clientHeight = scrollEl.clientHeight;
+    const scrollBottom = scrollHeight - scrollTop - clientHeight;
+
+    // Show top indicator if not at top
+    if (scrollTop > 10) {
+      topIndicator.style.opacity = '1';
+    } else {
+      topIndicator.style.opacity = '0';
+    }
+
+    // Show bottom indicator if not at bottom
+    if (scrollBottom > 10) {
+      bottomIndicator.style.opacity = '1';
+    } else {
+      bottomIndicator.style.opacity = '0';
+    }
+  }
+
+  function smoothScrollTo(element, target, duration) {
+    const start = element.scrollTop;
+    const change = target - start;
+    const startTime = performance.now();
+
+    function animateScroll(currentTime) {
+      const elapsed = currentTime - startTime;
+      const progress = Math.min(elapsed / duration, 1);
+      
+      // Easing function (easeInOutQuad)
+      const easeProgress = progress < 0.5
+        ? 2 * progress * progress
+        : 1 - Math.pow(-2 * progress + 2, 2) / 2;
+      
+      element.scrollTop = start + change * easeProgress;
+
+      if (progress < 1) {
+        requestAnimationFrame(animateScroll);
+      }
+    }
+
+    requestAnimationFrame(animateScroll);
+  }
+
+  // Day 1
+  const scrollDay1 = document.getElementById('scrollDay1');
+  const scrollTopDay1 = document.getElementById('scrollTopDay1');
+  const scrollBottomDay1 = document.getElementById('scrollBottomDay1');
+
+  scrollDay1.addEventListener('scroll', () => {
+    updateScrollIndicators(scrollDay1, scrollTopDay1, scrollBottomDay1);
+  });
+
+  // Click handlers for Day 1
+  scrollTopDay1.addEventListener('click', () => {
+    smoothScrollTo(scrollDay1, 0, 500);
+  });
+
+  scrollBottomDay1.addEventListener('click', () => {
+    smoothScrollTo(scrollDay1, scrollDay1.scrollHeight, 500);
+  });
+
+  // Initial check for Day 1
+  setTimeout(() => {
+    updateScrollIndicators(scrollDay1, scrollTopDay1, scrollBottomDay1);
+  }, 100);
+
+  // Day 2
+  const scrollDay2 = document.getElementById('scrollDay2');
+  const scrollTopDay2 = document.getElementById('scrollTopDay2');
+  const scrollBottomDay2 = document.getElementById('scrollBottomDay2');
+
+  scrollDay2.addEventListener('scroll', () => {
+    updateScrollIndicators(scrollDay2, scrollTopDay2, scrollBottomDay2);
+  });
+
+  // Click handlers for Day 2
+  scrollTopDay2.addEventListener('click', () => {
+    smoothScrollTo(scrollDay2, 0, 500);
+  });
+
+  scrollBottomDay2.addEventListener('click', () => {
+    smoothScrollTo(scrollDay2, scrollDay2.scrollHeight, 500);
+  });
+
+  // Check indicators when switching tabs
+  document.querySelectorAll('[data-bs-toggle="pill"]').forEach(tab => {
+    tab.addEventListener('shown.bs.tab', (e) => {
+      if (e.target.getAttribute('data-bs-target') === '#day1') {
+        setTimeout(() => {
+          updateScrollIndicators(scrollDay1, scrollTopDay1, scrollBottomDay1);
+        }, 100);
+      } else if (e.target.getAttribute('data-bs-target') === '#day2') {
+        setTimeout(() => {
+          updateScrollIndicators(scrollDay2, scrollTopDay2, scrollBottomDay2);
+        }, 100);
+      }
+    });
+  });
+</script>
 
 </body>
 </html>
