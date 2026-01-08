@@ -5,7 +5,7 @@
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="{{ asset('images/favicon.png') }}" type="image/gif" sizes="20x20">
+<link rel="icon" href="{{ asset('images\wellnest-logo.png') }}" type="image/gif" sizes="20x20">
 
 <!-- Styles -->
 <link rel="stylesheet" href="{{ asset('css/jquery.fancybox.min.css') }}">
@@ -40,7 +40,7 @@
 <div class="page-wrapper min-vh-100 pb-4" style="background-color: #282828ef;">
 
     <!-- 🧱 BAGIAN PUTIH DI TENGAH -->
-    <div class="content-wrapper mx-auto" 
+    <div class="content-wrapper mx-auto"
          style="background:#fff; max-width:700px; width:100%;">
          @include('layouts.header')
         {{-- ✅ ISI HALAMAN --}}
