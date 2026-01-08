@@ -1,6 +1,6 @@
 @extends('layouts.app')
 @section('title')
-  Exhibitor Registration - Indonesia International Halal Festival
+  Exhibitor Registration - Wellnest Festival 2026
 @endsection
 
 
@@ -25,10 +25,10 @@
                       <span class="badge bg-dark mb-2 px-3 py-1">EXHIBITOR REGISTER PAGE</span>
                       <!-- <h1>EXHIBITOR</h1> -->
                     </div>
-                    
+
                     <form method="POST" action="{{ route('register') }}">
                         @csrf
-        
+
                         <div class="mb-3 text-start">
                             <label for="name" class="form-label">{{ __('NAME') }}</label>
                             <input id="name" type="text" class="form-control"  name="name" value="{{ old('name') }}" autofocus autocomplete="name"  placeholder="Enter Name" required>
@@ -43,7 +43,7 @@
                                 <p class="input-register-error">*{{ $message }}</p>
                             @enderror
                         </div>
-        
+
                         <div class="mb-3 text-start">
                             <label for="password" class="form-label">{{ __('PASSWORD') }}</label>
                             <input id="password" type="password" class="form-control" name="password" placeholder="Enter Password" required autocomplete="new-password">
@@ -52,20 +52,20 @@
                         <div class="mb-3 text-start">
                             <label for="password_confirmation" class="form-label">{{ __('RE-ENTER PASSWORD') }}</label>
                             <input id="password_confirmation" type="password" class="form-control" name="password_confirmation" placeholder="Re Enter Password" required autocomplete="new-password">
-                            
+
                             @error('password')
                                 <p class="input-register-error">*{{ $message }}</p>
                             @enderror
-                        </div>                        
-        
+                        </div>
+
                         <div class="btn-container mt-3">
                             <button type="submit" class="btn btn-register w-100">{{ __('Register') }}</button>
                         </div>
                         <p class="mt-3">
-                            <span>Have an account?</span>  
+                            <span>Have an account?</span>
                             <a class="fw-bold text-decoration-underline text-dark" href="{{ route('exhibitor.login') }}">Login</a>
                         </p>
-                        
+
                     </form>
                 </div>
             </div>

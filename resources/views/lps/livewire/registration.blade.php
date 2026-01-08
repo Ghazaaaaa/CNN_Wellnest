@@ -154,7 +154,7 @@
             </div>
             <div class="form-header mb-4">
                 <span class="badge bg-dark mb-2 px-3 py-1">SELECT TICKET</span>
-                <h3>INDONESIA INTERNATIONAL HALAL FESTIVAL 2025 </h3>
+                <h3>Wellnest Festival 2026 2025 </h3>
                 <br>
             </div>
             @if ($orders != null)
@@ -218,30 +218,30 @@
                                                             <h5 class="mb-0 fw-bold">
                                                                 <i class="bi bi-info-circle-fill text-primary me-2"></i> Notes
                                                             </h5>
-                                                        
+
                                                             <p class="mb-1 text-muted">
                                                                 Please download or take a screenshot of this QR code
                                                             </p>
-                                                        
+
                                                             <hr class="my-1">
-                                                        
+
                                                             <p class="mb-0 text-muted mt-0">
                                                                 Silakan unduh atau tangkap layar (screenshot) QR code ini
                                                             </p>
                                                         </div>
-                                                        
-                                                        <img 
-                                                            class="img-fluid mb-3" 
-                                                            style="max-width: 400px;" 
-                                                            src="{{ route('visitor.getVisitorQr', ['registrationNumber' => $order->registration_number, 'visitorOrderDetailId' => $orderDetail->id]) }}" 
+
+                                                        <img
+                                                            class="img-fluid mb-3"
+                                                            style="max-width: 400px;"
+                                                            src="{{ route('visitor.getVisitorQr', ['registrationNumber' => $order->registration_number, 'visitorOrderDetailId' => $orderDetail->id]) }}"
                                                             alt="QR Code">
                                                         <br>
-                                                        <a href="{{ route('visitor.getVisitorQr', ['registrationNumber' => $order->registration_number, 'visitorOrderDetailId' => $orderDetail->id, 'download' => 1]) }}" 
-                                                           class="btn btn-outline-primary mb-3" 
+                                                        <a href="{{ route('visitor.getVisitorQr', ['registrationNumber' => $order->registration_number, 'visitorOrderDetailId' => $orderDetail->id, 'download' => 1]) }}"
+                                                           class="btn btn-outline-primary mb-3"
                                                            download="QR_{{$orderDetail->visitorProduct->name ."_".$order->visitor->name ."_". $order->registration_number }}.png">
                                                             Download QR
                                                         </a>
-                                                    
+
                                                         <div>
                                                             <h5 class="fw-bold text-uppercase fs-1 mb-0">
                                                                 {{ $orderDetail->visitorProduct->name }}
@@ -253,7 +253,7 @@
                                                                 {{ $order->visitor->name }}
                                                             </h5>
                                                         </div>
-                                                    
+
                                                         <p class="text-muted mb-0 ">
                                                             Reg. Number: {{ $order->registration_number }}
                                                         </p>
@@ -261,8 +261,8 @@
                                                             QR Number: {{ $orderDetail->visitorVisitorQr->visitorQr->index }}
                                                         </p>
                                                     </div>
-                                                    
-                                                    
+
+
                                                     <div class="modal-footer">
                                                         <button type="button" class="btn btn-secondary"
                                                             data-bs-dismiss="modal">Close</button>
@@ -340,7 +340,7 @@
         <div id="stepPayment">
             <div class="form-header mb-4">
                 <span class="badge bg-dark mb-2 px-3 py-1">Booking Success</span>
-                <h3>INDONESIA INTERNATIONAL HALAL FESTIVAL 2025 </h3>
+                <h3>Wellnest Festival 2026 2025 </h3>
                 <br>
             </div>
             <h2 class="fw-bold text-success">Thank You for Your Booking!</h2>

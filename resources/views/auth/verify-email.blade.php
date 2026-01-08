@@ -1,6 +1,6 @@
 @extends('layouts.app')
 @section('title')
-  Email Verification Exhibitor - Indonesia International Halal Festival
+  Email Verification Exhibitor - Wellnest Festival 2026
 @endsection
 
 
@@ -50,12 +50,12 @@
                     </div>
                     <form method="POST" action="{{ route('logout') }}">
                         @csrf
-            
+
                         <button type="submit" class="btn btn-danger">
                             {{ __('Log Out') }}
                         </button>
                     </form>
-                    
+
 
                 </div>
             </div>

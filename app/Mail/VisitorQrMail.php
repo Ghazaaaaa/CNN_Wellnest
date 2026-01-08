@@ -49,18 +49,18 @@ class VisitorQrMail extends Mailable
                     'visitorVisitorQr' => $this->visitorVisitorQr,
                     'qrCid' => null,
                 ])
-                ->subject('QR Code - Indonesia International Halal Festival 2025');
+                ->subject('QR Code - Wellnest Festival 2026');
         }
 
-        $cid = 'qr_' . $this->visitorVisitorQr->visitorQr->index . '@halalexpo.id'; 
-        $this->qrCid = "cid:$cid"; 
+        $cid = 'qr_' . $this->visitorVisitorQr->visitorQr->index . '@halalexpo.id';
+        $this->qrCid = "cid:$cid";
 
         // QR File title
         $safeProduct = preg_replace('/[^A-Za-z0-9_\-]/', '_', $this->visitorVisitorQr->visitorOrderDetail->visitorProduct->name ?? 'Product');
         $safeName = preg_replace('/[^A-Za-z0-9_\-]/', '_', $this->visitorVisitorQr->visitorOrder->visitor->name ?? 'Visitor');
         $visitorQrNumber = $this->visitorVisitorQr->visitorQr->index;
         $downloadName = 'QR_' . $safeProduct . '_' . $safeName . '_' . $this->visitorVisitorQr->visitorOrder->registration_number . '_'. $visitorQrNumber. '.png';
-        
+
         return $this->view('emails.visitor.qr')
             ->with([
                 'visitorVisitorQr' => $this->visitorVisitorQr,
@@ -69,10 +69,10 @@ class VisitorQrMail extends Mailable
             ->withSymfonyMessage(function (Email $message) use ($path, $cid, $downloadName) {
                 $image = new DataPart(fopen($path, 'r'), $downloadName, 'image/png'); // Set 'qr_code.png' di sini
                 $image->asInline();
-                $image->setContentId($cid); 
+                $image->setContentId($cid);
                 $message->addPart($image);
             })
-            ->subject('QR Code - Indonesia International Halal Festival 2025');
+            ->subject('QR Code - Wellnest Festival 2026 2025');
     }
 
 }

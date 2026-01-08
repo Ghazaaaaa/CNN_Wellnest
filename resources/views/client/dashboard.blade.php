@@ -1,6 +1,6 @@
 @extends('layouts.app')
 @section('title')
-Client Dashboard - Indonesia International Halal Festival
+Client Dashboard - Wellnest Festival 2026
 @endsection
 
 @section('styles')

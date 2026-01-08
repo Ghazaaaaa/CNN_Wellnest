@@ -1,6 +1,6 @@
 @extends('layouts.app')
 @section('title')
-    Visitor Registration - Indonesia International Halal Festival
+    Visitor Registration - Wellnest Festival 2026
 @endsection
 
 
