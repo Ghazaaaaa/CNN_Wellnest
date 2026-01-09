@@ -21,29 +21,27 @@
   <style>
     /* ===== VENUE SWIPER FIX ===== */
     .venueSwiper {
-      width: 100%;
-      height: auto;
-    }
-
-    .venueSwiper .swiper-wrapper {
-      height: auto;
+    height: 420px;
     }
 
     .venueSwiper .swiper-slide {
-      height: auto !important;
-      text-align: center;
-      position: relative;
-      padding: 2px 0;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .venue-image-wrapper {
       max-width: 70%;
-      margin: 0 auto;
+      max-height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .venue-image-wrapper img {
-      width: 100%;
-      height: auto;
+      max-height: 100%;
+      width: auto;
       object-fit: contain;
     }
   </style>
@@ -51,11 +49,11 @@
 
 <body style="overflow-x: hidden;">
 
-<div class="upcoming-event-section mt-4">
+<div class="upcoming-event-section mt-4"  style="background-color:#36AFB2; max-height:500px; overflow:hidden;">
   <div class="container">
 
-    <h4 class="fw-bold" style="color:#36AFB2; font-size:2rem;">
-      Layout Venue
+    <h4 class="fw-bold pt-4" style="color:#FFFFFF; font-size:2rem;">
+      Venue
     </h4>
 
     <!-- Swiper -->
@@ -69,19 +67,18 @@
             <img
               src="{{ asset('images/v2/vanue.png') }}"
               alt="Venue Layout"
-              class="img-fluid rounded-4"
             />
           </div>
 
           <!-- LABEL (tetap di bawah kiri) -->
-          <div class="position-absolute bottom-0 start-0 m-3" style="z-index:10;">
+          <!-- <div class="position-absolute bottom-0 start-0 m-3" style="z-index:10;">
             <span
               class="px-4 py-2 fw-semibold text-white"
               style="background:#36AFB2; border-radius:10px;"
             >
               VENUE
             </span>
-          </div>
+          </div> -->
 
         </div>
 
@@ -91,20 +88,20 @@
 
           <div class="venue-image-wrapper">
             <img
-              src="{{ asset('images/v2/vanue.png') }}"
+              src="{{ asset('images/v2/Logo SQ Dome Putih Transparent 3.png') }}"
               alt="Exhibition Layout"
               class="img-fluid rounded-4"
             />
           </div>
 
-          <div class="position-absolute bottom-0 start-0 m-3" style="z-index:10;">
+          <!-- <div class="position-absolute bottom-0 start-0 m-3" style="z-index:10;">
             <span
               class="px-4 py-2 fw-semibold text-white"
               style="background:#36AFB2; border-radius:10px;"
             >
               EXHIBITION
             </span>
-          </div>
+          </div> -->
 
         </div>
 
@@ -113,20 +110,43 @@
 
           <div class="venue-image-wrapper">
             <img
-              src="{{ asset('images/v2/vanue.png') }}"
+              src="{{ asset('images/v2/Logo-dome- 3.png') }}"
               alt="Stage Layout"
               class="img-fluid rounded-4"
             />
           </div>
 
-          <div class="position-absolute bottom-0 start-0 m-3" style="z-index:10;">
+          <!-- <div class="position-absolute bottom-0 start-0 m-3" style="z-index:10;">
             <span
               class="px-4 py-2 fw-semibold text-white"
               style="background:#36AFB2; border-radius:10px;"
             >
               STAGE
             </span>
+          </div> -->
+
+        </div>
+
+
+        <!-- SLIDE 4 -->
+        <div class="swiper-slide">
+
+          <div class="venue-image-wrapper">
+            <img
+              src="{{ asset('images/v2/LOGO-SQ 3.png') }}"
+              alt="Stage Layout"
+              class="img-fluid rounded-4"
+            />
           </div>
+
+          <!-- <div class="position-absolute bottom-0 start-0 m-3" style="z-index:10;">
+            <span
+              class="px-4 py-2 fw-semibold text-white"
+              style="background:#36AFB2; border-radius:10px;"
+            >
+              STAGE
+            </span>
+          </div> -->
 
         </div>
 
@@ -149,8 +169,15 @@
       spaceBetween: 20,
       loop: true,
       centeredSlides: true,
-      autoHeight: true, // 🔥 KUNCI UTAMA
       grabCursor: true,
+
+      /* 🔥 AUTOPLAY */
+      autoplay: {
+        delay: 3000,              // 3 detik per slide
+        disableOnInteraction: false, // tetap jalan walau di-drag
+      },
+
+      speed: 800, // transisi halus (ms)
     });
   });
 </script>

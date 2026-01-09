@@ -184,26 +184,82 @@ Indonesia International Halal Festival
                 ],
               ],
             ],
+            [
+              'title' => 'Push Up',
+              'image' => 'activity7.png',
+              'is_free' => true,
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+              'content' => [
+                'intro' => 'Lorem ipsum dolor sit amet consectetur. Eros volutpat vulputate diam blandit aliquam nunc mauris arcu laoreet. Pharetra nulla aliquet eget amet consequat curabitur eu. Turpis nisl tempor nascetur amet urna libero rhoncus.',
+                'sections' => [
+                  [
+                    'heading' => 'Why It Matters for Brands:',
+                    'bullets' => [
+                      'Menjangkau audiens health-conscious & familyoriented',
+                      'Membangun trust, credibility, dan social impact perception',
+                      'Relevan untuk brand yang ingin diasosiasikan dengan edukasi dan kepedulian kesehatan',
+                    ],
+                  ],
+                  [
+                    'heading' => 'Brand Integration Opportunity:',
+                    'bullets' => [
+                      'Healthcare & pharmaceutical brands',
+                      'Health insurance & medical services',
+                      'Wellness diagnostics & preventive care brands',
+                    ],
+                  ],
+                ],
+              ],
+            ],
+            [
+              'title' => 'GOLF SIMULATOR',
+              'image' => 'activity8.png',
+              'is_free' => true,
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+              'content' => [
+                'intro' => 'Golf Simulator Booth menghadirkan pengalaman immersive yang menghubungkan olahraga, presisi, dan lifestyle wellness dalam satu aktivitas interaktif. Melalui simulasi golf berbasis teknologi, pengunjung dapat merasakan pengalaman bermain yang fun, terukur, dan relevan—baik untuk pemula maupun enthusiast— menciptakan momen playful engagement yang kompetitif sekaligus reflektif terhadap gaya hidup aktif.',
+                'sections' => [
+                  [
+                    'heading' => 'Why It Matters for Brands:',
+                    'bullets' => [
+                      'Menjangkau male, professional, dan lifestyle-driven audience dengan brand affinity tinggi',
+                      'Pengalaman experiential & skill-based yang meningkatkan engagement dan dwell time',
+                      'Asosiasi kuat dengan performance, focus, leisure, dan aspirational lifestyle',
+                    ],
+                  ],
+                  [
+                    'heading' => 'Brand Integration Opportunity:',
+                    'bullets' => [
+                      'Sports & active lifestyle brands',
+                      'Automotive, financial services, & premium lifestyle brands',
+                      'Beverage, wellness, & men’s grooming brands',
+                    ],
+                  ],
+                ],
+              ],
+            ],
           ] as $index => $item)
 
           <!-- CARD -->
-          <div class="card border-1 shadow-sm rounded-5 flex-shrink-0 activity-card">
+          <div class="card border-1 shadow-sm rounded-5 flex-shrink-0 activity-card" style="background-color:#36AFB2;">
 
             <div class="p-3">
               <img
                 src="{{ asset('images/' . $item['image']) }}"
                 class="img-fluid rounded-4 w-100"
-                style="height:180px; object-fit:cover;">
+                style="height:195px; object-fit:cover;">
             </div>
 
             <div class="px-4 pb-4">
-              <h6 class="fw-bold mt-2 text-center" style="color:#36AFB2;">
+              <h6 class="fw-bold mt-2 text-center" style="color:#FFFFFF;">
                 {{ strtoupper($item['title']) }}
               </h6>
 
               <!-- DESKRIPSI -->
               <p class="small mt-3 mb-1 activity-desc"
-                style="color:#36AFB2; text-align: justify;">
+                style="color:#FFFFFF; text-align: justify;">
                 {{ $item['content']['intro'] }}
               </p>
 
@@ -212,7 +268,7 @@ Indonesia International Halal Festival
                 <button
                   type="button"
                   class="btn p-0 activity-more"
-                  style="color:#A0A0A0 !important; font-size:12px; font-weight:600;"
+                  style="color:#FFFFFF !important; font-size:12px; font-weight:600;"
                   data-bs-toggle="modal"
                   data-bs-target="#activityModal{{ $index }}">
                   More
@@ -300,6 +356,365 @@ Indonesia International Halal Festival
     </section>
     <!-- ================= End Activity Section ================= -->
 
+
+
+    <!-- ================= TalkShow Section ================= -->
+    <section class="pt-4" style="background-color:#36AFB2">
+      <div class="container">
+
+        <h4 class="fw-bold mb-3" style="color:#FFFFFF;">Talkshow</h4>
+
+        <!-- SCROLL -->
+        <div class="activity-scroll d-flex flex-nowrap gap-3 pb-3" id="talkshowScroll">
+
+          @foreach ([
+            [
+              'title' => 'GENERASI SEHAT, MASA DEPAN HEBAT',
+              'image' => 'talkshow1.png',
+              'is_free' => true,
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+              'speakers' => [
+                'BUDI GUNADI SADIKIN, MENTERI KESEHATAN INDONESIA (*TBC)',
+                'BRAND REPRESENTATIVE (*TBC)',
+                'AKTRIS & INFLUENCER (*TBC)',
+              ],
+              'speaker_image' => '',
+              'content' => [
+                'intro' => 'Talkshow yang menekankan pentingnya membangun fondasi kesehatan anak sebagai bagian dari kesehatan menyeluruh dan investasi jangka panjang. Bersama representatif dari Brand dan Influencer, dengan dukungan Program Cek Kesehatan Gratis Kemenkes, sesi ini membahas peran keluarga dalam membentuk kebiasaan hidup sehat sejak dini untuk menumbuhkan generasi yang kuat dan berdaya.',
+                'sections' => [
+                  [
+                    'heading' => 'Aktivitas mencakup:',
+                    'bullets' => [
+                      'Talkshow kesehatan & lifestyle',
+                      'Tips make-up & beauty wellness',
+                      'Color analysis session',
+                      'Talkshow finansial keluarga',
+                    ],
+                  ],
+                ],
+              ],
+            ],
+            [
+              'title' => 'GIZI ANAK UNTUK MASA DEPAN',
+              'image' => 'talkshow2.png',
+              'is_free' => true,
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+              'speakers' => [
+                'DADAN HINDAYANA, KEPALA BGN (*TBC)',
+                'TASYA KAMILA, AKTRIS & PENYANYI (*TBC)',
+              ],
+              'speaker_image' => 'talkshow2.2.png',
+              'content' => [
+                'intro' => 'Sesi talkshow yang membahas peran gizi optimal dalam mendukung tumbuh kembang anak dan kesehatan jangka panjang. Bersama BGN, dokter gizi RS Brawijaya, dan Tasya Kamila, audiens diajak memahami kebutuhan nutrisi anak, pola makan seimbang, serta peran orang tua dalam membangun fondasi kesehatan sejak dini.',
+                'sections' => [
+                  [
+                    'heading' => 'Why It Matters for Brands:',
+                    'bullets' => [
+                      'Menjangkau urban active consumers (20–40)',
+                      'High-visibility, high-engagement on-ground exposure',
+                      'Social-first activation yang mendorong UGC, Reels, dan TikTok',
+                    ],
+                  ],
+                  [
+                    'heading' => 'Brand Integration Opportunity:',
+                    'bullets' => [
+                      'Sports nutrition & supplements brands',
+                      'Wearable & fitness tech',
+                      'Hydration, recovery, active lifestyle brands',
+                    ],
+                  ],
+                ],
+              ],
+            ],
+            [
+              'title' => 'TAMPIL MAKSIMAL DI TAHUN BARU',
+              'image' => 'talkshow3.png',
+              'is_free' => true,
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+              'speakers' => [
+                'TARUNA IKRAR, KEPALA BPOM (*TBC)',
+                'DR. OKKY, BENINGS GROUP (*TBC)',
+              ],
+             'speaker_image' => 'talkshow3.2.png',
+              'content' => [
+                'intro' => 'Sesi talkshow yang membahas perawatan diri dan kepercayaan diri menyambut tahun baru. Bersama dr. Okky dari Benings dan figur publik, serta dukungan BPOM, audiens mendapatkan insight tentang perawatan yang aman, berbasis medis, dan sesuai regulasi untuk menunjang penampilan dan kesehatan kulit.',
+                'sections' => [
+                  [
+                    'heading' => 'Why It Matters for Brands:',
+                    'bullets' => [
+                      'Menjangkau female & lifestyle-driven audience dengan high brand affinity',
+                      'Pengalaman high-touch & personal, meningkatkan perceived brand value',
+                      'Natural entry point untuk beauty, fashion, dan personal care brands',
+                    ],
+                  ],
+                  [
+                    'heading' => 'Brand Integration Opportunity:',
+                    'bullets' => [
+                      'Beauty & cosmetics',
+                      'Skincare & personal care',
+                      'Fashion & lifestyle brands',
+                    ],
+                  ],
+                ],
+              ],
+            ],
+            [
+              'title' => 'FINANSIAL SEHAT, KARIR MELESAT',
+              'image' => 'talkshow4.png',
+              'is_free' => true,
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+               'speakers' => [
+                'FINANCIAL PLANNER (*TBC)',
+                'PEGADAIAN / ASURANSI (*TBC)',
+              ],
+             'speaker_image' => '',
+              'content' => [
+                'intro' => 'Sesi talkshow yang membahas keterkaitan antara kesehatan finansial dan perkembangan karier jangka panjang. Bersama Financial Planner dan perwakilan Pegadaian / Asuransi, audiens diajak memahami strategi pengelolaan keuangan yang aman, terencana, dan adaptif terhadap dinamika karier modern—mulai dari budgeting, manajemen risiko, hingga perencanaan masa depan. Talkshow ini memberikan insight praktis yang relevan bagi profesional dan keluarga urban dalam membangun stabilitas finansial sebagai fondasi produktivitas dan kualitas hidup.',
+                'sections' => [
+                  [
+                    'heading' => 'Why It Matters for Brands:',
+                    'bullets' => [
+                      'Menyasar audiens yang health-conscious & wellness-oriented',
+                      'Meningkatkan dwell time dan kualitas interaksi brand',
+                      'Relevan untuk brand yang ingin diasosiasikan dengan recovery & self-care',
+                    ],
+                  ],
+                  [
+                    'heading' => 'Brand Integration Opportunity:',
+                    'bullets' => [
+                      'Wellness & recovery products',
+                      'Herbal, aromatherapy, relaxation brands',
+                      'Health & lifestyle services',
+                    ],
+                  ],
+                ],
+              ],
+            ],
+            [
+              'title' => 'MENTAL HEALTH: STAYING SANE FACING 2026',
+              'image' => 'talkshow5.png',
+              'is_free' => true,
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+              'speakers' => [
+                'YOUNG MENTAL HEALTH PROFESSIONAL (*TBC)',
+              ],
+             'speaker_image' => '',
+              'content' => [
+                'intro' => 'Talkshow yang membahas kesehatan mental keluarga dalam menghadapi tekanan hidup modern menjelang 2026. Bersama professional mental health muda (*tbc), sesi ini mengajak orang tua memahami dinamika emosi anak, membangun komunikasi yang sehat, serta menjaga kewarasan dan keseimbangan mental keluarga di tengah perubahan dan tuntutan zaman.',
+                'sections' => [
+                  [
+                    'heading' => 'Why It Matters for Brands:',
+                    'bullets' => [
+                      'Mendorong UGC secara masif di IG & TikTok',
+                      'High visibility dengan effort rendah bagi pengunjung',
+                      'Ideal untuk brand yang mengejar reach, impressions, dan social buzz',
+                    ],
+                  ],
+                  [
+                    'heading' => 'Brand Integration Opportunity:',
+                    'bullets' => [
+                      'FMCG & lifestyle brands',
+                      'Beauty, fashion, wellness products',
+                      'Campaign-driven or launch-focused brands',
+                    ],
+                  ],
+                ],
+              ],
+            ],
+            [
+              'title' => 'RESEP DIET ANTI GAGAL',
+              'image' => 'talkshow6.png',
+              'is_free' => true,
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+              'speakers' => [
+                'BRAND REPRESENTATIVE',
+                'DR. DIANA F SUGANDA (*TBC)'
+              ],
+              'speaker_image' => '',
+              'content' => [
+                'intro' => 'Talkshow yang membahas strategi diet yang realistis, berkelanjutan, dan tidak menyiksa. Bersama representatif brand dan Dr. Diana Suganda (@dianasuganda) sesi ini mengulas pola makan seimbang, kesalahan umum saat diet, serta pendekatan gaya hidup sehat yang mudah diterapkan dalam keseharian.',
+                'sections' => [
+                  [
+                    'heading' => 'Why It Matters for Brands:',
+                    'bullets' => [
+                      'Menjangkau audiens health-conscious & familyoriented',
+                      'Membangun trust, credibility, dan social impact perception',
+                      'Relevan untuk brand yang ingin diasosiasikan dengan edukasi dan kepedulian kesehatan',
+                    ],
+                  ],
+                  [
+                    'heading' => 'Brand Integration Opportunity:',
+                    'bullets' => [
+                      'Healthcare & pharmaceutical brands',
+                      'Health insurance & medical services',
+                      'Wellness diagnostics & preventive care brands',
+                    ],
+                  ],
+                ],
+              ],
+            ],
+            [
+              'title' => 'BADAN ANTI TUMBANG DI TAHUN BARU',
+              'image' => 'talkshow7.2.png',
+              'is_free' => true,
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+               'speakers' => [
+                'MIZONE BRAND REPRESENTATIVE',
+                'BRIAN BILDT – FOUNDER & PRESIDENT OF PRIMA FIT GROUP',
+                'DR. ADRIAN SETIAJI (@DOKTERMEDOK) (*TBC)'
+              ],
+              'speaker_image' => 'talkshow7.png',
+              'content' => [
+                'intro' => 'Sesi talkshow yang membahas cara menjaga kebugaran tubuh agar tetap kuat dan produktif di tahun baru. Bersama Brian Bildt (Prima Fit Life Coach) , dr. Adrian Setiaji (@DokterMedok), dan representatif dari Mizone, audiens mendapatkan panduan praktis tentang latihan fisik, pencegahan cedera, dan kebiasaan sehat sebagai resolusi berkelanjutan.',
+                'sections' => [
+                  [
+                    'heading' => 'Why It Matters for Brands:',
+                    'bullets' => [
+                      'Menjangkau audiens health-conscious & familyoriented',
+                      'Membangun trust, credibility, dan social impact perception',
+                      'Relevan untuk brand yang ingin diasosiasikan dengan edukasi dan kepedulian kesehatan',
+                    ],
+                  ],
+                  [
+                    'heading' => 'Brand Integration Opportunity:',
+                    'bullets' => [
+                      'Healthcare & pharmaceutical brands',
+                      'Health insurance & medical services',
+                      'Wellness diagnostics & preventive care brands',
+                    ],
+                  ],
+                ],
+              ],
+            ],
+          ] as $index => $item)
+
+          <!-- CARD -->
+          <div class="card border-1 shadow-sm rounded-5 flex-shrink-0 activity-card">
+
+            <div class="p-3">
+              <img
+                src="{{ asset('images/' . $item['image']) }}"
+                class="img-fluid rounded-4 w-100"
+                style="height:195px; object-fit:cover;">
+            </div>
+
+            <div class="px-4 pb-4 card-body-flex">
+              <h6 class="fw-bold mt-2 text-center title-limit" style="color:#36AFB2;">
+                {{ strtoupper($item['title']) }}
+              </h6>
+
+              <!-- DESKRIPSI -->
+              <p class="small mt-3 mb-1 activity-desc"
+                style="color:#36AFB2; text-align: justify;">
+                {{ $item['content']['intro'] }}
+              </p>
+
+              <!-- SELENGKAPNYA (KANAN) -->
+              <div class="d-flex justify-content-end">
+                <button
+                  type="button"
+                  class="btn p-0 activity-more"
+                  style="color:#A0A0A0 !important; font-size:12px; font-weight:600;"
+                  data-bs-toggle="modal"
+                  data-bs-target="#talkshowModal{{ $index }}">
+                  More
+                </button>
+              </div>
+
+              <!-- <div class="mt-auto text-center">
+                @if(($item['is_free'] ?? true) === true)
+                  <button type="button"
+                    class="btn text-white fw-semibold py-2 mt-3"
+                    style="background:#5A55EA; border-radius:12px; width:75%;"
+                    data-bs-toggle="modal"
+                    data-bs-target="#talkshowModal{{ $index }}">
+                    Free
+                  </button>
+                @else
+                  <a href="{{ $item['cta_url'] ?? '#' }}"
+                    class="btn text-white fw-semibold py-2 mt-3"
+                    style="background:#5A55EA; border-radius:12px; width:75%;">
+                    Buy Ticket
+                  </a>
+                @endif
+              </div> -->
+            </div>
+          </div>
+
+          <!-- MODAL -->
+          <div class="modal fade" id="talkshowModal{{ $index }}" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"
+                style="max-width:420px; width:calc(100% - 48px);">
+
+              <div class="modal-content talkshow-modal position-relative">
+
+                <!-- TOMBOL TUTUP (POJOK KANAN ATAS) -->
+                <button
+                  type="button"
+                  class="btn-close talkshow-close"
+                  data-bs-dismiss="modal"
+                  aria-label="Close">
+                </button>
+
+                <!-- HEADER -->
+                <div class="modal-header border-0 pb-2">
+                  <div>
+                    <h5 class="fw-bold" style="color:#36AFB2;">BY:</h5>
+
+                    @foreach($item['speakers'] as $speaker)
+                      <h6 class="mb-2 talkshow-speaker" style="color:#36AFB2;">
+                        {{ strtoupper($speaker) }}
+                      </h6>
+                    @endforeach
+                  </div>
+                </div>
+
+                <!-- BODY -->
+                <div class="modal-body pt-2">
+
+                  {{-- FOTO SPEAKER --}}
+                  @if(!empty($item['speaker_image']))
+                    <div class="talkshow-image-wrap mb-3 text-center">
+                      <img
+                        src="{{ asset('images/' . $item['speaker_image']) }}"
+                        alt="Speaker"
+                        style="
+                          width: 100%;
+                          max-width: 500px;
+                          border-radius: 20px;
+                          object-fit: cover;
+                        ">
+                    </div>
+                  @endif
+
+                  <p class="talkshow-desc fw-bold" style="text-align: justify;">
+                    {{ $item['content']['intro'] }}
+                  </p>
+
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          @endforeach
+        </div>
+
+        <!-- DOTS -->
+        <div class="activity-dots d-flex justify-content-center gap-2 mt-3"
+             id="activityDots"></div>
+
+      </div>
+    </section>
+    <!-- ================= End TalkShow Section ================= -->
+
   </main>
 
   @include('recent-schedule')
@@ -314,51 +729,51 @@ Indonesia International Halal Festival
 <script>
 document.addEventListener("DOMContentLoaded", () => {
 
-  const slider = document.getElementById("activityScroll");
-  if (!slider) return;
+  document.querySelectorAll(".activity-scroll").forEach(slider => {
 
-  let isDown = false;
-  let startX = 0;
-  let scrollLeft = 0;
-  let velocity = 0;
-  let rafId = null;
+    let isDown = false;
+    let startX = 0;
+    let scrollLeft = 0;
+    let velocity = 0;
+    let rafId = null;
 
-  const momentum = () => {
-    slider.scrollLeft += velocity;
-    velocity *= 0.95; // friction
+    const momentum = () => {
+      slider.scrollLeft += velocity;
+      velocity *= 0.92;
 
-    if (Math.abs(velocity) > 0.5) {
+      if (Math.abs(velocity) > 0.5) {
+        rafId = requestAnimationFrame(momentum);
+      }
+    };
+
+    slider.addEventListener("mousedown", (e) => {
+      isDown = true;
+      slider.classList.add("dragging");
+      startX = e.pageX;
+      scrollLeft = slider.scrollLeft;
+      velocity = 0;
+      cancelAnimationFrame(rafId);
+    });
+
+    slider.addEventListener("mousemove", (e) => {
+      if (!isDown) return;
+      e.preventDefault();
+
+      const dx = e.pageX - startX;
+      slider.scrollLeft = scrollLeft - dx;
+      velocity = -dx * 0.25;
+    });
+
+    const stopDrag = () => {
+      if (!isDown) return;
+      isDown = false;
+      slider.classList.remove("dragging");
       rafId = requestAnimationFrame(momentum);
-    }
-  };
+    };
 
-  slider.addEventListener("mousedown", (e) => {
-    isDown = true;
-    slider.classList.add("dragging");
-    startX = e.pageX;
-    scrollLeft = slider.scrollLeft;
-    velocity = 0;
-    cancelAnimationFrame(rafId);
+    slider.addEventListener("mouseup", stopDrag);
+    slider.addEventListener("mouseleave", stopDrag);
   });
-
-  slider.addEventListener("mousemove", (e) => {
-    if (!isDown) return;
-    e.preventDefault();
-
-    const dx = e.pageX - startX;
-    slider.scrollLeft = scrollLeft - dx;
-    velocity = -dx * 0.2;
-  });
-
-  const stopDrag = () => {
-    if (!isDown) return;
-    isDown = false;
-    slider.classList.remove("dragging");
-    rafId = requestAnimationFrame(momentum);
-  };
-
-  slider.addEventListener("mouseup", stopDrag);
-  slider.addEventListener("mouseleave", stopDrag);
 
 });
 </script>
@@ -463,6 +878,30 @@ document.addEventListener("DOMContentLoaded", () => {
 
 #activityScroll:active {
   cursor: grabbing;          /* saat drag/klik tahan */
+}
+
+.activity-card {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-body-flex {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.title-limit {
+  max-width: 220px;   /* atur sesuai kebutuhan */
+  margin: 0 auto;     /* supaya tetap center */
+}
+
+.talkshow-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 10;
 }
 
 </style>

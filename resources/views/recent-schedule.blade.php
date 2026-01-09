@@ -111,11 +111,11 @@
 
 <body style="overflow-x: hidden;">
 
-<div class="container">
+<div class="container mt-4">
 
   <!-- Title -->
   <h4 class="mb-4 fw-bold" style="color:#36AFB2; font-size:2rem;">
-    Event RunDown
+    Event Rundown
   </h4>
 
   <!-- Tabs -->
@@ -200,16 +200,14 @@
                   <div class="card-body py-2">
                     <small class="fw-bold">Hari ke 1</small>
                     <p class="small mb-0">
-                      Talkshow 1 – Gizi Anak untuk Masa Depan BGN<br>
-                      (RS Brawijaya – dr. Gizi – Tasya Kamila)
+                      Talkshow 1 - Gizi Anak untuk Masa Depan BGN & Tasya Kamila
                     </p>
 
                     <div class="border-top border-white border-2 my-3"></div>
 
                     <small class="fw-bold">Hari ke 2</small>
                     <p class="small mb-0">
-                      Kulit Sehat, Anak Hebat – BeeMe<br>
-                      (Annisa Azizah – Kemenkes)
+                      Talkshow 1: Generasi Sehat, Masa Depan Hebat Kemenkes Prog Cek Kesehatan Gratis + Brand representative* + Artist/Influencer*
                     </p>
                   </div>
                 </div>
@@ -219,7 +217,7 @@
             <!-- BREAK -->
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col text-end text-muted small">
-                11.00 - 11.45
+                11.45-12.00
               </div>
               <div class="col-9 col-sm-9">
                 <span
@@ -241,16 +239,14 @@
                   <div class="card-body py-2">
                     <small class="fw-bold">Hari ke 1</small>
                     <p class="small mb-0">
-                      Talkshow 2 – Tampil Maksimal di Tahun Baru<br>
-                      (Benings – dr. Okky – BPOM)
+                      Talkshow 2 - Tampil Maksimal di Tahun Baru Benings (dr Okky + artisnya)*BPOM*
                     </p>
 
                     <div class="border-top border-white border-2 my-3"></div>
 
                     <small class="fw-bold">Hari ke 2</small>
                     <p class="small mb-0">
-                      Resep Diet Anti Gagal – Hotto / Flimty<br>
-                      (Founder + Saykoji)
+                      Talkshow 2 - Resep Diet Anti Gagal Brand representative + Artist/Influencer
                     </p>
                   </div>
                 </div>
@@ -282,16 +278,14 @@
                   <div class="card-body py-2">
                     <small class="fw-bold">Hari ke 1</small>
                     <p class="small mb-0">
-                      Talkshow 3 - Finansial Sehat, Karir Melesat<br>
-                      (Prita Ghozie) Pegadaian / Asuransi
+                      Talkshow 3 - Finansial Sehat, Karir Melesat Financial Planner + Pegadaian / Asuransi *
                     </p>
 
                     <div class="border-top border-white border-2 my-3"></div>
 
                     <small class="fw-bold">Hari ke 2</small>
                     <p class="small mb-0">
-                      Talkshow 3 - Embrace Your Beauty, Age Gracefully Aesthetic<br>
-                      (dr Ayu) Heny Harun
+                      Talkshow 3 - Badan Anti Tumbang di Tahun Baru Mizone + Brian Bildt - Prima Fit Life Coach + dr Adrian Setiaji
                     </p>
                   </div>
                 </div>
@@ -328,6 +322,7 @@
               </div>
             </div>
 
+
             <!-- ITEM -->
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col text-end text-muted small">
@@ -338,16 +333,14 @@
                   <div class="card-body py-2">
                     <small class="fw-bold">Hari ke 1</small>
                     <p class="small mb-0">
-                      Talkshow 4 - Smart and Happy Parenting<br>
-                      (dr Aisah Dahlan)
+                      Talkshow 4 - Mental Health: Staying Sane Facing 2026 Dr. zulvia oktanida Sp.Kj
                     </p>
 
                     <div class="border-top border-white border-2 my-3"></div>
 
                     <small class="fw-bold">Hari ke 2</small>
                     <p class="small mb-0">
-                      Talkshow 4 - Badan Anti Tumbang di Tahun Baru<br>
-                      Brian Bildt - Prima Fit Life Coach *dr Adrian Setiaji (@DokterMedok)*
+                     Persiapan Konser/Games
                     </p>
                   </div>
                 </div>
@@ -408,7 +401,46 @@
             <!-- ITEM -->
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col text-end text-muted small">
-                09.00 - 11.00
+                09.00 - 10.00
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white" style="background:#36AFB2;">
+                  <div class="card-body py-2">
+                    <small class="fw-bold">Hari ke 1</small>
+                    <p class="small mb-0">
+                      Challenge / Games untuk pengunjung
+                    </p>
+
+                    <div class="border-top border-white border-2 my-3"></div>
+
+                    <small class="fw-bold">Hari ke 2</small>
+                    <p class="small mb-0">
+                      Challenge Hyrox #3 Single - 50
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- BREAK -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                10.00 - 11.00
+              </div>
+              <div class="col-9 col-sm-9">
+                <span
+                  class="badge rounded-pill px-4 py-2 fw-semibold"
+                  style="background:#e0f5f6; color:#36AFB2;"
+                >
+                  Istirahat / Games
+                </span>
+              </div>
+            </div>
+
+            <!-- ITEM -->
+           <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                11.00 - 14.00
               </div>
               <div class="col-9 col-sm-9">
                 <div class="card border-0 text-white" style="background:#36AFB2;">
@@ -422,32 +454,17 @@
 
                     <small class="fw-bold">Hari ke 2</small>
                     <p class="small mb-0">
-                      Challenge Hyrox #4 Single - 50
+                      Challenge / Games untuk pengunjung
                     </p>
                   </div>
                 </div>
               </div>
             </div>
 
-            <!-- BREAK -->
-            <div class="row mb-4">
-              <div class="col-3 col-sm-2 time-col text-end text-muted small">
-                11.00 - 11.30
-              </div>
-              <div class="col-9 col-sm-9">
-                <span
-                  class="badge rounded-pill px-4 py-2 fw-semibold"
-                  style="background:#e0f5f6; color:#36AFB2;"
-                >
-                  Istirahat / Games
-                </span>
-              </div>
-            </div>
-
             <!-- ITEM -->
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col text-end text-muted small">
-                11.30 - 14.00
+                14.00 - 15.00
               </div>
               <div class="col-9 col-sm-9">
                 <div class="card border-0 text-white" style="background:#36AFB2;">
@@ -461,10 +478,35 @@
               </div>
             </div>
 
-            <!-- ITEM -->
+              <!-- ITEM -->
+             <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                15.00 - 15.30
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white" style="background:#36AFB2;">
+                  <div class="card-body py-2">
+                    <small class="fw-bold">Hari ke 1</small>
+                    <p class="small mb-0">
+                      Istirahat
+                    </p>
+
+                    <div class="border-top border-white border-2 my-3"></div>
+
+                    <small class="fw-bold">Hari ke 2</small>
+                    <p class="small mb-0">
+                      Set up untuk registrasi konser
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+             <!-- ITEM -->
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col text-end text-muted small">
-                14.00 - 16.00
+               15.30 - 18.30
               </div>
               <div class="col-9 col-sm-9">
                 <div class="card border-0 text-white" style="background:#36AFB2;">
@@ -472,55 +514,6 @@
                     <small class="fw-bold">Hari ke 1</small>
                     <p class="small mb-0">
                       Challenge Hyrox #2 Double Man - 50
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- BREAK -->
-            <div class="row mb-4">
-              <div class="col-3 col-sm-2 time-col text-end text-muted small">
-                16.00 - 16.30
-              </div>
-              <div class="col-9 col-sm-9">
-                <span
-                  class="badge rounded-pill px-4 py-2 fw-semibold"
-                  style="background:#e0f5f6; color:#36AFB2;"
-                >
-                  Istirahat / Games
-                </span>
-              </div>
-            </div>
-
-            <!-- ITEM -->
-            <div class="row mb-4">
-              <div class="col-3 col-sm-2 time-col text-end text-muted small">
-                16.30 - 19.00
-              </div>
-              <div class="col-9 col-sm-9">
-                <div class="card border-0 text-white" style="background:#36AFB2;">
-                  <div class="card-body py-2">
-                    <small class="fw-bold">Hari ke 1</small>
-                    <p class="small mb-0">
-                      Challenge / Games untuk pengunjung
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- ITEM -->
-            <div class="row mb-4">
-              <div class="col-3 col-sm-2 time-col text-end text-muted small">
-                19.00 - 21.00
-              </div>
-              <div class="col-9 col-sm-9">
-                <div class="card border-0 text-white" style="background:#36AFB2;">
-                  <div class="card-body py-2">
-                    <small class="fw-bold">Hari ke 1</small>
-                    <p class="small mb-0">
-                      Challenge Hyrox #3 Double Woman - 50
                     </p>
                   </div>
                 </div>
