@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title')
-Indonesia International Halal Festival
+Wellnest Festival 2026
 @endsection
 
 @section('content')
@@ -41,7 +41,7 @@ Indonesia International Halal Festival
               <div class="upcoming-event-section d-flex">
                 <div class="container px-3 px-md-5">
                     <div class="d-flex flex-column align-items-center gap-4 mb-4">
-                    @foreach ([ 
+                    @foreach ([
                         ['event-bg-1.png', 'Brand Exhibition & <br> Interactive Showcase', 'Jelajahi berbagai brand halal terkemuka dengan pameran interaktif yang menarik bagi pengunjung.'],
                         ['event-bg-2.png', 'Wellness Experience', 'Temukan rahasia hidup sehat dan seimbang melalui sesi kesehatan yang dirancang khusus untuk Anda.'],
                         ['event-bg-3.png', 'Family & Creative Zone', 'Area kreativitas yang menyenangkan untuk seluruh anggota keluarga dengan berbagai aktivitas seru.'],
@@ -49,7 +49,7 @@ Indonesia International Halal Festival
                         ['event-bg-5.png', 'Music & Performance Stage', 'Temukan rahasia hidup sehat dan seimbang melalui sesi kesehatan yang dirancang khusus untuk Anda.'],
                         ['event-bg-6.png', 'Insight & Talks', 'Area kreativitas yang menyenangkan untuk seluruh anggota keluarga dengan berbagai aktivitas seru.'],
                         ['event-bg-7.png', 'Nutrition & Culinary', 'Area kreativitas yang menyenangkan untuk seluruh anggota keluarga dengan berbagai aktivitas seru.'],                        ] as [$img, $title, $desc])
-                    
+
                     <div class="event-hover-container w-100">
                         <div class="card text-white border-0 rounded-5 shadow-lg position-relative w-100 overflow-hidden"
                             style="
@@ -57,7 +57,7 @@ Indonesia International Halal Festival
                                 background: url('{{ asset('images/event/' . $img) }}') center/cover no-repeat;
                                 cursor: pointer;
                             ">
-                            
+
                             <div class="overlay position-absolute top-0 start-0 w-100 h-100"
                                 style="background: rgba(0, 0, 0, 0.4);"></div>
 

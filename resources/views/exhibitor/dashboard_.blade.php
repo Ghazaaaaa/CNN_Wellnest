@@ -1,6 +1,6 @@
 @extends('layouts.app')
 @section('title')
-  Exhibitor Registration - Indonesia International Halal Festival
+  Exhibitor Registration - Wellnest Festival 2026
 @endsection
 
 
@@ -11,7 +11,7 @@
 
 @section('content')
   <!-- ===============  FAQ wrapper start =============== -->
-  <div class="mt-110" style="display: flex; flex-direction:row">      
+  <div class="mt-110" style="display: flex; flex-direction:row">
 <svg width="3013" height="3161" viewBox="0 0 3013 3161" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 50%; max-width:800px; height:auto">
   <g id="Group 110">
   <g id="Silvers 2">
@@ -425,8 +425,8 @@
   </g>
   </g>
   </svg>
-  
-        
+
+
   <div style="margin-inline: 20px">
     <h1>BOOTH SELECTED</h1>
     <h2 id="selected-booth-1">-</h2>

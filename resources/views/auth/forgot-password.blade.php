@@ -1,6 +1,6 @@
 @extends('layouts.app')
 @section('title')
-    Email Password Reset Exhibitor - Indonesia International Halal Festival
+    Email Password Reset Exhibitor - Wellnest Festival 2026
 @endsection
 
 
@@ -25,7 +25,7 @@
                         </div>
                         <div class="mb-4 text-sm text-gray-600">
                             {{ __('Forgot your password? Don’t worry. Enter your email address below and we’ll send you a link to reset your password.') }}
-                        </div>                        
+                        </div>
                         <form method="POST" action="{{ route('password.email') }}">
                             @csrf
                             <div>
@@ -40,7 +40,7 @@
                                         <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
                                     </div>
                                 @endif
-                                
+
                                 @if ($errors->get('email_to_many_request'))
                                 <div class="alert alert-danger alert-dismissible fade show" role="alert">
                                     <p>{{$message}}</p>
@@ -53,7 +53,7 @@
                                     <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
                                 </div>
                                 @endif
-                            
+
                             </div>
                             <button type="submit" class="btn btn-resend mt-3">Send Email Password Reset Link</button>
                         </form>

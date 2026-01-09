@@ -3,12 +3,12 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>QR Code - Indonesia International Halal Festival 2025</title>
+    <title>QR Code - Wellnest Festival 2026 2025</title>
 </head>
 
 <body style="font-family: Arial, sans-serif; text-align: center; padding: 20px;">
     <div>
-        <p>Thank you for registering as a visitor for the Indonesia International Halal Festival 2025.</p>
+        <p>Thank you for registering as a visitor for the Wellnest Festival 2026 2025.</p>
         <p>Please download this QR Code and present it upon entering the venue.</p>
         @if(isset($qrCid))
             <p>

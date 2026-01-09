@@ -1,6 +1,6 @@
 @extends('layouts.app')
 @section('title')
-    Email Password Reset Exhibitor - Indonesia International Halal Festival
+    Email Password Reset Exhibitor - Wellnest Festival 2026
 @endsection
 
 
@@ -26,7 +26,7 @@
                         <div class="mb-4 text-sm text-gray-600">
                             Please create a new password for your account. Make sure it’s strong and secure so you can keep your account safe.
                         </div>
-                                           
+
                         <form method="POST" action="{{ route('password.store') }}">
                             @csrf
                             <input type="hidden" name="token" value="{{ $request->route('token') }}">
@@ -44,7 +44,7 @@
                                 </div>
                                 <div style="justify-items: start">
                                     <label for="password">New Password</label>
-                                    <input id="password" class="block mt-1 w-full mt-3 mb-3" type="password" name="password" 
+                                    <input id="password" class="block mt-1 w-full mt-3 mb-3" type="password" name="password"
                                     required autocomplete="new-password" />
                                     @if ($errors->get('password'))
                                     <div class="alert alert-danger alert-dismissible fade show" role="alert">
@@ -55,7 +55,7 @@
                                 </div>
                                 <div style="justify-items: start">
                                     <label for="password_confirmation">Re-Enter New Password</label>
-                                    <input id="password_confirmation" class="block mt-1 w-full mt-3 mb-3" type="password" name="password_confirmation" 
+                                    <input id="password_confirmation" class="block mt-1 w-full mt-3 mb-3" type="password" name="password_confirmation"
                                     required autocomplete="new-password" />
                                     @if ($errors->get('password_confirmation'))
                                     <div class="alert alert-danger alert-dismissible fade show" role="alert">
