@@ -32,7 +32,8 @@
     }
 
     .venue-image-wrapper {
-      max-width: 70%;
+      width: 100%;          /* ⬅️ ambil lebar penuh */
+      max-width: 100%;      /* ⬅️ hapus batas 70% */
       max-height: 300px;
       display: flex;
       align-items: center;
@@ -40,8 +41,8 @@
     }
 
     .venue-image-wrapper img {
+      width: 90%;           /* ⬅️ kontrol lebar gambar (80–100%) */
       max-height: 100%;
-      width: auto;
       object-fit: contain;
     }
   </style>
