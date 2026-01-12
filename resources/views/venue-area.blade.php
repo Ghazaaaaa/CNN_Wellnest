@@ -179,7 +179,7 @@
       },
 
       speed: 800, // transisi halus (ms)
-    });
+     });
   });
 </script>
 
