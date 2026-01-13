@@ -260,13 +260,13 @@ Wellnest Festival 2026
                 </h6>
 
                 <!-- BUTTON PALING BAWAH -->
-                <a
-                  href="javascript:void(0)"
+                <button
+                  type="button"
                   class="btn activity-more-btn mt-auto"
                   data-bs-toggle="modal"
                   data-bs-target="#activityModal{{ $index }}">
                   More
-                </a>
+                </button>
 
               </div>
             </div>
@@ -486,13 +486,14 @@ Wellnest Festival 2026
 
               <!-- SELENGKAPNYA (KANAN) -->
               <div class="d-flex justify-content-end">
-                <a
-                  href="javascript:void(0)"
-                  class="btn activity-more-btn mt-auto"
+                <button
+                  type="button"
+                  class="btn p-0 activity-more"
+                  style="color:#FFFFFF !important; font-size:12px; font-weight:600;"
                   data-bs-toggle="modal"
-                  data-bs-target="#activityModal{{ $index }}">
+                  data-bs-target="#talkshowModal{{ $index }}">
                   More
-                </a>
+                </button>
               </div>
             </div>
           </div>
@@ -675,9 +676,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
 /* MODAL BLUR */
 .modal-backdrop {
-  background-color: rgba(0,0,0,0.15) !important;
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  background-color: rgba(0,0,0,0.35) !important;
+}
+
+/* BLUR HANYA NON-iOS */
+@supports not (-webkit-touch-callout: none) {
+  .modal-backdrop {
+    backdrop-filter: blur(8px);
+  }
 }
 .modal-backdrop.show {
   opacity: 1 !important;
