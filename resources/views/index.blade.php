@@ -260,13 +260,13 @@ Wellnest Festival 2026
                 </h6>
 
                 <!-- BUTTON PALING BAWAH -->
-                <button
-                  type="button"
+                <a
+                  href="javascript:void(0)"
                   class="btn activity-more-btn mt-auto"
                   data-bs-toggle="modal"
                   data-bs-target="#activityModal{{ $index }}">
                   More
-                </button>
+                </a>
 
               </div>
             </div>
@@ -486,14 +486,13 @@ Wellnest Festival 2026
 
               <!-- SELENGKAPNYA (KANAN) -->
               <div class="d-flex justify-content-end">
-                <button
-                  type="button"
-                  class="btn p-0 activity-more"
-                  style="color:#FFFFFF !important; font-size:12px; font-weight:600;"
+                <a
+                  href="javascript:void(0)"
+                  class="btn activity-more-btn mt-auto"
                   data-bs-toggle="modal"
-                  data-bs-target="#talkshowModal{{ $index }}">
+                  data-bs-target="#activityModal{{ $index }}">
                   More
-                </button>
+                </a>
               </div>
             </div>
           </div>
