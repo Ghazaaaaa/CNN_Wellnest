@@ -675,18 +675,27 @@ document.addEventListener("DOMContentLoaded", () => {
 }
 
 /* MODAL BLUR */
-.modal-backdrop {
-  background-color: rgba(0,0,0,0.35) !important;
+.modal {
+  z-index: 1055 !important;
 }
 
+.modal-backdrop {
+  z-index: 1050 !important;
+}
 /* BLUR HANYA NON-iOS */
 @supports not (-webkit-touch-callout: none) {
   .modal-backdrop {
     backdrop-filter: blur(8px);
   }
 }
+
+@supports (-webkit-touch-callout: none) {
+  .modal {
+    position: absolute !important;
+  }
+}
 .modal-backdrop.show {
-  opacity: 1 !important;
+  opacity: 0.1 !important;
 }
 
 /* HOVER EFFECT */
