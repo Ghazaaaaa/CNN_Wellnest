@@ -95,8 +95,13 @@
     //     disableOnInteraction: false, // tetap jalan walau di-drag
     //   },
 
+<<<<<<< HEAD
     //   speed: 800, // transisi halus (ms)
     // });
+=======
+      speed: 800, // transisi halus (ms)
+     });
+>>>>>>> 7d81047b4ab0e492df1dd65bfabca9e2acdda1b1
   });
 </script>
 
