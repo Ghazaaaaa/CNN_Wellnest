@@ -45,7 +45,7 @@ Wellnest Festival 2026
                         </div>
                         <div class="contact-info">
                         <h5 class="contact-title">Phone</h5>
-                        <p class="mb-1">Seila 082308236757</p>
+                        <p class="mb-1">Sheila 082308236757</p>
                         </div>
                     </div>
 

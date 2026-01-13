@@ -9,8 +9,12 @@
                                     <h5 class="footer-widget-title" style="font-size: 35px;">
                                         Organized By
                                     </h5>
+                                    <div class="footer-logo">
+                                        <!-- <img src={{asset('images/cnn-logo-bg.png')}} width="60%" alt=""> -->
+                                         <h4 style="color:#FFFFFF" class="fw-bold">CNN INDONESIA</h4>
+                                    </div>
                                     <div class="footer-about">
-                                    <div class="footer-logo"><img src={{asset('images/cnn-logo-bg.png')}} width="60%" alt=""></div>
+                                    
                                         <ul class="footer-social-icon mt-4" style="padding-left: 0; list-style: none;">
                                                     <li style="display: inline-block; margin-right: 10px;"><a href="https://www.youtube.com/@cnnidofficial"><i
                                                                 class="fab fa-youtube"></i></a></li>
@@ -30,8 +34,8 @@
                                         <ul class="link-list" style="padding-left: 0; list-style: none;">
                                             <li class="contact-box">
                                                 <div class="contact-links" style="display: flex; flex-direction: column; align-items: flex-start;">
-                                                    <a href="tel:+6282308236757" class=" fs-5">
-                                                    Seila 082308236757
+                                                    <a href="tel:+6282308236757"style="font-size: 20px;">
+                                                    Sheila 082308236757
                                                     </a>
                                                 </div>
                                             </li>
