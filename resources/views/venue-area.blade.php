@@ -50,108 +50,25 @@
 
 <body style="overflow-x: hidden;">
 
-<div class="upcoming-event-section mt-4"  style="background-color:#36AFB2; max-height:500px; overflow:hidden;">
-  <div class="container">
+<div class="upcoming-event-section venue-section">
 
-    <h4 class="fw-bold pt-4" style="color:#FFFFFF; font-size:2rem;">
-      Venue
-    </h4>
+  <h4 class="fw-bold pt-4 ps-4" style="color:#36AFB2; font-size:2rem;">
+    Venue
+  </h4>
 
-    <!-- Swiper -->
-    <div class="swiper venueSwiper">
-      <div class="swiper-wrapper">
+  <!-- Swiper -->
+  <div class="swiper venueSwiper">
 
-        <!-- SLIDE 1 -->
-        <div class="swiper-slide d-flex align-items-center justify-content-center position-relative">
+    <div class="swiper-wrapper">
 
-          <div class="venue-image-wrapper">
-            <img
-              src="{{ asset('images/v2/vanue.png') }}"
-              alt="Venue Layout"
-            />
-          </div>
-
-          <!-- LABEL (tetap di bawah kiri) -->
-          <!-- <div class="position-absolute bottom-0 start-0 m-3" style="z-index:10;">
-            <span
-              class="px-4 py-2 fw-semibold text-white"
-              style="background:#36AFB2; border-radius:10px;"
-            >
-              VENUE
-            </span>
-          </div> -->
-
-        </div>
-
-
-        <!-- SLIDE 2 -->
-        <div class="swiper-slide">
-
-          <div class="venue-image-wrapper">
-            <img
-              src="{{ asset('images/v2/Logo SQ Dome Putih Transparent 3.png') }}"
-              alt="Exhibition Layout"
-              class="img-fluid rounded-4"
-            />
-          </div>
-
-          <!-- <div class="position-absolute bottom-0 start-0 m-3" style="z-index:10;">
-            <span
-              class="px-4 py-2 fw-semibold text-white"
-              style="background:#36AFB2; border-radius:10px;"
-            >
-              EXHIBITION
-            </span>
-          </div> -->
-
-        </div>
-
-        <!-- SLIDE 3 -->
-        <div class="swiper-slide">
-
-          <div class="venue-image-wrapper">
-            <img
-              src="{{ asset('images/v2/Logo-dome- 3.png') }}"
-              alt="Stage Layout"
-              class="img-fluid rounded-4"
-            />
-          </div>
-
-          <!-- <div class="position-absolute bottom-0 start-0 m-3" style="z-index:10;">
-            <span
-              class="px-4 py-2 fw-semibold text-white"
-              style="background:#36AFB2; border-radius:10px;"
-            >
-              STAGE
-            </span>
-          </div> -->
-
-        </div>
-
-
-        <!-- SLIDE 4 -->
-        <div class="swiper-slide">
-
-          <div class="venue-image-wrapper">
-            <img
-              src="{{ asset('images/v2/LOGO-SQ 3.png') }}"
-              alt="Stage Layout"
-              class="img-fluid rounded-4"
-            />
-          </div>
-
-          <!-- <div class="position-absolute bottom-0 start-0 m-3" style="z-index:10;">
-            <span
-              class="px-4 py-2 fw-semibold text-white"
-              style="background:#36AFB2; border-radius:10px;"
-            >
-              STAGE
-            </span>
-          </div> -->
-
-        </div>
-
+      <div class="swiper-slide">
+        <img
+          src="{{ asset('images/v2/vanue.png') }}"
+          alt="Venue Layout"
+          class="venue-image"
+        />
       </div>
+
     </div>
 
   </div>
@@ -165,21 +82,21 @@
 
 <script>
   document.addEventListener("DOMContentLoaded", function () {
-    new Swiper(".venueSwiper", {
-      slidesPerView: 1,
-      spaceBetween: 20,
-      loop: true,
-      centeredSlides: true,
-      grabCursor: true,
+    // new Swiper(".venueSwiper", {
+    //   slidesPerView: 1,
+    //   spaceBetween: 20,
+    //   loop: true,
+    //   centeredSlides: true,
+    //   grabCursor: true,
 
-      /* 🔥 AUTOPLAY */
-      autoplay: {
-        delay: 3000,              // 3 detik per slide
-        disableOnInteraction: false, // tetap jalan walau di-drag
-      },
+    //   /* 🔥 AUTOPLAY */
+    //   autoplay: {
+    //     delay: 3000,              // 3 detik per slide
+    //     disableOnInteraction: false, // tetap jalan walau di-drag
+    //   },
 
-      speed: 800, // transisi halus (ms)
-    });
+    //   speed: 800, // transisi halus (ms)
+    // });
   });
 </script>
 

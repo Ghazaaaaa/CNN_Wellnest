@@ -81,14 +81,14 @@
       </div>
 
       <div class="row g-2">
-        <div class="col-auto">
+        <!-- <div class="col-auto">
           <a
             href="{{ route('visitor.index') }}"
             class="btn btn-primary rounded-2 px-3 py-1 fw-semibold"
             style="font-size: 0.9rem;">
             Buy Ticket
           </a>
-        </div>
+        </div> -->
 
         <div class="col-auto">
           <a

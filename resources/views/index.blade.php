@@ -14,7 +14,7 @@ Wellnest Festival 2026
     </div>
 
      <!-- ================= Activity Section ================= -->
-    <section class="pt-4">
+   <section class="pt-4 activity-section">
       <div class="container">
 
         <h4 class="fw-bold mb-3" style="color:#36AFB2;">Activity</h4>
@@ -243,55 +243,33 @@ Wellnest Festival 2026
           ] as $index => $item)
 
           <!-- CARD -->
-          <div class="card border-1 shadow-sm rounded-5 flex-shrink-0 activity-card" style="background-color:#36AFB2;">
+          <div class="card border-1 shadow-sm rounded-5 flex-shrink-0 activity-card">
 
-            <div class="p-3">
+              <!-- IMAGE -->
               <img
                 src="{{ asset('images/' . $item['image']) }}"
-                class="img-fluid rounded-4 w-100"
-                style="height:195px; object-fit:cover;">
-            </div>
+                class="w-100 rounded-top-only"
+                style="height:190px; object-fit:cover;"
+              >
 
-            <div class="px-4 pb-4">
-              <h6 class="fw-bold mt-2 text-center" style="color:#FFFFFF;">
-                {{ strtoupper($item['title']) }}
-              </h6>
+              <!-- BODY FLEX -->
+              <div class="card-body-flex px-4 pt-3 pb-3">
 
-              <!-- DESKRIPSI -->
-              <p class="small mt-3 mb-1 activity-desc"
-                style="color:#FFFFFF; text-align: justify;">
-                {{ $item['content']['intro'] }}
-              </p>
+                <h6 class="fw-bold text-center mb-3" style="color:#36AFB2;">
+                  {{ strtoupper($item['title']) }}
+                </h6>
 
-              <!-- SELENGKAPNYA (KANAN) -->
-              <div class="d-flex justify-content-end">
+                <!-- BUTTON PALING BAWAH -->
                 <button
                   type="button"
-                  class="btn p-0 activity-more"
-                  style="color:#FFFFFF !important; font-size:12px; font-weight:600;"
+                  class="btn activity-more-btn mt-auto"
                   data-bs-toggle="modal"
                   data-bs-target="#activityModal{{ $index }}">
                   More
                 </button>
-              </div>
 
-              @if(($item['is_free'] ?? true) === true)
-                <button type="button"
-                  class="btn text-white fw-semibold py-2 mt-3 mx-auto d-block"
-                  style="background:#5A55EA; border-radius:12px; width:75%;"
-                  data-bs-toggle="modal"
-                  data-bs-target="#activityModal{{ $index }}">
-                  Free
-                </button>
-              @else
-                <a href="{{ $item['cta_url'] ?? '#' }}"
-                  class="btn text-white fw-semibold py-2 mt-3 mx-auto d-block"
-                  style="background:#5A55EA; border-radius:12px; width:75%;">
-                  Buy Ticket
-                </a>
-              @endif
+              </div>
             </div>
-          </div>
 
           <!-- MODAL -->
           <div class="modal fade" id="activityModal{{ $index }}" tabindex="-1">
@@ -334,11 +312,19 @@ Wellnest Festival 2026
 
 
                 <div class="modal-footer border-0">
-                  <button class="btn text-white px-4"
-                    style="background:#5A55EA; border-radius:10px;"
-                    data-bs-dismiss="modal">
-                    Tutup
-                  </button>
+                  @if(($item['is_free'] ?? true) === true)
+                    <a href="https://event-registration.cnn.co.id"
+                      class="btn text-white fw-semibold py-2 mt-3 mx-auto d-block"
+                      style="background:#5A55EA; border-radius:12px; width:75%;">
+                      Free Registration
+                    </a>
+                  @else
+                    <a href="https://event-registration.cnn.co.id"
+                      class="btn text-white fw-semibold py-2 mt-3 mx-auto d-block"
+                      style="background:#5A55EA; border-radius:12px; width:75%;">
+                      Buy Ticket
+                    </a>
+                  @endif
                 </div>
 
               </div>
@@ -359,10 +345,10 @@ Wellnest Festival 2026
 
 
     <!-- ================= TalkShow Section ================= -->
-    <section class="pt-4" style="background-color:#36AFB2">
+    <section class="pt-2" style="background-color:#FFFFFF">
       <div class="container">
 
-        <h4 class="fw-bold mb-3" style="color:#FFFFFF;">Talkshow</h4>
+        <h4 class="fw-bold mb-3" style="color:#36AFB2;">Talkshow</h4>
 
         <!-- SCROLL -->
         <div class="activity-scroll d-flex flex-nowrap gap-3 pb-3" id="talkshowScroll">
@@ -596,23 +582,22 @@ Wellnest Festival 2026
           ] as $index => $item)
 
           <!-- CARD -->
-          <div class="card border-1 shadow-sm rounded-5 flex-shrink-0 activity-card">
+          <div class="card border-1 shadow-sm flex-shrink-0 talkshow-card rounded-5" style="background-color:#36AFB2">
 
-            <div class="p-3">
-              <img
-                src="{{ asset('images/' . $item['image']) }}"
-                class="img-fluid rounded-4 w-100"
-                style="height:195px; object-fit:cover;">
-            </div>
+             <img
+              src="{{ asset('images/' . $item['image']) }}"
+              class="w-100 talkshow-img"
+              style="height:200px; object-fit:cover;"
+            >
 
-            <div class="px-4 pb-4 card-body-flex">
-              <h6 class="fw-bold mt-2 text-center title-limit" style="color:#36AFB2;">
+            <div class="px-4 pb-4 card-body-flex pt-3 ">
+              <h6 class="fw-bold mt-2 text-center title-limit" style="color:#FFFFFF;">
                 {{ strtoupper($item['title']) }}
               </h6>
 
               <!-- DESKRIPSI -->
               <p class="small mt-3 mb-1 activity-desc"
-                style="color:#36AFB2; text-align: justify;">
+                style="color:#FFFFFF; text-align: justify;">
                 {{ $item['content']['intro'] }}
               </p>
 
@@ -621,30 +606,12 @@ Wellnest Festival 2026
                 <button
                   type="button"
                   class="btn p-0 activity-more"
-                  style="color:#A0A0A0 !important; font-size:12px; font-weight:600;"
+                  style="color:#FFFFFF !important; font-size:12px; font-weight:600;"
                   data-bs-toggle="modal"
                   data-bs-target="#talkshowModal{{ $index }}">
                   More
                 </button>
               </div>
-
-              <!-- <div class="mt-auto text-center">
-                @if(($item['is_free'] ?? true) === true)
-                  <button type="button"
-                    class="btn text-white fw-semibold py-2 mt-3"
-                    style="background:#5A55EA; border-radius:12px; width:75%;"
-                    data-bs-toggle="modal"
-                    data-bs-target="#talkshowModal{{ $index }}">
-                    Free
-                  </button>
-                @else
-                  <a href="{{ $item['cta_url'] ?? '#' }}"
-                    class="btn text-white fw-semibold py-2 mt-3"
-                    style="background:#5A55EA; border-radius:12px; width:75%;">
-                    Buy Ticket
-                  </a>
-                @endif
-              </div> -->
             </div>
           </div>
 
@@ -797,12 +764,6 @@ document.addEventListener("DOMContentLoaded", () => {
   display: none;
 }
 .activity-scroll::-webkit-scrollbar{display:none;}
-
-.activity-card{
-  width:300px;
-  scroll-snap-align:start;
-}
-
 /* CLAMP */
 .activity-desc{
   display:-webkit-box;
@@ -880,11 +841,6 @@ document.addEventListener("DOMContentLoaded", () => {
   cursor: grabbing;          /* saat drag/klik tahan */
 }
 
-.activity-card {
-  width: 300px;
-  display: flex;
-  flex-direction: column;
-}
 
 .card-body-flex {
   display: flex;
@@ -904,5 +860,83 @@ document.addEventListener("DOMContentLoaded", () => {
   z-index: 10;
 }
 
+.rounded-top-only {
+  border-top-left-radius: 1.5rem;   /* sesuaikan dengan rounded card */
+  border-top-right-radius: 1.5rem;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.activity-section {
+  position: relative;
+  padding: 40px 0 5px;
+  /* background-image: url("/images/LOGO-WELLNEST-BIG.png"); */
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 450px auto; /* ⬅️ INI YANG MENGECILKAN */
+}
+
+/* overlay agar teks & card tetap kebaca */
+.activity-section::before {
+  content: "";
+  /* position: absolute; */
+  inset: 0;
+  background: rgba(255, 255, 255, 0.7); putih transparan
+  z-index: 1;
+}
+
+.activity-card {
+  width: 300px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+}
+.talkshow-card {
+  width: 300px;
+  height: 320px;
+  display: flex;
+  flex-direction: column;
+  background-color: #36AFB2;
+  border-radius: 40px;   /* 🔥 ROUNDED CARD */
+}
+
+.talkshow-img {
+  border-top-left-radius: 32.5px;
+  border-top-right-radius: 32.5px;
+}
+
+/* BODY FLEX */
+.card-body-flex {
+  flex: 1;                 /* 🔥 KUNCI */
+  display: flex;
+  flex-direction: column;
+}
+
+/* BUTTON MORE */
+.activity-more-btn {
+  width: 100%;
+  background-color: #ffffff !important; /* HIJAU */
+  color: #2c8f92 !important;            /* TEKS PUTIH */
+  font-weight: 600;
+  font-size: 14px;
+  padding: 12px 0;
+  border-radius: 12px;
+  border: none;
+}
+
+/* hover */
+.activity-more-btn:hover {
+  background-color: #2c8f92 !important;
+  color: #FFFFFF !important;
+}
+
+/* Rounded hanya atas */
+.rounded-top-only {
+  border-top-left-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
 </style>
 
