@@ -1,64 +1,159 @@
-<!-- ===============  footer area start  =============== -->
-<div class="footer-outer ">
-            <div class="footer-area position-relative">
-                <div class="container position-relative">
-                    <div class="footer-wrapper">
-                        <div class="row">
-                            <div class="col-lg-6 col-md-6 col-sm-5 order-1">
-                                <div class="footer-widget mt-0">
-                                    <h5 class="footer-widget-title" style="font-size: 35px;">
-                                        Organized By
-                                    </h5>
-                                    <div class="footer-logo">
-                                        <!-- <img src={{asset('images/cnn-logo-bg.png')}} width="60%" alt=""> -->
-                                         <h4 style="color:#FFFFFF" class="fw-bold">CNN INDONESIA</h4>
-                                    </div>
-                                    <div class="footer-about">
-                                    
-                                        <ul class="footer-social-icon mt-4" style="padding-left: 0; list-style: none;">
-                                                    <li style="display: inline-block; margin-right: 10px;"><a href="https://www.youtube.com/@cnnidofficial"><i
-                                                                class="fab fa-youtube"></i></a></li>
-                                                    <li style="display: inline-block; margin-right: 10px;"><a href="https://id.linkedin.com/company/cnn-indonesia"><i
-                                                                class="fab fa-linkedin-in"></i></a></li>
-                                                    <li style="display: inline-block; margin-right: 10px;"><a href="https://x.com/cnnindonesia">
-                                                        <i class="bi bi-twitter-x"></i>
-                                                    </a></li>
-                                                </ul>
-                                    </div>
-                                    <!-- <div class="footer-logo mt-5"><img src={{asset('images/sponsor/cnn-logo.png')}} width="50%" alt=""></div> -->
-                                    <div class="footer-widget">
-                                    <h5 class="footer-widget-title mt-5">
-                                        Contact Info:
-                                    </h5>
-                                    <div class="footer-links">
-                                        <ul class="link-list" style="padding-left: 0; list-style: none;">
-                                            <li class="contact-box">
-                                                <div class="contact-links" style="display: flex; flex-direction: column; align-items: flex-start;">
-                                                    <a href="tel:+6282308236757"style="font-size: 20px;">
-                                                    Sheila 082308236757
-                                                    </a>
-                                                </div>
-                                            </li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                            </div>
-                             
-                        </div>
-                    </div>
+<!-- ================= FOOTER ================= -->
+<footer class="wellnest-footer">
+  <div class="container">
+    <div class="row footer-row">
 
-                    <!-- <div class="footer-bottom footer-bottom-style-two">
-                        <div class="row align-items-center">
-                            <div class="col-lg-12">
-                                <div class="footer-copyright">
-                                    <p>©Transparent 2024. All rights reserved</p>
-                                </div>
-                            </div>
+      <!-- 1️⃣ ORGANIZED BY -->
+      <div class="col-12 col-md-4 footer-left order-1 order-md-1">
+        <p class="footer-title">Organized by :</p>
 
-                        </div>
-                    </div> -->
-                </div>
-            </div>
+        <img
+          src="{{ asset('images/cnn-logo-black.png') }}"
+          alt="CNN Indonesia"
+          class="footer-cnn-logo"
+        >
+
+        <div class="footer-social">
+            <a href="https://www.facebook.com/cnnindonesia"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.youtube.com/user/CNNindonesia"><i class="bi bi-youtube"></i></a>
+            <a href="https://www.instagram.com/cnnindonesia"><i class="bi bi-instagram"></i></a>
+            <a href="https://x.com/cnnindonesia"><i class="bi bi-twitter-x"></i></a>
         </div>
-        <!-- ===============  footer area end  =============== -->
+      </div>
+
+      <!-- 2️⃣ WELLNEST LOGO -->
+      <div class="col-12 col-md-4 footer-center order-2 order-md-2 mt-4">
+        <img
+          src="{{ asset('images/logoFooter.png') }}"
+          alt="Wellnest Festival"
+          class="footer-wellnest-logo"
+        >
+      </div>
+
+      <!-- 3️⃣ CONTACT -->
+      <div class="col-12 col-md-4 footer-right order-3 order-md-3">
+        <p class="footer-title">Contact us :</p>
+
+        <div class="contact-item">
+          <i class="bi bi-telephone"></i>
+          <span>62 823 0823 6757</span>
+        </div>
+
+        <div class="contact-item">
+          <i class="bi bi-envelope"></i>
+          <span>wellnest-festival@cnn.id</span>
+        </div>
+
+        <div class="contact-item">
+          <i class="bi bi-geo-alt"></i>
+          <span>
+            Gedung Trans Media,<br>
+            Jalan Kapten Tendean Kav 12–14 A,<br>
+            Jakarta Selatan
+          </span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+<!-- ================= FOOTER END ================= -->
+
+<style>
+/* ===== BASE ===== */
+.wellnest-footer {
+  background: #000;
+  color: #fff;
+  padding: 20px 0;
+}
+
+.footer-row {
+  align-items: flex-start;
+}
+
+/* TITLE */
+.footer-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* LEFT & RIGHT */
+.footer-left,
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+/* CNN LOGO */
+.footer-cnn-logo {
+  max-width: 75px;
+  margin-bottom: 10px;
+}
+
+/* SOCIAL */
+.footer-social a {
+  color: #fff;
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+/* CENTER */
+.footer-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-wellnest-logo {
+  max-width: 120px;
+}
+
+/* RIGHT */
+.footer-right {
+  position: relative;
+  padding-left: 22px;
+}
+
+.footer-right::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 28px;
+  height: 80px;
+  width: 2px;
+  background: #fff;
+}
+
+/* CONTACT */
+.contact-item {
+  display: flex;
+  gap: 10px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+/* ===== MOBILE FIX ===== */
+@media (max-width: 768px) {
+
+  .footer-left,
+  .footer-center,
+  .footer-right {
+    margin-bottom: 24px;
+  }
+
+  /* 🔥 LOGO WELLNEST KE KIRI */
+  .footer-center {
+    justify-content: flex-start;
+  }
+
+  /* 🔥 GARIS TETAP MUNCUL */
+  .footer-right::before {
+    display: block;
+    top: 24px;
+    height: 70px;
+  }
+}
+
+</style>
