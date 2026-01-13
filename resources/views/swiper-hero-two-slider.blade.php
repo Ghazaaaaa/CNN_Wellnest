@@ -32,7 +32,6 @@
     playsinline
     class="position-absolute top-0 start-0 w-100 h-100"
     style="object-fit: cover; z-index: 1;"
-    poster="{{ asset('images/backgrounds/event-bg.png') }}"
   >
     <source src="{{ asset('images/cover-video.mp4') }}" type="video/mp4">
     Your browser does not support the video tag.

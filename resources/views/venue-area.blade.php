@@ -19,32 +19,52 @@
   <title>Layout Venue</title>
 
   <style>
-    /* ===== VENUE SWIPER FIX ===== */
+    /* ===== VENUE SWIPER ===== */
     .venueSwiper {
-    height: 420px;
+      height: 420px;
     }
 
+    /* SLIDE CENTER */
     .venueSwiper .swiper-slide {
-      height: 100%;
       display: flex;
-      align-items: center;
       justify-content: center;
+      align-items: flex-start; /* ✅ KE ATAS */
     }
 
+    /* WRAPPER IMAGE */
     .venue-image-wrapper {
-      width: 100%;          /* ⬅️ ambil lebar penuh */
-      max-width: 100%;      /* ⬅️ hapus batas 70% */
-      max-height: 300px;
+      width: 95%;
+      height: 95%;
       display: flex;
-      align-items: center;
       justify-content: center;
+      align-items: flex-start; /* ✅ KE ATAS */
     }
 
-    .venue-image-wrapper img {
-      width: 90%;           /* ⬅️ kontrol lebar gambar (80–100%) */
+    /* IMAGE */
+    .venue-image {
+      max-width: 100%;
       max-height: 100%;
       object-fit: contain;
     }
+
+    /* MOBILE */
+    @media (max-width: 576px) {
+      .venueSwiper {
+        height: 260px;
+      }
+
+      .venue-image-wrapper {
+        width: 100%;
+        height: 100%;
+      }
+
+      .venue-image {
+        max-width: 90%;   /* ⬅️ INI KUNCINYA */
+        max-height: 90%;
+      }
+    }
+
+
   </style>
 </head>
 
@@ -52,7 +72,7 @@
 
 <div class="upcoming-event-section venue-section">
 
-  <h4 class="fw-bold pt-4 ps-4" style="color:#36AFB2; font-size:2rem;">
+  <h4 class="fw-bold pt-4 pb-3   ps-4" style="color:#36AFB2; font-size:2rem;">
     Venue
   </h4>
 
@@ -62,11 +82,13 @@
     <div class="swiper-wrapper">
 
       <div class="swiper-slide">
-        <img
-          src="{{ asset('images/v2/vanue.png') }}"
-          alt="Venue Layout"
-          class="venue-image"
-        />
+        <div class="venue-image-wrapper">
+          <img
+            src="{{ asset('images/v2/vanue.png') }}"
+            alt="Venue Layout"
+            class="venue-image"
+          />
+        </div>
       </div>
 
     </div>
@@ -95,13 +117,8 @@
     //     disableOnInteraction: false, // tetap jalan walau di-drag
     //   },
 
-<<<<<<< HEAD
-    //   speed: 800, // transisi halus (ms)
-    // });
-=======
       speed: 800, // transisi halus (ms)
      });
->>>>>>> 7d81047b4ab0e492df1dd65bfabca9e2acdda1b1
   });
 </script>
 

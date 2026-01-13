@@ -28,6 +28,9 @@ Wellnest Festival 2026
                         <div class="contact-info">
                         <h5 class="contact-title">Event Locations</h5>
                         <p class="mb-0">
+                           South Quarter
+                        </p>
+                        <p class="mb-0">
                             Jl. R.A. Kartini No.Kav. 8, Cilandak Bar,<br>
                             Kec. Cilandak, Kota Jakarta Selatan,<br>
                             Daerah Khusus Ibukota Jakarta 12430
@@ -42,9 +45,7 @@ Wellnest Festival 2026
                         </div>
                         <div class="contact-info">
                         <h5 class="contact-title">Phone</h5>
-                        <p class="mb-1">Brian 0812345678910</p>
-                        <p class="mb-1">Brian 0812345678910</p>
-                        <p class="mb-0">Brian 0812345678910</p>
+                        <p class="mb-1">Seila 082308236757</p>
                         </div>
                     </div>
 

@@ -1,5 +1,5 @@
 <!-- ===============  Official Sponsor Section =============== -->
-<div class="upcoming-event-section mt-4">
+<div class="upcoming-event-section">
   <div class="container">
 
     <!-- Judul -->
@@ -11,46 +11,62 @@
     </p>
 
     <!-- SPONSOR ROW -->
-    <div class="row justify-content-center align-items-center g-4 mb-4">
+    <div class="row justify-content-center align-items-center g-3 mb-4">
 
-      <!-- Sponsor 1 -->
-      <div class="col-6 col-md-3">
-        <div class="d-flex justify-content-center align-items-center sponsor-box">
-          <img src="{{ asset('images/sponsor/cnn-logo.png') }}"
-               alt="CNN Indonesia"
-               class="img-fluid sponsor-img">
+    <div class="col-3">
+        <div class="sponsor-box">
+        <img src="{{ asset('images/sponsor/cnn-logo.png') }}" class="sponsor-img" alt="CNN">
         </div>
-      </div>
+    </div>
 
-      <!-- Sponsor 2 -->
-      <div class="col-6 col-md-3">
-        <div class="d-flex justify-content-center align-items-center sponsor-box">
-          <img src="{{ asset('images/sponsor/transtv-logo.png') }}"
-               alt="Trans TV"
-               class="img-fluid sponsor-img">
+    <div class="col-3">
+        <div class="sponsor-box">
+        <img src="{{ asset('images/sponsor/transtv-logo.png') }}" class="sponsor-img" alt="Trans TV">
         </div>
-      </div>
+    </div>
 
-      <!-- Sponsor 3 -->
-      <div class="col-6 col-md-3">
-        <div class="d-flex justify-content-center align-items-center sponsor-box">
-          <img src="{{ asset('images/sponsor/trans7-logo.png') }}"
-               alt="Trans 7"
-               class="img-fluid sponsor-img">
+    <div class="col-3">
+        <div class="sponsor-box">
+        <img src="{{ asset('images/sponsor/trans7-logo.png') }}" class="sponsor-img" alt="Trans 7">
         </div>
-      </div>
+    </div>
 
-      <!-- Sponsor 4 -->
-      <div class="col-6 col-md-3">
-        <div class="d-flex justify-content-center align-items-center sponsor-box">
-          <img src="{{ asset('images/sponsor/detik-logo.png') }}"
-               alt="Detikcom"
-               class="img-fluid sponsor-img">
+    <div class="col-3">
+        <div class="sponsor-box">
+        <img src="{{ asset('images/sponsor/detik-logo.png') }}" class="sponsor-img" alt="Detik">
         </div>
-      </div>
+    </div>
 
     </div>
 
   </div>
 </div>
 <!-- ===============  Official Sponsor Section End =============== -->
+
+<style>
+    .sponsor-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* DESKTOP */
+.sponsor-img {
+  max-height: 80px;
+  width: auto;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+  .sponsor-img {
+    max-height: 60px;
+  }
+}
+
+/* HANDPHONE */
+@media (max-width: 480px) {
+  .sponsor-img {
+    max-height: 40px;   /* 🔥 lebih kecil */
+  }
+}
+</style>

@@ -24,27 +24,6 @@ Wellnest Festival 2026
 
           @foreach ([
             [
-              'title' => 'WELLNESS MAIN STAGE',
-              'image' => 'activity1.png',
-              'is_free' => true,
-              'cta_label' => 'Free',
-              'cta_url' => null, // kalau free bisa null
-              'content' => [
-                'intro' => 'Panggung utama dengan fokus pada kesehatan, gaya hidup, dan edukasi publik. Menghadirkan rangkaian sesi inspiratif dan interaktif untuk seluruh pengunjung.',
-                'sections' => [
-                  [
-                    'heading' => 'Aktivitas mencakup:',
-                    'bullets' => [
-                      'Talkshow kesehatan & lifestyle',
-                      'Tips make-up & beauty wellness',
-                      'Color analysis session',
-                      'Talkshow finansial keluarga',
-                    ],
-                  ],
-                ],
-              ],
-            ],
-            [
               'title' => 'HYROX WITH LIFE COACH',
               'image' => 'activity2.png',
               'is_free' => false,
@@ -67,6 +46,27 @@ Wellnest Festival 2026
                       'Sports nutrition & supplements brands',
                       'Wearable & fitness tech',
                       'Hydration, recovery, active lifestyle brands',
+                    ],
+                  ],
+                ],
+              ],
+            ],
+            [
+              'title' => 'WELLNESS MAIN STAGE',
+              'image' => 'activity1.png',
+              'is_free' => true,
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+              'content' => [
+                'intro' => 'Panggung utama dengan fokus pada kesehatan, gaya hidup, dan edukasi publik. Menghadirkan rangkaian sesi inspiratif dan interaktif untuk seluruh pengunjung.',
+                'sections' => [
+                  [
+                    'heading' => 'Aktivitas mencakup:',
+                    'bullets' => [
+                      'Talkshow kesehatan & lifestyle',
+                      'Tips make-up & beauty wellness',
+                      'Color analysis session',
+                      'Talkshow finansial keluarga',
                     ],
                   ],
                 ],
@@ -185,7 +185,7 @@ Wellnest Festival 2026
               ],
             ],
             [
-              'title' => 'Push Up',
+              'title' => 'PULL UP, PUSH UP, AND PLANK CHALLENGE',
               'image' => 'activity7.png',
               'is_free' => true,
               'cta_label' => 'Free',
@@ -361,24 +361,13 @@ Wellnest Festival 2026
               'cta_label' => 'Free',
               'cta_url' => null, // kalau free bisa null
               'speakers' => [
-                'BUDI GUNADI SADIKIN, MENTERI KESEHATAN INDONESIA (*TBC)',
-                'BRAND REPRESENTATIVE (*TBC)',
-                'AKTRIS & INFLUENCER (*TBC)',
+                'BUDI GUNADI SADIKIN, MENTERI KESEHATAN INDONESIA',
+                'BRAND REPRESENTATIVE',
+                'AKTRIS & INFLUENCER',
               ],
               'speaker_image' => '',
               'content' => [
                 'intro' => 'Talkshow yang menekankan pentingnya membangun fondasi kesehatan anak sebagai bagian dari kesehatan menyeluruh dan investasi jangka panjang. Bersama representatif dari Brand dan Influencer, dengan dukungan Program Cek Kesehatan Gratis Kemenkes, sesi ini membahas peran keluarga dalam membentuk kebiasaan hidup sehat sejak dini untuk menumbuhkan generasi yang kuat dan berdaya.',
-                'sections' => [
-                  [
-                    'heading' => 'Aktivitas mencakup:',
-                    'bullets' => [
-                      'Talkshow kesehatan & lifestyle',
-                      'Tips make-up & beauty wellness',
-                      'Color analysis session',
-                      'Talkshow finansial keluarga',
-                    ],
-                  ],
-                ],
               ],
             ],
             [
@@ -388,30 +377,12 @@ Wellnest Festival 2026
               'cta_label' => 'Free',
               'cta_url' => null, // kalau free bisa null
               'speakers' => [
-                'DADAN HINDAYANA, KEPALA BGN (*TBC)',
-                'TASYA KAMILA, AKTRIS & PENYANYI (*TBC)',
+                'DADAN HINDAYANA, KEPALA BGN',
+                'TASYA KAMILA, AKTRIS & PENYANYI',
               ],
               'speaker_image' => 'talkshow2.2.png',
               'content' => [
                 'intro' => 'Sesi talkshow yang membahas peran gizi optimal dalam mendukung tumbuh kembang anak dan kesehatan jangka panjang. Bersama BGN, dokter gizi RS Brawijaya, dan Tasya Kamila, audiens diajak memahami kebutuhan nutrisi anak, pola makan seimbang, serta peran orang tua dalam membangun fondasi kesehatan sejak dini.',
-                'sections' => [
-                  [
-                    'heading' => 'Why It Matters for Brands:',
-                    'bullets' => [
-                      'Menjangkau urban active consumers (20–40)',
-                      'High-visibility, high-engagement on-ground exposure',
-                      'Social-first activation yang mendorong UGC, Reels, dan TikTok',
-                    ],
-                  ],
-                  [
-                    'heading' => 'Brand Integration Opportunity:',
-                    'bullets' => [
-                      'Sports nutrition & supplements brands',
-                      'Wearable & fitness tech',
-                      'Hydration, recovery, active lifestyle brands',
-                    ],
-                  ],
-                ],
               ],
             ],
             [
@@ -421,30 +392,28 @@ Wellnest Festival 2026
               'cta_label' => 'Free',
               'cta_url' => null, // kalau free bisa null
               'speakers' => [
-                'TARUNA IKRAR, KEPALA BPOM (*TBC)',
-                'DR. OKKY, BENINGS GROUP (*TBC)',
+                'TARUNA IKRAR, KEPALA BPOM',
+                'DR. OKKY, BENINGS GROUP',
               ],
              'speaker_image' => 'talkshow3.2.png',
               'content' => [
                 'intro' => 'Sesi talkshow yang membahas perawatan diri dan kepercayaan diri menyambut tahun baru. Bersama dr. Okky dari Benings dan figur publik, serta dukungan BPOM, audiens mendapatkan insight tentang perawatan yang aman, berbasis medis, dan sesuai regulasi untuk menunjang penampilan dan kesehatan kulit.',
-                'sections' => [
-                  [
-                    'heading' => 'Why It Matters for Brands:',
-                    'bullets' => [
-                      'Menjangkau female & lifestyle-driven audience dengan high brand affinity',
-                      'Pengalaman high-touch & personal, meningkatkan perceived brand value',
-                      'Natural entry point untuk beauty, fashion, dan personal care brands',
-                    ],
-                  ],
-                  [
-                    'heading' => 'Brand Integration Opportunity:',
-                    'bullets' => [
-                      'Beauty & cosmetics',
-                      'Skincare & personal care',
-                      'Fashion & lifestyle brands',
-                    ],
-                  ],
-                ],
+              ],
+            ],
+            [
+              'title' => 'JANTUNG SEHAT, KELUARGA BAHAGIA',
+              'image' => 'talkshow8.png',
+              'is_free' => true,
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+               'speakers' => [
+                'BETHSAIDA HOSPITAL',
+                'DOKTER SPESIALIS JANTUNG DAN PEMBULUH',
+                'DARAH BETHSAIDA HOSPITAL',
+              ],
+             'speaker_image' => 'talkshow8.2.png',
+              'content' => [
+                'intro' => 'Sesi talkshow yang membahas pentingnya menjaga kesehatan jantung sebagai fondasi kualitas hidup keluarga. Talkshow ini mengulas peran pencegahan dini, gaya hidup sehat, serta kesadaran terhadap risiko penyakit jantung dalam konteks kehidupan modern keluarga urban. Audiens akan mendapatkan pemahaman praktis mengenai kesehatan jantung yang aplikatif, berbasis medis, dan relevan untuk seluruh anggota keluarga—mulai dari orang tua hingga anak.',
               ],
             ],
             [
@@ -454,30 +423,12 @@ Wellnest Festival 2026
               'cta_label' => 'Free',
               'cta_url' => null, // kalau free bisa null
                'speakers' => [
-                'FINANCIAL PLANNER (*TBC)',
-                'PEGADAIAN / ASURANSI (*TBC)',
+                'FINANCIAL PLANNER',
+                'PEGADAIAN / ASURANSI',
               ],
              'speaker_image' => '',
               'content' => [
                 'intro' => 'Sesi talkshow yang membahas keterkaitan antara kesehatan finansial dan perkembangan karier jangka panjang. Bersama Financial Planner dan perwakilan Pegadaian / Asuransi, audiens diajak memahami strategi pengelolaan keuangan yang aman, terencana, dan adaptif terhadap dinamika karier modern—mulai dari budgeting, manajemen risiko, hingga perencanaan masa depan. Talkshow ini memberikan insight praktis yang relevan bagi profesional dan keluarga urban dalam membangun stabilitas finansial sebagai fondasi produktivitas dan kualitas hidup.',
-                'sections' => [
-                  [
-                    'heading' => 'Why It Matters for Brands:',
-                    'bullets' => [
-                      'Menyasar audiens yang health-conscious & wellness-oriented',
-                      'Meningkatkan dwell time dan kualitas interaksi brand',
-                      'Relevan untuk brand yang ingin diasosiasikan dengan recovery & self-care',
-                    ],
-                  ],
-                  [
-                    'heading' => 'Brand Integration Opportunity:',
-                    'bullets' => [
-                      'Wellness & recovery products',
-                      'Herbal, aromatherapy, relaxation brands',
-                      'Health & lifestyle services',
-                    ],
-                  ],
-                ],
               ],
             ],
             [
@@ -487,64 +438,14 @@ Wellnest Festival 2026
               'cta_label' => 'Free',
               'cta_url' => null, // kalau free bisa null
               'speakers' => [
-                'YOUNG MENTAL HEALTH PROFESSIONAL (*TBC)',
+                'YOUNG MENTAL HEALTH PROFESSIONAL',
               ],
              'speaker_image' => '',
               'content' => [
-                'intro' => 'Talkshow yang membahas kesehatan mental keluarga dalam menghadapi tekanan hidup modern menjelang 2026. Bersama professional mental health muda (*tbc), sesi ini mengajak orang tua memahami dinamika emosi anak, membangun komunikasi yang sehat, serta menjaga kewarasan dan keseimbangan mental keluarga di tengah perubahan dan tuntutan zaman.',
-                'sections' => [
-                  [
-                    'heading' => 'Why It Matters for Brands:',
-                    'bullets' => [
-                      'Mendorong UGC secara masif di IG & TikTok',
-                      'High visibility dengan effort rendah bagi pengunjung',
-                      'Ideal untuk brand yang mengejar reach, impressions, dan social buzz',
-                    ],
-                  ],
-                  [
-                    'heading' => 'Brand Integration Opportunity:',
-                    'bullets' => [
-                      'FMCG & lifestyle brands',
-                      'Beauty, fashion, wellness products',
-                      'Campaign-driven or launch-focused brands',
-                    ],
-                  ],
-                ],
+                'intro' => 'Talkshow yang membahas kesehatan mental keluarga dalam menghadapi tekanan hidup modern menjelang 2026. Bersama professional mental health muda, sesi ini mengajak orang tua memahami dinamika emosi anak, membangun komunikasi yang sehat, serta menjaga kewarasan dan keseimbangan mental keluarga di tengah perubahan dan tuntutan zaman.',
               ],
             ],
-            [
-              'title' => 'RESEP DIET ANTI GAGAL',
-              'image' => 'talkshow6.png',
-              'is_free' => true,
-              'cta_label' => 'Free',
-              'cta_url' => null, // kalau free bisa null
-              'speakers' => [
-                'BRAND REPRESENTATIVE',
-                'DR. DIANA F SUGANDA (*TBC)'
-              ],
-              'speaker_image' => '',
-              'content' => [
-                'intro' => 'Talkshow yang membahas strategi diet yang realistis, berkelanjutan, dan tidak menyiksa. Bersama representatif brand dan Dr. Diana Suganda (@dianasuganda) sesi ini mengulas pola makan seimbang, kesalahan umum saat diet, serta pendekatan gaya hidup sehat yang mudah diterapkan dalam keseharian.',
-                'sections' => [
-                  [
-                    'heading' => 'Why It Matters for Brands:',
-                    'bullets' => [
-                      'Menjangkau audiens health-conscious & familyoriented',
-                      'Membangun trust, credibility, dan social impact perception',
-                      'Relevan untuk brand yang ingin diasosiasikan dengan edukasi dan kepedulian kesehatan',
-                    ],
-                  ],
-                  [
-                    'heading' => 'Brand Integration Opportunity:',
-                    'bullets' => [
-                      'Healthcare & pharmaceutical brands',
-                      'Health insurance & medical services',
-                      'Wellness diagnostics & preventive care brands',
-                    ],
-                  ],
-                ],
-              ],
-            ],
+           
             [
               'title' => 'BADAN ANTI TUMBANG DI TAHUN BARU',
               'image' => 'talkshow7.2.png',
@@ -554,29 +455,11 @@ Wellnest Festival 2026
                'speakers' => [
                 'MIZONE BRAND REPRESENTATIVE',
                 'BRIAN BILDT – FOUNDER & PRESIDENT OF PRIMA FIT GROUP',
-                'DR. ADRIAN SETIAJI (@DOKTERMEDOK) (*TBC)'
+                'DR. ADRIAN SETIAJI (@DOKTERMEDOK)'
               ],
               'speaker_image' => 'talkshow7.png',
               'content' => [
                 'intro' => 'Sesi talkshow yang membahas cara menjaga kebugaran tubuh agar tetap kuat dan produktif di tahun baru. Bersama Brian Bildt (Prima Fit Life Coach) , dr. Adrian Setiaji (@DokterMedok), dan representatif dari Mizone, audiens mendapatkan panduan praktis tentang latihan fisik, pencegahan cedera, dan kebiasaan sehat sebagai resolusi berkelanjutan.',
-                'sections' => [
-                  [
-                    'heading' => 'Why It Matters for Brands:',
-                    'bullets' => [
-                      'Menjangkau audiens health-conscious & familyoriented',
-                      'Membangun trust, credibility, dan social impact perception',
-                      'Relevan untuk brand yang ingin diasosiasikan dengan edukasi dan kepedulian kesehatan',
-                    ],
-                  ],
-                  [
-                    'heading' => 'Brand Integration Opportunity:',
-                    'bullets' => [
-                      'Healthcare & pharmaceutical brands',
-                      'Health insurance & medical services',
-                      'Wellness diagnostics & preventive care brands',
-                    ],
-                  ],
-                ],
               ],
             ],
           ] as $index => $item)
@@ -618,7 +501,12 @@ Wellnest Festival 2026
           <!-- MODAL -->
           <div class="modal fade" id="talkshowModal{{ $index }}" tabindex="-1">
             <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"
-                style="max-width:420px; width:calc(100% - 48px);">
+                 style="
+                    max-width: 420px;
+                    width: calc(100% - 48px);
+                    margin-left: auto;
+                    margin-right: auto;
+                  ">
 
               <div class="modal-content talkshow-modal position-relative">
 
