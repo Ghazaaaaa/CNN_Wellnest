@@ -263,11 +263,9 @@ Wellnest Festival 2026
                 <button
                   type="button"
                   class="btn activity-more-btn mt-auto"
-                  data-bs-toggle="modal"
-                  data-bs-target="#activityModal{{ $index }}">
+                  onclick="openModal('activityModal{{ $index }}')">
                   More
                 </button>
-
               </div>
             </div>
 
@@ -811,6 +809,7 @@ function closeModal(id) {
   padding: 12px 0;
   border-radius: 12px;
   border: none;
+  touch-action: manipulation;
 }
 
 /* hover */
@@ -857,6 +856,8 @@ function closeModal(id) {
   padding: 20px;
   max-height: 80vh;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: manipulation;
   -webkit-overflow-scrolling: touch;
 }
 
