@@ -586,59 +586,26 @@ Wellnest Festival 2026
 document.addEventListener("DOMContentLoaded", () => {
 
   document.querySelectorAll(".activity-scroll").forEach(slider => {
-
     let isDown = false;
     let startX = 0;
     let scrollLeft = 0;
-    let velocity = 0;
-    let rafId = null;
-
-    const momentum = () => {
-      slider.scrollLeft += velocity;
-      velocity *= 0.92;
-
-      if (Math.abs(velocity) > 0.5) {
-        rafId = requestAnimationFrame(momentum);
-      }
-    };
 
     slider.addEventListener("mousedown", (e) => {
       isDown = true;
-      slider.classList.add("dragging");
       startX = e.pageX;
       scrollLeft = slider.scrollLeft;
-      velocity = 0;
-      cancelAnimationFrame(rafId);
     });
 
     slider.addEventListener("mousemove", (e) => {
       if (!isDown) return;
       e.preventDefault();
-
       const dx = e.pageX - startX;
       slider.scrollLeft = scrollLeft - dx;
-      velocity = -dx * 0.25;
     });
 
-    const stopDrag = () => {
-      if (!isDown) return;
-      isDown = false;
-      slider.classList.remove("dragging");
-      rafId = requestAnimationFrame(momentum);
-    };
-
-    slider.addEventListener("mouseup", stopDrag);
-    slider.addEventListener("mouseleave", stopDrag);
+    slider.addEventListener("mouseup", () => isDown = false);
+    slider.addEventListener("mouseleave", () => isDown = false);
   });
-
-  document.addEventListener('shown.bs.modal', () => {
-  document.body.style.overflow = 'hidden';
-});
-
-document.addEventListener('hidden.bs.modal', () => {
-  document.body.style.overflow = '';
-  document.body.style.position = '';
-});
 
 });
 </script>
@@ -758,17 +725,16 @@ document.addEventListener('hidden.bs.modal', () => {
 .modal {
   position: fixed !important;
   inset: 0;
-  z-index: 1060 !important;
-  pointer-events: auto;
+  z-index: 1060;
 }
 
 .modal-dialog {
-  pointer-events: auto;
+  margin: auto;
 }
 
 .modal-content {
-  pointer-events: auto;
   border-radius: 16px;
+  background: #fff;
 }
 
 /* ============================= */
@@ -791,8 +757,7 @@ document.addEventListener('hidden.bs.modal', () => {
 .modal-backdrop {
   position: fixed !important;
   inset: 0;
-  z-index: 1050 !important;
-  background-color: rgba(0, 0, 0, 0.15);
+  background: rgba(0,0,0,.4);
 }
 
 .modal-backdrop.show {
@@ -922,10 +887,19 @@ body.modal-open {
 /* ============================= */
 /* ===== TAP FIX ===== */
 /* ============================= */
+/* ================= iOS GPU FIX ================= */
+@supports (-webkit-touch-callout: none) {
+  .modal,
+  .modal-dialog,
+  .modal-content {
+    transform: translateZ(0);
+  }
+}
+
+/* ================= TAP FIX ================= */
 * {
   -webkit-tap-highlight-color: transparent;
 }
-
 /* ============================= */
 /* ===== MODAL CLOSE BUTTON ===== */
 /* ============================= */
