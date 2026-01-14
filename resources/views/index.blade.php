@@ -666,20 +666,15 @@ function closeModal(id) {
 .modal-backdrop {
   z-index: 1050 !important;
 }
-/* BLUR HANYA NON-iOS */
+
+.modal-backdrop.show {
+  opacity: 0.1 !important;
+}
+
 @supports not (-webkit-touch-callout: none) {
   .modal-backdrop {
     backdrop-filter: blur(8px);
   }
-}
-
-@supports (-webkit-touch-callout: none) {
-  .modal {
-    position: absolute !important;
-  }
-}
-.modal-backdrop.show {
-  opacity: 0.1 !important;
 }
 
 /* HOVER EFFECT */
