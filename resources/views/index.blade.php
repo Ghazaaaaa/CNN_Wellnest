@@ -630,6 +630,15 @@ document.addEventListener("DOMContentLoaded", () => {
     slider.addEventListener("mouseleave", stopDrag);
   });
 
+  document.addEventListener('shown.bs.modal', () => {
+  document.body.style.overflow = 'hidden';
+});
+
+document.addEventListener('hidden.bs.modal', () => {
+  document.body.style.overflow = '';
+  document.body.style.position = '';
+});
+
 });
 </script>
 
@@ -708,7 +717,7 @@ document.addEventListener("DOMContentLoaded", () => {
 }
 
 .upcoming-card:hover .upcoming-overlay {
-  background: rgba(0,0,0,0.6);
+  background: rgba(0,0,0,0.1);
 }
 
 .upcoming-card:hover .upcoming-text {
@@ -839,6 +848,149 @@ document.addEventListener("DOMContentLoaded", () => {
   border-top-right-radius: 1.5rem;
   border-bottom-left-radius: 0;
   border-bottom-right-radius: 0;
+}
+
+/* ============================= */
+/* ===== BODY LOCK (iOS SAFE) ===== */
+/* ============================= */
+body.modal-open {
+  overflow: hidden !important;
+  position: fixed;
+  width: 100%;
+}
+
+/* ============================= */
+/* ===== MODAL CORE FIX ===== */
+/* ============================= */
+.modal {
+  position: fixed !important;
+  inset: 0;
+  z-index: 1060 !important;
+  pointer-events: auto;
+}
+
+.modal-dialog {
+  pointer-events: auto;
+}
+
+.modal-content {
+  pointer-events: auto;
+}
+
+/* ============================= */
+/* ===== BACKDROP FIX ===== */
+/* ============================= */
+.modal-backdrop {
+  position: fixed !important;
+  inset: 0;
+  z-index: 1050 !important;
+  background-color: rgba(0, 0, 0, 0.1);
+  pointer-events: auto;
+}
+
+.modal-backdrop.show {
+  opacity: 1 !important;
+}
+
+/* ============================= */
+/* ===== BLUR (NON iOS ONLY) ===== */
+/* ============================= */
+@supports not (-webkit-touch-callout: none) {
+  .modal-backdrop {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+}
+
+/* ============================= */
+/* ===== iOS SAFETY ===== */
+/* ============================= */
+@supports (-webkit-touch-callout: none) {
+  .modal,
+  .modal-dialog,
+  .modal-content {
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0);
+  }
+}
+
+/* ============================= */
+/* ===== CLOSE BUTTON ===== */
+/* ============================= */
+.btn-close {
+  z-index: 1070;
+  pointer-events: auto;
+}
+
+/* ============================= */
+/* ===== ACTIVITY SCROLL ===== */
+/* ============================= */
+.activity-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.activity-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* ============================= */
+/* ===== CARD BODY FLEX ===== */
+/* ============================= */
+.card-body-flex {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* ============================= */
+/* ===== BUTTON ===== */
+/* ============================= */
+.activity-more-btn {
+  width: 100%;
+  background-color: #ffffff !important;
+  color: #2c8f92 !important;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 12px 0;
+  border-radius: 12px;
+  border: none;
+}
+
+.activity-more-btn:hover {
+  background-color: #2c8f92 !important;
+  color: #ffffff !important;
+}
+
+/* ============================= */
+/* ===== MODAL CONTENT ===== */
+/* ============================= */
+.modal-body p,
+.modal-body li {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.modal-body ul {
+  list-style-type: disc !important;
+  padding-left: 20px !important;
+}
+
+/* ============================= */
+/* ===== IMAGE ===== */
+/* ============================= */
+.rounded-top-only {
+  border-top-left-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
+}
+
+/* ============================= */
+/* ===== TAP FIX ===== */
+/* ============================= */
+* {
+  -webkit-tap-highlight-color: transparent;
 }
 </style>
 
