@@ -723,7 +723,7 @@ document.addEventListener("DOMContentLoaded", () => {
 /* ===== MODAL CORE (FIX iOS) ===== */
 /* ============================= */
 .modal {
-  position: fixed !important;
+  position: fixed;
   inset: 0;
   z-index: 1060;
 }
@@ -733,10 +733,9 @@ document.addEventListener("DOMContentLoaded", () => {
 }
 
 .modal-content {
-  border-radius: 16px;
   background: #fff;
+  border-radius: 16px;
 }
-
 /* ============================= */
 /* ===== MODAL BODY ===== */
 /* ============================= */
@@ -755,9 +754,18 @@ document.addEventListener("DOMContentLoaded", () => {
 /* ===== MODAL BACKDROP ===== */
 /* ============================= */
 .modal-backdrop {
-  position: fixed !important;
+  position: fixed;
   inset: 0;
   background: rgba(0,0,0,.4);
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 1070;
+  background: #fff;
+  border-radius: 50%;
 }
 
 .modal-backdrop.show {
