@@ -272,64 +272,40 @@ Wellnest Festival 2026
             </div>
 
           <!-- MODAL -->
-          <div class="modal fade" id="activityModal{{ $index }}" tabindex="-1">
-            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"
-              style="
-                max-width: 420px;
-                width: calc(100% - 48px);
-                margin-left: auto;
-                margin-right: auto;
-              ">
-              <div class="modal-content rounded-4">
+          <div class="custom-modal" id="activityModal{{ $index }}">
+              <div class="custom-modal-backdrop" onclick="closeModal('activityModal{{ $index }}')"></div>
 
-                <div class="modal-header border-0">
-                  <h5 class="fw-bold" style="color:#36AFB2;">
-                    {{ $item['title'] }}
-                  </h5>
-                  <button class="btn-close" data-bs-dismiss="modal"></button>
-                </div>
+              <div class="custom-modal-content">
+                <button class="custom-modal-close"
+                  onclick="closeModal('activityModal{{ $index }}')">✕</button>
 
-                <div class="modal-body">
+                <h5 style="color:#36AFB2;font-weight:700;">
+                  {{ $item['title'] }}
+                </h5>
 
-                  {{-- paragraf pembuka --}}
-                  <p class="mb-3" style="line-height:1.8; text-align:justify;">
-                    {{ $item['content']['intro'] }}
+                <p style="line-height:1.8;text-align:justify;">
+                  {{ $item['content']['intro'] }}
+                </p>
+
+                @foreach($item['content']['sections'] as $sec)
+                  <p style="color:#36AFB2;font-weight:600;">
+                    {{ $sec['heading'] }}
                   </p>
+                  <ul>
+                    @foreach($sec['bullets'] as $b)
+                      <li>{{ $b }}</li>
+                    @endforeach
+                  </ul>
+                @endforeach
 
-                  {{-- section + bullets --}}
-                  @foreach($item['content']['sections'] as $sec)
-                    <p class="fw-semibold mb-2" style="color:#36AFB2;">
-                      {{ $sec['heading'] }}
-                    </p>
-
-                    <ul class="ps-3 mb-3" style="line-height:1.8;">
-                      @foreach($sec['bullets'] as $b)
-                        <li class="mb-1">{{ $b }}</li>
-                      @endforeach
-                    </ul>
-                  @endforeach
-                </div>
-
-
-                <div class="modal-footer border-0">
-                  @if(($item['is_free'] ?? true) === true)
-                    <a href="https://event-registration.cnn.co.id"
-                      class="btn text-white fw-semibold py-2 mt-3 mx-auto d-block"
-                      style="background:#5A55EA; border-radius:12px; width:75%;">
-                      Free Registration
-                    </a>
-                  @else
-                    <a href="https://event-registration.cnn.co.id"
-                      class="btn text-white fw-semibold py-2 mt-3 mx-auto d-block"
-                      style="background:#5A55EA; border-radius:12px; width:75%;">
-                      Buy Ticket
-                    </a>
-                  @endif
-                </div>
-
+                <a href="https://event-registration.cnn.co.id"
+                  class="btn text-white fw-semibold py-2 mt-3 d-block"
+                  style="background:#5A55EA;border-radius:12px;">
+                  {{ $item['is_free'] ? 'Free Registration' : 'Buy Ticket' }}
+                </a>
               </div>
             </div>
-          </div>
+
 
           @endforeach
         </div>
@@ -511,10 +487,9 @@ Wellnest Festival 2026
               <div class="modal-content talkshow-modal position-relative">
 
                 <!-- TOMBOL TUTUP (POJOK KANAN ATAS) -->
-                  <!-- TOMBOL X -->
                 <button
                   type="button"
-                  class="btn-close modal-close-btn"
+                  class="btn-close talkshow-close"
                   data-bs-dismiss="modal"
                   aria-label="Close">
                 </button>
@@ -586,35 +561,66 @@ Wellnest Festival 2026
 document.addEventListener("DOMContentLoaded", () => {
 
   document.querySelectorAll(".activity-scroll").forEach(slider => {
+
     let isDown = false;
     let startX = 0;
     let scrollLeft = 0;
+    let velocity = 0;
+    let rafId = null;
+
+    const momentum = () => {
+      slider.scrollLeft += velocity;
+      velocity *= 0.92;
+
+      if (Math.abs(velocity) > 0.5) {
+        rafId = requestAnimationFrame(momentum);
+      }
+    };
 
     slider.addEventListener("mousedown", (e) => {
       isDown = true;
+      slider.classList.add("dragging");
       startX = e.pageX;
       scrollLeft = slider.scrollLeft;
+      velocity = 0;
+      cancelAnimationFrame(rafId);
     });
 
     slider.addEventListener("mousemove", (e) => {
       if (!isDown) return;
       e.preventDefault();
+
       const dx = e.pageX - startX;
       slider.scrollLeft = scrollLeft - dx;
+      velocity = -dx * 0.25;
     });
 
-    slider.addEventListener("mouseup", () => isDown = false);
-    slider.addEventListener("mouseleave", () => isDown = false);
+    const stopDrag = () => {
+      if (!isDown) return;
+      isDown = false;
+      slider.classList.remove("dragging");
+      rafId = requestAnimationFrame(momentum);
+    };
+
+    slider.addEventListener("mouseup", stopDrag);
+    slider.addEventListener("mouseleave", stopDrag);
   });
 
 });
+
+function openModal(id) {
+  document.getElementById(id).classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal(id) {
+  document.getElementById(id).classList.remove('active');
+  document.body.style.overflow = '';
+}
 </script>
 
 
 <style>
-/* ============================= */
-/* ===== ACTIVITY SCROLL ===== */
-/* ============================= */
 .activity-scroll {
   overflow-x: auto;
   overflow-y: hidden;
@@ -625,207 +631,60 @@ document.addEventListener("DOMContentLoaded", () => {
 
 .activity-scroll.dragging {
   cursor: grabbing;
+  scroll-snap-type: none; /* 🔥 MATIKAN SNAP SAAT DRAG */
 }
 
 .activity-scroll::-webkit-scrollbar {
   display: none;
 }
-
-/* ============================= */
-/* ===== TEXT CLAMP ===== */
-/* ============================= */
-.activity-desc {
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+.activity-scroll::-webkit-scrollbar{display:none;}
+/* CLAMP */
+.activity-desc{
+  display:-webkit-box;
+  -webkit-line-clamp:3;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
 }
 
-.activity-more {
-  display: none;
+.activity-more{display:none;}
+
+/* DOTS */
+.activity-dots .dot{
+  width:8px;
+  height:8px;
+  border-radius:50%;
+  background:#cfcfcf;
+  cursor:pointer;
+}
+.activity-dots .dot.active{
+  background:#000;
 }
 
-/* ============================= */
-/* ===== DOTS ===== */
-/* ============================= */
-.activity-dots .dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #cfcfcf;
-  cursor: pointer;
-}
-
-.activity-dots .dot.active {
-  background: #000;
-}
-
-/* ============================= */
-/* ===== CARD ===== */
-/* ============================= */
-.activity-card {
-  width: 300px;
-  height: 350px;
-  display: flex;
-  flex-direction: column;
-  background-color: #ffffff;
-}
-
-.talkshow-card {
-  width: 300px;
-  height: 320px;
-  display: flex;
-  flex-direction: column;
-  background-color: #36AFB2;
-  border-radius: 40px;
-}
-
-.card-body-flex {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-}
-
-/* ============================= */
-/* ===== IMAGE ===== */
-/* ============================= */
-.rounded-top-only {
-  border-top-left-radius: 1.5rem;
-  border-top-right-radius: 1.5rem;
-}
-
-.talkshow-img {
-  border-top-left-radius: 32.5px;
-  border-top-right-radius: 32.5px;
-}
-
-/* ============================= */
-/* ===== BUTTON ===== */
-/* ============================= */
-.activity-more-btn {
-  width: 100%;
-  background-color: #ffffff !important;
-  color: #2c8f92 !important;
-  font-weight: 600;
-  font-size: 14px;
-  padding: 12px 0;
-  border-radius: 12px;
-  border: none;
-}
-
-.activity-more-btn:hover {
-  background-color: #2c8f92 !important;
-  color: #ffffff !important;
-}
-
-/* ============================= */
-/* ===== MODAL CORE (FIX iOS) ===== */
-/* ============================= */
+/* MODAL BLUR */
 .modal {
-  position: fixed;
-  inset: 0;
-  z-index: 1060;
+  z-index: 1055 !important;
 }
 
-.modal-dialog {
-  margin: auto;
-}
-
-.modal-content {
-  background: #fff;
-  border-radius: 16px;
-}
-/* ============================= */
-/* ===== MODAL BODY ===== */
-/* ============================= */
-.modal-body p,
-.modal-body li {
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-.modal-body ul {
-  list-style-type: disc !important;
-  padding-left: 20px !important;
-}
-
-/* ============================= */
-/* ===== MODAL BACKDROP ===== */
-/* ============================= */
 .modal-backdrop {
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,0,.4);
+  z-index: 1050 !important;
 }
-
-.modal-close-btn {
-  position: absolute;
-  top: 14px;
-  right: 14px;
-  z-index: 1070;
-  background: #fff;
-  border-radius: 50%;
-}
-
-.modal-backdrop.show {
-  opacity: 1 !important;
-}
-
-/* ============================= */
-/* ===== BLUR (NON iOS ONLY) ===== */
-/* ============================= */
+/* BLUR HANYA NON-iOS */
 @supports not (-webkit-touch-callout: none) {
   .modal-backdrop {
     backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
   }
 }
 
-/* ============================= */
-/* ===== iOS SAFETY ===== */
-/* ============================= */
 @supports (-webkit-touch-callout: none) {
-  .modal,
-  .modal-dialog,
-  .modal-content {
-    transform: translateZ(0);
-    -webkit-transform: translateZ(0);
+  .modal {
+    position: absolute !important;
   }
 }
-
-/* ============================= */
-/* ===== BODY LOCK (BOOTSTRAP SAFE) ===== */
-/* ============================= */
-body.modal-open {
-  overflow: hidden;
-  position: fixed;
-  width: 100%;
+.modal-backdrop.show {
+  opacity: 0.1 !important;
 }
 
-/* ============================= */
-/* ===== CLOSE BUTTON ===== */
-/* ============================= */
-.btn-close,
-.talkshow-close {
-  z-index: 1070;
-  pointer-events: auto;
-}
-
-/* ============================= */
-/* ===== SECTION ===== */
-/* ============================= */
-.activity-section {
-  position: relative;
-  padding: 40px 0 5px;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: 450px auto;
-}
-
-/* ============================= */
-/* ===== HOVER EFFECT (DESKTOP) ===== */
-/* ============================= */
+/* HOVER EFFECT */
 .upcoming-card:hover {
   transform: scale(1.03);
 }
@@ -835,48 +694,23 @@ body.modal-open {
 }
 
 .upcoming-card:hover .upcoming-overlay {
-  background: rgba(0, 0, 0, 0.1);
+  background: rgba(0,0,0,0.6);
 }
 
 .upcoming-card:hover .upcoming-text {
   transform: translateY(-4px);
 }
 
-/* ============================= */
-/* ===== TAP FIX (iOS) ===== */
-/* ============================= */
-* {
-  -webkit-tap-highlight-color: transparent;
+.modal-body ul {
+  margin-bottom: 12px;
 }
 
-}
-
-/* ============================= */
-/* ===== BUTTON ===== */
-/* ============================= */
-.activity-more-btn {
-  width: 100%;
-  background-color: #ffffff !important;
-  color: #2c8f92 !important;
-  font-weight: 600;
-  font-size: 14px;
-  padding: 12px 0;
-  border-radius: 12px;
-  border: none;
-}
-
-.activity-more-btn:hover {
-  background-color: #2c8f92 !important;
-  color: #ffffff !important;
-}
-
-/* ============================= */
-/* ===== MODAL CONTENT ===== */
-/* ============================= */
-.modal-body p,
 .modal-body li {
   font-size: 14px;
-  line-height: 1.8;
+}
+
+.modal-body p {
+  font-size: 14px;
 }
 
 .modal-body ul {
@@ -884,49 +718,156 @@ body.modal-open {
   padding-left: 20px !important;
 }
 
-/* ============================= */
-/* ===== IMAGE ===== */
-/* ============================= */
-.rounded-top-only {
-  border-top-left-radius: 1.5rem;
-  border-top-right-radius: 1.5rem;
+.modal-body li {
+  display: list-item !important;
+}
+#activityScroll {
+  cursor: grab;              /* tampil tangan saat hover */
 }
 
-/* ============================= */
-/* ===== TAP FIX ===== */
-/* ============================= */
-/* ================= iOS GPU FIX ================= */
-@supports (-webkit-touch-callout: none) {
-  .modal,
-  .modal-dialog,
-  .modal-content {
-    transform: translateZ(0);
-  }
+#activityScroll:active {
+  cursor: grabbing;          /* saat drag/klik tahan */
 }
 
-/* ================= TAP FIX ================= */
-* {
-  -webkit-tap-highlight-color: transparent;
+
+.card-body-flex {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
 }
-/* ============================= */
-/* ===== MODAL CLOSE BUTTON ===== */
-/* ============================= */
-.modal-close-btn {
+
+.title-limit {
+  max-width: 220px;   /* atur sesuai kebutuhan */
+  margin: 0 auto;     /* supaya tetap center */
+}
+
+.talkshow-close {
   position: absolute;
   top: 14px;
   right: 14px;
-  z-index: 1070;
-  pointer-events: auto;
-
-  /* opsional styling */
-  background-color: #ffffff;
-  border-radius: 50%;
-  padding: 6px;
-  opacity: 1;
+  z-index: 10;
 }
 
-.modal-close-btn:hover {
-  opacity: 0.8;
+.rounded-top-only {
+  border-top-left-radius: 1.5rem;   /* sesuaikan dengan rounded card */
+  border-top-right-radius: 1.5rem;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.activity-section {
+  position: relative;
+  padding: 40px 0 5px;
+  /* background-image: url("/images/LOGO-WELLNEST-BIG.png"); */
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 450px auto; /* ⬅️ INI YANG MENGECILKAN */
+}
+
+/* overlay agar teks & card tetap kebaca */
+.activity-section::before {
+  content: "";
+  /* position: absolute; */
+  inset: 0;
+  background: rgba(255, 255, 255, 0.7); putih transparan
+  z-index: 1;
+}
+
+.activity-card {
+  width: 300px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+}
+.talkshow-card {
+  width: 300px;
+  height: 320px;
+  display: flex;
+  flex-direction: column;
+  background-color: #36AFB2;
+  border-radius: 40px;   /* 🔥 ROUNDED CARD */
+}
+
+.talkshow-img {
+  border-top-left-radius: 32.5px;
+  border-top-right-radius: 32.5px;
+}
+
+/* BODY FLEX */
+.card-body-flex {
+  flex: 1;                 /* 🔥 KUNCI */
+  display: flex;
+  flex-direction: column;
+}
+
+/* BUTTON MORE */
+.activity-more-btn {
+  width: 100%;
+  background-color: #ffffff !important; /* HIJAU */
+  color: #2c8f92 !important;            /* TEKS PUTIH */
+  font-weight: 600;
+  font-size: 14px;
+  padding: 12px 0;
+  border-radius: 12px;
+  border: none;
+}
+
+/* hover */
+.activity-more-btn:hover {
+  background-color: #2c8f92 !important;
+  color: #FFFFFF !important;
+}
+
+/* Rounded hanya atas */
+.rounded-top-only {
+  border-top-left-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+
+/* ===== CUSTOM MODAL (IOS SAFE) ===== */
+.custom-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: none;
+}
+
+.custom-modal.active {
+  display: block;
+}
+
+/* BACKDROP */
+.custom-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+
+/* CONTENT */
+.custom-modal-content {
+  position: relative;
+  background: #fff;
+  border-radius: 16px;
+  max-width: 420px;
+  margin: 10vh auto;
+  padding: 20px;
+  max-height: 80vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* CLOSE */
+.custom-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 20px;
 }
 </style>
 
