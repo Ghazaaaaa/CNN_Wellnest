@@ -511,9 +511,10 @@ Wellnest Festival 2026
               <div class="modal-content talkshow-modal position-relative">
 
                 <!-- TOMBOL TUTUP (POJOK KANAN ATAS) -->
+                  <!-- TOMBOL X -->
                 <button
                   type="button"
-                  class="btn-close talkshow-close"
+                  class="btn-close modal-close-btn"
                   data-bs-dismiss="modal"
                   aria-label="Close">
                 </button>
@@ -644,6 +645,9 @@ document.addEventListener('hidden.bs.modal', () => {
 
 
 <style>
+/* ============================= */
+/* ===== ACTIVITY SCROLL ===== */
+/* ============================= */
 .activity-scroll {
   overflow-x: auto;
   overflow-y: hidden;
@@ -654,162 +658,74 @@ document.addEventListener('hidden.bs.modal', () => {
 
 .activity-scroll.dragging {
   cursor: grabbing;
-  scroll-snap-type: none; /* 🔥 MATIKAN SNAP SAAT DRAG */
 }
 
 .activity-scroll::-webkit-scrollbar {
   display: none;
 }
-.activity-scroll::-webkit-scrollbar{display:none;}
-/* CLAMP */
-.activity-desc{
-  display:-webkit-box;
-  -webkit-line-clamp:3;
-  -webkit-box-orient:vertical;
-  overflow:hidden;
+
+/* ============================= */
+/* ===== TEXT CLAMP ===== */
+/* ============================= */
+.activity-desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
-.activity-more{display:none;}
-
-/* DOTS */
-.activity-dots .dot{
-  width:8px;
-  height:8px;
-  border-radius:50%;
-  background:#cfcfcf;
-  cursor:pointer;
-}
-.activity-dots .dot.active{
-  background:#000;
+.activity-more {
+  display: none;
 }
 
-/* MODAL BLUR */
-.modal {
-  z-index: 1055 !important;
+/* ============================= */
+/* ===== DOTS ===== */
+/* ============================= */
+.activity-dots .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #cfcfcf;
+  cursor: pointer;
 }
 
-.modal-backdrop {
-  z-index: 1050 !important;
-}
-/* BLUR HANYA NON-iOS */
-@supports not (-webkit-touch-callout: none) {
-  .modal-backdrop {
-    backdrop-filter: blur(8px);
-  }
+.activity-dots .dot.active {
+  background: #000;
 }
 
-@supports (-webkit-touch-callout: none) {
-  .modal {
-    position: absolute !important;
-  }
-}
-.modal-backdrop.show {
-  opacity: 0.1 !important;
-}
-
-/* HOVER EFFECT */
-.upcoming-card:hover {
-  transform: scale(1.03);
-}
-
-.upcoming-card:hover .upcoming-img {
-  transform: scale(1.1);
-}
-
-.upcoming-card:hover .upcoming-overlay {
-  background: rgba(0,0,0,0.1);
-}
-
-.upcoming-card:hover .upcoming-text {
-  transform: translateY(-4px);
-}
-
-.modal-body ul {
-  margin-bottom: 12px;
-}
-
-.modal-body li {
-  font-size: 14px;
-}
-
-.modal-body p {
-  font-size: 14px;
-}
-
-.modal-body ul {
-  list-style-type: disc !important;
-  padding-left: 20px !important;
-}
-
-.modal-body li {
-  display: list-item !important;
-}
-#activityScroll {
-  cursor: grab;              /* tampil tangan saat hover */
-}
-
-#activityScroll:active {
-  cursor: grabbing;          /* saat drag/klik tahan */
-}
-
-
-.card-body-flex {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-}
-
-.title-limit {
-  max-width: 220px;   /* atur sesuai kebutuhan */
-  margin: 0 auto;     /* supaya tetap center */
-}
-
-.talkshow-close {
-  position: absolute;
-  top: 14px;
-  right: 14px;
-  z-index: 10;
-}
-
-.rounded-top-only {
-  border-top-left-radius: 1.5rem;   /* sesuaikan dengan rounded card */
-  border-top-right-radius: 1.5rem;
-  border-bottom-left-radius: 0;
-  border-bottom-right-radius: 0;
-}
-
-.activity-section {
-  position: relative;
-  padding: 40px 0 5px;
-  /* background-image: url("/images/LOGO-WELLNEST-BIG.png"); */
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: 450px auto; /* ⬅️ INI YANG MENGECILKAN */
-}
-
-/* overlay agar teks & card tetap kebaca */
-.activity-section::before {
-  content: "";
-  /* position: absolute; */
-  inset: 0;
-  background: rgba(255, 255, 255, 0.7); putih transparan
-  z-index: 1;
-}
-
+/* ============================= */
+/* ===== CARD ===== */
+/* ============================= */
 .activity-card {
   width: 300px;
   height: 350px;
   display: flex;
   flex-direction: column;
-  background-color: #FFFFFF;
+  background-color: #ffffff;
 }
+
 .talkshow-card {
   width: 300px;
   height: 320px;
   display: flex;
   flex-direction: column;
   background-color: #36AFB2;
-  border-radius: 40px;   /* 🔥 ROUNDED CARD */
+  border-radius: 40px;
+}
+
+.card-body-flex {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* ============================= */
+/* ===== IMAGE ===== */
+/* ============================= */
+.rounded-top-only {
+  border-top-left-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
 }
 
 .talkshow-img {
@@ -817,18 +733,13 @@ document.addEventListener('hidden.bs.modal', () => {
   border-top-right-radius: 32.5px;
 }
 
-/* BODY FLEX */
-.card-body-flex {
-  flex: 1;                 /* 🔥 KUNCI */
-  display: flex;
-  flex-direction: column;
-}
-
-/* BUTTON MORE */
+/* ============================= */
+/* ===== BUTTON ===== */
+/* ============================= */
 .activity-more-btn {
   width: 100%;
-  background-color: #ffffff !important; /* HIJAU */
-  color: #2c8f92 !important;            /* TEKS PUTIH */
+  background-color: #ffffff !important;
+  color: #2c8f92 !important;
   font-weight: 600;
   font-size: 14px;
   padding: 12px 0;
@@ -836,31 +747,13 @@ document.addEventListener('hidden.bs.modal', () => {
   border: none;
 }
 
-/* hover */
 .activity-more-btn:hover {
   background-color: #2c8f92 !important;
-  color: #FFFFFF !important;
-}
-
-/* Rounded hanya atas */
-.rounded-top-only {
-  border-top-left-radius: 1.5rem;
-  border-top-right-radius: 1.5rem;
-  border-bottom-left-radius: 0;
-  border-bottom-right-radius: 0;
+  color: #ffffff !important;
 }
 
 /* ============================= */
-/* ===== BODY LOCK (iOS SAFE) ===== */
-/* ============================= */
-body.modal-open {
-  overflow: hidden !important;
-  position: fixed;
-  width: 100%;
-}
-
-/* ============================= */
-/* ===== MODAL CORE FIX ===== */
+/* ===== MODAL CORE (FIX iOS) ===== */
 /* ============================= */
 .modal {
   position: fixed !important;
@@ -875,17 +768,31 @@ body.modal-open {
 
 .modal-content {
   pointer-events: auto;
+  border-radius: 16px;
 }
 
 /* ============================= */
-/* ===== BACKDROP FIX ===== */
+/* ===== MODAL BODY ===== */
+/* ============================= */
+.modal-body p,
+.modal-body li {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.modal-body ul {
+  list-style-type: disc !important;
+  padding-left: 20px !important;
+}
+
+/* ============================= */
+/* ===== MODAL BACKDROP ===== */
 /* ============================= */
 .modal-backdrop {
   position: fixed !important;
   inset: 0;
   z-index: 1050 !important;
-  background-color: rgba(0, 0, 0, 0.1);
-  pointer-events: auto;
+  background-color: rgba(0, 0, 0, 0.15);
 }
 
 .modal-backdrop.show {
@@ -915,34 +822,60 @@ body.modal-open {
 }
 
 /* ============================= */
+/* ===== BODY LOCK (BOOTSTRAP SAFE) ===== */
+/* ============================= */
+body.modal-open {
+  overflow: hidden;
+  position: fixed;
+  width: 100%;
+}
+
+/* ============================= */
 /* ===== CLOSE BUTTON ===== */
 /* ============================= */
-.btn-close {
+.btn-close,
+.talkshow-close {
   z-index: 1070;
   pointer-events: auto;
 }
 
 /* ============================= */
-/* ===== ACTIVITY SCROLL ===== */
+/* ===== SECTION ===== */
 /* ============================= */
-.activity-scroll {
-  overflow-x: auto;
-  overflow-y: hidden;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: none;
-}
-
-.activity-scroll::-webkit-scrollbar {
-  display: none;
+.activity-section {
+  position: relative;
+  padding: 40px 0 5px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 450px auto;
 }
 
 /* ============================= */
-/* ===== CARD BODY FLEX ===== */
+/* ===== HOVER EFFECT (DESKTOP) ===== */
 /* ============================= */
-.card-body-flex {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
+.upcoming-card:hover {
+  transform: scale(1.03);
+}
+
+.upcoming-card:hover .upcoming-img {
+  transform: scale(1.1);
+}
+
+.upcoming-card:hover .upcoming-overlay {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.upcoming-card:hover .upcoming-text {
+  transform: translateY(-4px);
+}
+
+/* ============================= */
+/* ===== TAP FIX (iOS) ===== */
+/* ============================= */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
 }
 
 /* ============================= */
@@ -991,6 +924,27 @@ body.modal-open {
 /* ============================= */
 * {
   -webkit-tap-highlight-color: transparent;
+}
+
+/* ============================= */
+/* ===== MODAL CLOSE BUTTON ===== */
+/* ============================= */
+.modal-close-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 1070;
+  pointer-events: auto;
+
+  /* opsional styling */
+  background-color: #ffffff;
+  border-radius: 50%;
+  padding: 6px;
+  opacity: 1;
+}
+
+.modal-close-btn:hover {
+  opacity: 0.8;
 }
 </style>
 
