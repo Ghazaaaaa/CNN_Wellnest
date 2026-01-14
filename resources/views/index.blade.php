@@ -17,7 +17,7 @@ Wellnest Festival 2026
    <section class="pt-4 activity-section">
       <div class="container">
 
-        <h4 class="fw-bold mb-3" style="color:#36AFB2;">Activity</h4>
+        <h4 class="fw-bold mb-5" style="color:#36AFB2;">Activity</h4>
 
         <!-- SCROLL -->
         <div class="activity-scroll d-flex flex-nowrap gap-3 pb-3" id="activityScroll">
