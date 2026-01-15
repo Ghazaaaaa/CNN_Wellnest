@@ -52,21 +52,17 @@ Wellnest Festival 2026
         ],
         ],
         [
-        'title' => 'WELLNESS MAIN STAGE',
+        'title' => 'Special performance (ADRIAN KHALIF)',
         'image' => 'activity1.png',
         'is_free' => true,
         'cta_label' => 'Free',
         'cta_url' => null, // kalau free bisa null
         'content' => [
-        'intro' => 'Panggung utama dengan fokus pada kesehatan, gaya hidup, dan edukasi publik. Menghadirkan rangkaian sesi inspiratif dan interaktif untuk seluruh pengunjung.',
+        'intro' => '',
         'sections' => [
         [
-        'heading' => 'Aktivitas mencakup:',
+        'heading' => '',
         'bullets' => [
-        'Talkshow kesehatan & lifestyle',
-        'Tips make-up & beauty wellness',
-        'Color analysis session',
-        'Talkshow finansial keluarga',
         ],
         ],
         ],
@@ -259,13 +255,14 @@ Wellnest Festival 2026
             </h6>
 
             <!-- BUTTON PALING BAWAH -->
-           <div class="mt-auto d-flex justify-content-center">
-            <a
-              class="open-modal-btn w-100 text-center"
-              data-id="activityModal{{ $index }}">
-              More
-            </a>
+          <div class="mt-auto d-flex justify-content-center">
+              <a
+                class="open-modal-btn w-100 text-center"
+                data-id="activityModal{{ $index }}">
+                More
+              </a>
           </div>
+
 
 
           </div>
@@ -864,6 +861,20 @@ body.modal-open {
   cursor: pointer;
   margin-top: auto;
 }
+
+.direct-cta-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #000;
+  transition: all 0.3s ease;
+}
+
+.direct-cta-btn:hover {
+  background-color: #36AFB2;
+  color: #fff;
+}
+
 
 .open-modal-btn:hover {
   background-color: #36AFB2; 
