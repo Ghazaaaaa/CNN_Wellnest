@@ -26,21 +26,34 @@
       min-width: 80px;
     }
 
-    /* Mobile responsive time */
-    @media (max-width: 576px) {
-      .time-col {
-        text-align: left !important;
-        padding-right: 8px !important;
-        min-width: 70px;
-        font-size: 0.75rem;
-      }
-      
-      .row.mb-4 {
-        align-items: flex-start;
-      }
-    }
+@media (max-width: 576px) {
+    .time-col {
+    text-align: right !important;     
+    padding-right: 12px !important;   
+    padding-left: 0 !important;       
+    min-width: 90px;                
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+  }
+  
+  .row.mb-4 {
+    display: flex;
+    flex-wrap: nowrap;
+  }
+  
+  .col-9.col-sm-9 {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding-left: 0;
+  }
 
-    /* Scroll Indicators */
+  .card-body p {
+    word-wrap: break-word;
+    white-space: normal;
+    margin-bottom: 0;
+  }
+
     .scroll-indicator {
       position: absolute;
       left: 50%;
