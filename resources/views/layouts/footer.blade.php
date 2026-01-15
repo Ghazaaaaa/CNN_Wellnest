@@ -41,7 +41,7 @@
 
         <div class="contact-item">
           <i class="bi bi-envelope"></i>
-          <span>wellnest-festival@cnn.id</span>
+          <span>wellnestfestival@cnn.id</span>
         </div>
 
         <div class="contact-item">
@@ -120,8 +120,8 @@
   content: "";
   position: absolute;
   left: 6px;
-  top: 28px;
-  height: 80px;
+  top: 37.5px;
+  height: 75px;
   width: 2px;
   background: #fff;
 }
