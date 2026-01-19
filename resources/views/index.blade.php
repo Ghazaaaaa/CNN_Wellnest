@@ -52,21 +52,17 @@ Wellnest Festival 2026
         ],
         ],
         [
-        'title' => 'WELLNESS MAIN STAGE',
+        'title' => 'Special performance (ADRIAN KHALIF)',
         'image' => 'activity1.png',
         'is_free' => true,
         'cta_label' => 'Free',
         'cta_url' => null, // kalau free bisa null
         'content' => [
-        'intro' => 'Panggung utama dengan fokus pada kesehatan, gaya hidup, dan edukasi publik. Menghadirkan rangkaian sesi inspiratif dan interaktif untuk seluruh pengunjung.',
+        'intro' => '',
         'sections' => [
         [
-        'heading' => 'Aktivitas mencakup:',
+        'heading' => '',
         'bullets' => [
-        'Talkshow kesehatan & lifestyle',
-        'Tips make-up & beauty wellness',
-        'Color analysis session',
-        'Talkshow finansial keluarga',
         ],
         ],
         ],
@@ -254,17 +250,20 @@ Wellnest Festival 2026
           <!-- BODY FLEX -->
           <div class="card-body-flex px-4 pt-3 pb-3">
 
-            <h6 class="fw-bold text-center mb-3" style="color:#36AFB2;">
+            <h6 class="fw-bold text-center" style="color:#36AFB2;">
               {{ strtoupper($item['title']) }}
             </h6>
 
             <!-- BUTTON PALING BAWAH -->
-            <button
-              type="button"
-              class="btn open-modal-btn"
-              data-id="activityModal{{ $index }}">
-              More
-            </button>
+          <div class="mt-auto d-flex justify-content-center">
+              <a
+                class="open-modal-btn w-100 text-center"
+                data-id="activityModal{{ $index }}">
+                More
+              </a>
+          </div>
+
+
 
           </div>
         </div>
@@ -483,12 +482,11 @@ Wellnest Festival 2026
 
             <!-- SELENGKAPNYA (KANAN) -->
             <div class="d-flex justify-content-end">
-              <button
-                type="button"
-                class="btn p-0 open-modal-btn"
+              <a
+                class="p-0 mt-2 talkshow-modal-btn"
                 data-id="talkshowModal{{ $index }}">
                 More
-              </button>
+              </a>
             </div>
           </div>
         </div>
@@ -819,7 +817,7 @@ body.modal-open {
 
   .activity-card {
     width: 300px;
-    height: 350px;
+    height: 100%;
     display: flex;
     flex-direction: column;
     background-color: #FFFFFF;
@@ -832,7 +830,6 @@ body.modal-open {
     flex-direction: column;
     background-color: #36AFB2;
     border-radius: 40px;
-    /* 🔥 ROUNDED CARD */
   }
 
   .talkshow-img {
@@ -840,33 +837,12 @@ body.modal-open {
     border-top-right-radius: 32.5px;
   }
 
-  /* BODY FLEX */
   .card-body-flex {
     flex: 1;
-    /* 🔥 KUNCI */
     display: flex;
     flex-direction: column;
   }
 
-  /* BUTTON MORE */
-  .activity-more-btn {
-    width: 100%;
-    background-color: #ffffff !important;
-    /* HIJAU */
-    color: #2c8f92 !important;
-    /* TEKS PUTIH */
-    font-weight: 600;
-    font-size: 14px;
-    padding: 12px 0;
-    border-radius: 12px;
-    border: none;
-  }
-
-  /* hover */
-  .activity-more-btn:hover {
-    background-color: #2c8f92 !important;
-    color: #FFFFFF !important;
-  }
 
   /* Rounded hanya atas */
   .rounded-top-only {
@@ -875,6 +851,46 @@ body.modal-open {
     border-bottom-left-radius: 0;
     border-bottom-right-radius: 0;
   }
+
+.open-modal-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #000;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  margin-top: auto;
+}
+
+.direct-cta-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #000;
+  transition: all 0.3s ease;
+}
+
+.direct-cta-btn:hover {
+  background-color: #36AFB2;
+  color: #fff;
+}
+
+
+.open-modal-btn:hover {
+  background-color: #36AFB2; 
+  color: #fff;
+}
+
+.talkshow-modal-btn{
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #ffffff;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
 </style>
 
 <script>
@@ -885,7 +901,7 @@ body.modal-open {
         document.body.appendChild(modal);
     });
 
-    const modalButtons = document.querySelectorAll('.open-modal-btn');
+    const modalButtons = document.querySelectorAll('.open-modal-btn, .talkshow-modal-btn');
     let scrollPos = 0;
 
     modalButtons.forEach(button => {
