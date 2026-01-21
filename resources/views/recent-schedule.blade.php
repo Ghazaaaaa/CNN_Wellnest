@@ -49,10 +49,10 @@
   }
 }
 
-    @media (max-width: 576px) {
-    .time-col {
+@media (max-width: 576px) {
+  .time-col {
     text-align: right !important;     
-    padding-right: 12px !important;   
+    padding-right: 8px !important;   /* UBAH DARI 12px JADI 8px */
     padding-left: 0 !important;       
     min-width: 90px;                
     font-size: 0.85rem;
@@ -63,7 +63,7 @@
     white-space: normal !important;
     line-height: 1.3;
   }
-  }
+}
    
   
   .row.mb-4 {
