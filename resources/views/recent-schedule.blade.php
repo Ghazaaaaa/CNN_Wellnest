@@ -155,6 +155,30 @@
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
       border-radius: 8px;
     }
+
+    /* Desktop */
+    .time-col {
+      min-width: 80px;
+    }
+
+    /* Mobile */
+    @media (max-width: 576px) {
+      .time-col {
+        min-width: 55px;
+        white-space: normal;   /* ⬅️ BOLEH TURUN BARIS */
+        font-size: 0.75rem;
+        padding-right: 6px !important;
+      }
+
+      .time-col span,
+      .time-col div {
+        white-space: normal;
+        line-height: 1.2;
+      }
+    }
+    .time-col {
+      white-space: nowrap;
+    }
   </style>
 </head>
 
@@ -242,9 +266,9 @@
             </div>
 
             <!-- ITEM -->
+            <div class="fw-bold text-dark mb-3">Time Day 1</div>
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col text-end text-muted small">
-                <div class="fw-bold text-dark mb-3">Time Day 1</div>
                 <div class="d-flex align-items-center justify-content-end" style="min-height: 20px;">
                   <span>09.00 - 11.00</span>
                 </div>
@@ -654,8 +678,8 @@
             </div>
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
-                <div class="w-100 d-flex">
-                  <div>16.00 - Onwards</div>
+                <div class="col-3 col-sm-2 time-col text-muted small">
+                  <span>12.00 - Onwards</span>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
