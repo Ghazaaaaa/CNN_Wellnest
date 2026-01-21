@@ -390,7 +390,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100 d-flex">
-                  <div class="text-nowrap">12.00 - Onwards</div>
+                  <div>12.00 - Onwards</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -655,7 +655,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100 d-flex">
-                  <div class="text-nowrap">16.00 - Onwards</div>
+                  <div>16.00 - Onwards</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
