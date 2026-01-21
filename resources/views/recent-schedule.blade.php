@@ -678,8 +678,8 @@
             </div>
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
-                <div class="col-3 col-sm-2 time-col text-muted small">
-                  <span>12.00 - Onwards</span>
+                <div class="w-100 d-flex">
+                  <div>12.00 - Onwards</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
