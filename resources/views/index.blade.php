@@ -339,7 +339,7 @@ Wellnest Festival 2026
                 'MIZONE BRAND REPRESENTATIVE',
                 'BRIAN BILDT – FOUNDER & PRESIDENT OF PRIMA FIT GROUP MEDICAL EXPERT',
               ],
-             'speaker_image' => 'talkshow7.2.png',
+             'speaker_image' => 'talkshow7.png',
               'content' => [
                 'intro' => 'Sesi talkshow yang membahas cara menjaga kebugaran tubuh agar tetap kuat dan produktif di tahun baru. Bersama Brian Bildt (Prima Fit Life Coach) , Medical expert, dan representatif dari Mizone, audiens mendapatkan panduan praktis tentang latihan fisik, pencegahan cedera, dan kebiasaan sehat sebagai resolusi berkelanjutan.',
               ],
