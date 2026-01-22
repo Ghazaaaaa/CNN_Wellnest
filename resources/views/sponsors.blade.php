@@ -24,7 +24,7 @@
     <div class="col-3">
         <div class="sponsor-box">
         <img src="{{ asset('images/sponsor/primfit-logo.png') }}"
-          class="sponsor-img sponsor-md"
+          class="sponsor-img sponsor-lg"
           alt="Primfit">
         </div>
     </div>
@@ -32,7 +32,7 @@
     <div class="col-3">
         <div class="sponsor-box">
         <img src="{{ asset('images/sponsor/detik-logo.png') }}"
-          class="sponsor-img sponsor-lg"
+          class="sponsor-img sponsor-md"
           alt="Detik">
 
         </div>
@@ -41,7 +41,7 @@
     <div class="col-3">
         <div class="sponsor-box">
         <img src="{{ asset('images/sponsor/lifecoach-logo.png') }}"
-     class="sponsor-img sponsor-lg"
+     class="sponsor-img sponsor-md"
      alt="Life Coach">
         </div>
     </div>
