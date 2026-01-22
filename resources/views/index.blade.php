@@ -235,7 +235,7 @@ Wellnest Festival 2026
                   </ul>
                 @endforeach
 
-                <a href="https://event-registration.cnn.co.id"
+                <a href="{{ $item['is_free'] ? 'https://event-registration.cnn.co.id/' : 'https://event.detik.com/1060/cnn-indonesia-wellnest-festival' }}"
                   class="btn text-white fw-semibold py-2 mt-3 d-block"
                   style="background:#5A55EA;border-radius:12px;">
                   {{ $item['is_free'] ? 'Free Registration' : 'Buy Ticket' }}
@@ -358,7 +358,7 @@ Wellnest Festival 2026
                 'intro' => 'Talkshow yang membahas kesehatan mental keluarga dalam menghadapi tekanan hidup modern menjelang 2026. Bersama professional mental health muda, sesi ini mengajak orang tua memahami dinamika emosi anak, membangun komunikasi yang sehat, serta menjaga kewarasan dan keseimbangan mental keluarga di tengah perubahan dan tuntutan zaman.',
               ],
             ],
-           
+
             [
               'title' => 'BADAN ANTI TUMBANG DI TAHUN BARU',
               'image' => 'talkshow7.2.png',
