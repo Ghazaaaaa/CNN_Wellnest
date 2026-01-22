@@ -11,29 +11,38 @@
     </p>
 
     <!-- SPONSOR ROW -->
-    <div class="row justify-content-center align-items-center g-3 mb-4">
+    <div class="row justify-content-center align-items-center mb-4">
 
     <div class="col-3">
         <div class="sponsor-box">
-        <img src="{{ asset('images/sponsor/cnn-logo.png') }}" class="sponsor-img" alt="CNN">
+        <img src="{{ asset('images/sponsor/sq-logo.png') }}"
+        class="sponsor-img sponsor-lg"
+        alt="SQ">
         </div>
     </div>
 
     <div class="col-3">
         <div class="sponsor-box">
-        <img src="{{ asset('images/sponsor/transtv-logo.png') }}" class="sponsor-img" alt="Trans TV">
+        <img src="{{ asset('images/sponsor/primfit-logo.png') }}"
+          class="sponsor-img sponsor-md"
+          alt="Primfit">
         </div>
     </div>
 
     <div class="col-3">
         <div class="sponsor-box">
-        <img src="{{ asset('images/sponsor/trans7-logo.png') }}" class="sponsor-img" alt="Trans 7">
+        <img src="{{ asset('images/sponsor/detik-logo.png') }}"
+          class="sponsor-img sponsor-lg"
+          alt="Detik">
+
         </div>
     </div>
 
     <div class="col-3">
         <div class="sponsor-box">
-        <img src="{{ asset('images/sponsor/detik-logo.png') }}" class="sponsor-img" alt="Detik">
+        <img src="{{ asset('images/sponsor/lifecoach-logo.png') }}"
+     class="sponsor-img sponsor-lg"
+     alt="Life Coach">
         </div>
     </div>
 
@@ -44,29 +53,30 @@
 <!-- ===============  Official Sponsor Section End =============== -->
 
 <style>
-    .sponsor-box {
+  .sponsor-box {
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-/* DESKTOP */
-.sponsor-img {
-  max-height: 80px;
-  width: auto;
-}
-
-/* TABLET */
-@media (max-width: 768px) {
+  /* BASE */
   .sponsor-img {
-    max-height: 60px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
   }
-}
 
-/* HANDPHONE */
-@media (max-width: 480px) {
-  .sponsor-img {
-    max-height: 40px;   /* 🔥 lebih kecil */
+  /* SIZE VARIANT */
+  .sponsor-lg { max-height: 90px; }
+  .sponsor-md { max-height: 70px; }
+  .sponsor-sm { max-height: 55px; }
+  .sponsor-xs { max-height: 40px; }
+
+  /* MOBILE ADJUST */
+  @media (max-width: 576px) {
+    .sponsor-lg { max-height: 70px; }
+    .sponsor-md { max-height: 55px; }
+    .sponsor-sm { max-height: 45px; }
+    .sponsor-xs { max-height: 35px; }
   }
-}
 </style>

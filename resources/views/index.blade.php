@@ -82,20 +82,12 @@ Wellnest Festival 2026
                 'intro' => 'Color Analysis Booth menghadirkan pengalaman personalisasi yang menghubungkan estetika, kepercayaan diri, dan lifestyle wellness. Melalui analisis warna yang aplikatif, pengunjung mendapatkan insight tentang palet warna yang paling sesuai dengan karakter dan tampilan mereka—menciptakan momen “self-discovery” yang kuat dan relevan secara emosional.',
                 'sections' => [
                   [
-                    'heading' => 'Why It Matters for Brands:',
-                    'bullets' => [
-                      'Menjangkau female & lifestyle-driven audience dengan high brand affinity',
-                      'Pengalaman high-touch & personal, meningkatkan perceived brand value',
-                      'Natural entry point untuk beauty, fashion, dan personal care brands',
-                    ],
+                    'heading' => '',
+                    'bullets' => [],
                   ],
                   [
-                    'heading' => 'Brand Integration Opportunity:',
-                    'bullets' => [
-                      'Beauty & cosmetics',
-                      'Skincare & personal care',
-                      'Fashion & lifestyle brands',
-                    ],
+                    'heading' => '',
+                    'bullets' => [],
                   ],
                 ],
               ],
