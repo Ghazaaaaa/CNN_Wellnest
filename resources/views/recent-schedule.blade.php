@@ -49,26 +49,26 @@
 
 @media (max-width: 576px) {
   .time-col {
-    text-align: right !important;     
+    text-align: right !important;
     padding-right: 8px !important;   /* UBAH DARI 12px JADI 8px */
-    padding-left: 0 !important;       
-    min-width: 90px;                
+    padding-left: 0 !important;
+    min-width: 90px;
     font-size: 0.85rem;
     white-space: nowrap;
   }
-  
+
   .time-col .text-nowrap {
     white-space: normal !important;
     line-height: 1.3;
   }
 }
-   
-  
+
+
   .row.mb-4 {
     display: flex;
     flex-wrap: nowrap;
   }
-  
+
   .col-9.col-sm-9 {
   flex: 1 1 auto;
   min-width: 0;
@@ -221,7 +221,7 @@
       </button>
     </li>
   </ul>
-  
+
 
   <!-- TAB CONTENT -->
   <div class="tab-content">
@@ -229,7 +229,7 @@
     <!-- DAY 1 -->
     <div class="tab-pane fade show active" id="day1">
       <div style="position: relative;">
-        
+
         <!-- Top Scroll Indicator -->
         <div class="scroll-indicator scroll-indicator-top" id="scrollTopDay1" style="opacity: 0;">
           <div class="scroll-arrow">
@@ -252,7 +252,7 @@
           "
         >
           <div class="container-fluid px-0">
-            
+
             <!-- Label -->
             <div class="d-flex flex-column justify-content-center align-items-center mb-4">
               <h5 class="text-center mb-3" style="color: #36AFB2;">(Talkshow, Games, and Concert)</h5>
@@ -273,11 +273,11 @@
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Talkshow 1 – Gizi Anak untuk Masa Depan
+                      Talkshow 1 - Gizi Anak untuk Masa Depan
                       <br>
-                      <span class="ms-2">• Dadan Hindayana, kepala BGN</span> 
+                      <span class="ms-2">• Dadan Hindayana, kepala BGN</span>
                       <br>
-                      <span class="ms-2">• Tasya Kamila</span> 
+                      <span class="ms-2">• Tasya Kamila</span>
                     </p>
                   </div>
                 </div>
@@ -304,18 +304,18 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>12.45 – 15.30</div>
+                  <div>12.45 - 15.30</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Talkshow 2 – Tampil Maksimal di Tahun Baru
+                      Talkshow 2 - Tampil Maksimal di Tahun Baru
                       <br>
-                      <span class="ms-2">• Dr. Okky, Benings Group</span> 
+                      <span class="ms-2">• Dr. Okky, Benings Group</span>
                       <br>
-                      <span class="ms-2">• Taruna Ikrar, kepala BPOM</span> 
+                      <span class="ms-2">• Taruna Ikrar, kepala BPOM</span>
                     </p>
                   </div>
                 </div>
@@ -325,7 +325,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>15.30 – 18.45</div>
+                  <div>15.30 - 18.45</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -342,18 +342,18 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>18.45 – 19.30</div>
+                  <div>18.45 - 19.30</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Talkshow 3 – Jantung Sehat, Keluarga Bahagia
+                      Talkshow 3 - Jantung Sehat, Keluarga Bahagia
                       <br>
                       <span class="ms-2">• Bethsaida Hospital representatif</span>
                       <br>
-                      <span class="ms-2">• Dokter Spesialis Jantung dan Pembuluh Darah Bethsaida Hospital</span> 
+                      <span class="ms-2">• Dokter Spesialis Jantung dan Pembuluh Darah Bethsaida Hospital</span>
                     </p>
                   </div>
                 </div>
@@ -371,7 +371,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>11.00 – 13.00</div>
+                  <div>11.00 - 13.00</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -388,7 +388,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>13.00 – 13.45</div>
+                  <div>13.00 - 13.45</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -399,9 +399,9 @@
                       <br>
                       <span class="ms-2">• Budi Gunadi Sadikin, Menteri kesehatan indonesia</span>
                       <br>
-                      <span class="ms-2">• Brand representative</span> 
+                      <span class="ms-2">• Brand representative</span>
                       <br>
-                      <span class="ms-2">• Aktris & Influencer</span> 
+                      <span class="ms-2">• Aktris & Influencer</span>
                     </p>
                   </div>
                 </div>
@@ -434,13 +434,13 @@
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Talkshow 2 – Badan Anti Tumbang di Tahun Baru
+                      Talkshow 2 - Badan Anti Tumbang di Tahun Baru
                       <br>
                       <span class="ms-2">• Mizone brand representative</span>
                       <br>
-                      <span class="ms-2">• Brian Bildt – Founder & President of Prima Fit Group</span> 
+                      <span class="ms-2">• Brian Bildt - Founder & President of Prima Fit Group</span>
                       <br>
-                      <span class="ms-2">• Medical Specialist</span> 
+                      <span class="ms-2">• Medical Specialist</span>
                     </p>
                   </div>
                 </div>
@@ -464,7 +464,7 @@
             </div>
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
-                <div class="w-100 d-flex">
+                <div class="w-100 text-wrap">
                   <div>12.00 - Onwards</div>
                 </div>
               </div>
@@ -478,7 +478,7 @@
                 </div>
               </div>
             </div>
-            
+
           </div>
         </div>
         <!-- Bottom Scroll Indicator -->
@@ -495,7 +495,7 @@
     <!-- DAY 2 -->
     <div class="tab-pane fade" id="day2">
       <div style="position: relative;">
-        
+
         <!-- Top Scroll Indicator -->
         <div class="scroll-indicator scroll-indicator-top" id="scrollTopDay2" style="opacity: 0;">
           <div class="scroll-arrow">
@@ -568,7 +568,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>12.00 – 14.30</div>
+                  <div>12.00 - 14.30</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -585,7 +585,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>14.30 – 16.00</div>
+                  <div>14.30 - 16.00</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -602,7 +602,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>16.00 – 18.30</div>
+                  <div>16.00 - 18.30</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -619,7 +619,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>18.30 – 18.45</div>
+                  <div>18.30 - 18.45</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -644,7 +644,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>09.00 – 11.30</div>
+                  <div>09.00 - 11.30</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -661,7 +661,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>11.30 – 12.00</div>
+                  <div>11.30 - 12.00</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -742,12 +742,12 @@
     function animateScroll(currentTime) {
       const elapsed = currentTime - startTime;
       const progress = Math.min(elapsed / duration, 1);
-      
+
       // Easing function (easeInOutQuad)
       const easeProgress = progress < 0.5
         ? 2 * progress * progress
         : 1 - Math.pow(-2 * progress + 2, 2) / 2;
-      
+
       element.scrollTop = start + change * easeProgress;
 
       if (progress < 1) {
