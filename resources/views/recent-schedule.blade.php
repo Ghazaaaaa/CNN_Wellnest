@@ -287,14 +287,14 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>11.45 - 12.45</div>
+                  <div>11.30 - 14.30</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Istirahat
+                      Istirahat / Games
                     </p>
                   </div>
                 </div>
@@ -304,18 +304,18 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>12.45 - 15.30</div>
+                  <div>14.30 - 15.15</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Talkshow 2 - Tampil Maksimal di Tahun Baru
-                      <br>
-                      <span class="ms-2">• Dr. Okky, Benings Group</span>
+                      Talkshow 2 – Sehat Itu Pilihan: Menjadi Konsumen Pintar
                       <br>
                       <span class="ms-2">• Taruna Ikrar, kepala BPOM</span>
+                      <br>
+                      <span class="ms-2">• Sidomuncul Natural Representative</span>
                     </p>
                   </div>
                 </div>
@@ -325,35 +325,34 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>15.30 - 18.45</div>
+                  <div>15.15 - 16.00</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Istirahat
+                      Talkshow 3 – Jantung Sehat, Keluarga Bahagia
+                      <br>
+                      <span class="ms-2">• Bethsaida Hospital representatif</span>
+                      <br>
+                      <span class="ms-2">• Dokter Spesialis Jantung dan Pembuluh Darah Bethsaida Hospital</span>
                     </p>
                   </div>
                 </div>
               </div>
             </div>
-            <!-- ITEM -->
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
-                <div class="w-100">
-                  <div>18.45 - 19.30</div>
+                <div class="w-100 text-wrap">
+                  <div>16.00 - Onwards</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Talkshow 3 - Jantung Sehat, Keluarga Bahagia
-                      <br>
-                      <span class="ms-2">• Bethsaida Hospital representatif</span>
-                      <br>
-                      <span class="ms-2">• Dokter Spesialis Jantung dan Pembuluh Darah Bethsaida Hospital</span>
+                      Booth Activation & Games
                     </p>
                   </div>
                 </div>
@@ -395,7 +394,7 @@
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Challenge / Games untuk pengunjung
+                      Talkshow 1 – Generasi Sehat, Masa Depan Hebat
                       <br>
                       <span class="ms-2">• Budi Gunadi Sadikin, Menteri kesehatan indonesia</span>
                       <br>
@@ -434,9 +433,7 @@
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Talkshow 2 - Badan Anti Tumbang di Tahun Baru
-                      <br>
-                      <span class="ms-2">• Mizone brand representative</span>
+                      Talkshow 2 – Healthy Habit, Healthy Life
                       <br>
                       <span class="ms-2">• Brian Bildt - Founder & President of Prima Fit Group</span>
                       <br>
@@ -456,7 +453,7 @@
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Booth Activation
+                      Booth Activation & Games
                     </p>
                   </div>
                 </div>
@@ -472,13 +469,12 @@
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      rsiapan Konser / Games
+                      Persiapan Konser / Games
                     </p>
                   </div>
                 </div>
               </div>
             </div>
-
           </div>
         </div>
         <!-- Bottom Scroll Indicator -->
@@ -491,11 +487,9 @@
         </div>
       </div>
     </div>
-
     <!-- DAY 2 -->
     <div class="tab-pane fade" id="day2">
       <div style="position: relative;">
-
         <!-- Top Scroll Indicator -->
         <div class="scroll-indicator scroll-indicator-top" id="scrollTopDay2" style="opacity: 0;">
           <div class="scroll-arrow">
@@ -504,7 +498,6 @@
             </svg>
           </div>
         </div>
-
         <!-- SCROLL AREA -->
         <div
           class="hide-scrollbar scroll-content"
@@ -534,7 +527,7 @@
               <div class="col-3 col-sm-2 time-col text-end text-muted small">
                 <div class="fw-bold text-dark mb-3">Time Day 1</div>
                 <div class="d-flex align-items-center justify-content-end" style="min-height: 40px;">
-                  <span>11.00 - 11.45</span>
+                  <span>9.00 - 11.00</span>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -575,7 +568,7 @@
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Challenge Hyrox #1 Double Mix - 50
+                      Hyrox Mini Simulation #1 Doubles Categories only
                     </p>
                   </div>
                 </div>
@@ -609,7 +602,7 @@
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Challenge Hyrox #2 Double Man - 50
+                      Hyrox Mini Simulation #2 Doubles Categories only
                     </p>
                   </div>
                 </div>
@@ -626,7 +619,7 @@
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Istirahat/Games
+                      Istirahat /Games
                     </p>
                   </div>
                 </div>
@@ -651,7 +644,7 @@
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Challenge Hyrox #3 Single - 50
+                      Hyrox Mini Simulation #3 Doubles Categories only
                     </p>
                   </div>
                 </div>
