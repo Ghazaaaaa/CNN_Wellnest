@@ -51,7 +51,7 @@ Wellnest Festival 2026
               'cta_url' => null, // kalau free bisa null
               'content' => [
                 'intro' => 'Menutup serangkaian acara dengan menyaksikan konser Adrian Khalif dengan lagu-lagu hits yang di bawakan, 
-datang dan saksikan !!',
+                  datang dan saksikan !!',
                 'sections' => [
                   [
                     'heading' => '',
@@ -276,12 +276,11 @@ datang dan saksikan !!',
               'cta_url' => null, // kalau free bisa null
               'speakers' => [
                 'BUDI GUNADI SADIKIN, MENTERI KESEHATAN INDONESIA',
-                'BRAND REPRESENTATIVE',
-                'AKTRIS & INFLUENCER',
+                'AJENG KAMARATIH, INFLUENCER & HYROX ATHLETE',
               ],
-              'speaker_image' => '',
+              'speaker_image' => 'talkshow1.2.png',
               'content' => [
-                'intro' => 'Talkshow yang menekankan pentingnya membangun fondasi kesehatan anak sebagai bagian dari kesehatan menyeluruh dan investasi jangka panjang. Bersama representatif dari Brand dan Influencer, dengan dukungan Program Cek Kesehatan Gratis Kemenkes, sesi ini membahas peran keluarga dalam membentuk kebiasaan hidup sehat sejak dini untuk menumbuhkan generasi yang kuat dan berdaya.',
+                'intro' => 'Talkshow yang menekankan pentingnya membangun fondasi kesehatan anak sebagai bagian dari kesehatan menyeluruh dan investasi jangka panjang. Bersama Ajeng kamaratih, influencer & hyrox athlete , Budi Gunadi Sadikin, Menteri kesehatan indonesia, dan brand representative dan dengan dengan dukungan Program Cek Kesehatan Gratis Kemenkes, sesi ini membahas peran keluarga dalam membentuk kebiasaan hidup sehat sejak dini untuk menumbuhkan generasi yang kuat dan berdaya.',
               ],
             ],
             [
@@ -307,11 +306,11 @@ datang dan saksikan !!',
               'cta_url' => null, // kalau free bisa null
               'speakers' => [
                 'TARUNA IKRAR, KEPALA BPOM',
-                'DR. OKKY, BENINGS GROUP',
+                'SIDOMUNCUL NATURAL',
               ],
              'speaker_image' => 'talkshow3.2.png',
               'content' => [
-                'intro' => 'Sesi talkshow yang membahas perawatan diri dan kepercayaan diri menyambut tahun baru. Bersama dr. Okky dari Benings dan figur publik, serta dukungan BPOM, audiens mendapatkan insight tentang perawatan yang aman, berbasis medis, dan sesuai regulasi untuk menunjang penampilan dan kesehatan kulit.',
+                'intro' => 'Sehat Itu Pilihan: Menjadi Konsumen Pintar adalah talkshow yang membekali audiens cara memilih produk kesehatan dan perawatan diri secara bijak—aman, legal, dan bertanggung jawab. Dari perspektif regulasi dan industri, sesi ini menyorot cara membaca informasi produk serta menghindari klaim berlebihan, agar wellness routine lebih tenang dan terpercaya.',
               ],
             ],
             [
@@ -331,49 +330,18 @@ datang dan saksikan !!',
               ],
             ],
             [
-              'title' => 'FINANSIAL SEHAT, KARIR MELESAT',
-              'image' => 'talkshow4.png',
-              'is_free' => true,
-              'cta_label' => 'Free',
-              'cta_url' => null, // kalau free bisa null
-               'speakers' => [
-                'FINANCIAL PLANNER',
-                'PEGADAIAN / ASURANSI',
-              ],
-             'speaker_image' => '',
-              'content' => [
-                'intro' => 'Sesi talkshow yang membahas keterkaitan antara kesehatan finansial dan perkembangan karier jangka panjang. Bersama Financial Planner dan perwakilan Pegadaian / Asuransi, audiens diajak memahami strategi pengelolaan keuangan yang aman, terencana, dan adaptif terhadap dinamika karier modern—mulai dari budgeting, manajemen risiko, hingga perencanaan masa depan. Talkshow ini memberikan insight praktis yang relevan bagi profesional dan keluarga urban dalam membangun stabilitas finansial sebagai fondasi produktivitas dan kualitas hidup.',
-              ],
-            ],
-            [
-              'title' => 'MENTAL HEALTH: STAYING SANE FACING 2026',
-              'image' => 'talkshow5.png',
-              'is_free' => true,
-              'cta_label' => 'Free',
-              'cta_url' => null, // kalau free bisa null
-              'speakers' => [
-                'YOUNG MENTAL HEALTH PROFESSIONAL',
-              ],
-             'speaker_image' => '',
-              'content' => [
-                'intro' => 'Talkshow yang membahas kesehatan mental keluarga dalam menghadapi tekanan hidup modern menjelang 2026. Bersama professional mental health muda, sesi ini mengajak orang tua memahami dinamika emosi anak, membangun komunikasi yang sehat, serta menjaga kewarasan dan keseimbangan mental keluarga di tengah perubahan dan tuntutan zaman.',
-              ],
-            ],
-
-            [
-              'title' => 'BADAN ANTI TUMBANG DI TAHUN BARU',
-              'image' => 'talkshow7.2.png',
+              'title' => 'HEALTHY HABIT, HEALTHY LIFE',
+              'image' => 'talkshow7.png',
               'is_free' => true,
               'cta_label' => 'Free',
               'cta_url' => null, // kalau free bisa null
                'speakers' => [
                 'MIZONE BRAND REPRESENTATIVE',
-                'BRIAN BILDT – FOUNDER & PRESIDENT OF PRIMA FIT GROUP',
-                'DR. ADRIAN SETIAJI (@DOKTERMEDOK)'
+                'BRIAN BILDT – FOUNDER & PRESIDENT OF PRIMA FIT GROUP MEDICAL EXPERT',
               ],
-              'speaker_image' => 'talkshow7.png',
+             'speaker_image' => 'talkshow7.2.png',
               'content' => [
-                'intro' => 'Sesi talkshow yang membahas cara menjaga kebugaran tubuh agar tetap kuat dan produktif di tahun baru. Bersama Brian Bildt (Prima Fit Life Coach) , dr. Adrian Setiaji (@DokterMedok), dan representatif dari Mizone, audiens mendapatkan panduan praktis tentang latihan fisik, pencegahan cedera, dan kebiasaan sehat sebagai resolusi berkelanjutan.',
+                'intro' => 'Sesi talkshow yang membahas cara menjaga kebugaran tubuh agar tetap kuat dan produktif di tahun baru. Bersama Brian Bildt (Prima Fit Life Coach) , Medical expert, dan representatif dari Mizone, audiens mendapatkan panduan praktis tentang latihan fisik, pencegahan cedera, dan kebiasaan sehat sebagai resolusi berkelanjutan.',
               ],
             ],
           ] as $index => $item)
