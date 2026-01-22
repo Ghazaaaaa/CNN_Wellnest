@@ -218,7 +218,7 @@ Wellnest Festival 2026
                   onclick="closeModal('activityModal{{ $index }}')">✕</button>
 
                   <h5 class="text-center fw-bold" style="color:#36AFB2;">
-                    {{ $item['title'] }}
+                     {!! $item['title'] !!}
                   </h5>
 
                 <p style="line-height:1.8;text-align:justify;">
