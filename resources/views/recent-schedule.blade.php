@@ -255,7 +255,223 @@
             
             <!-- Label -->
             <div class="d-flex flex-column justify-content-center align-items-center mb-4">
+<<<<<<< HEAD
               <h5 class="text-center mb-3" style="color: #36AFB2;">(Talkshow, Games, and Concert)</h5>
+=======
+              <h5 class="text-center mb-3" style="color: #36AFB2;">(HYROX, Games, and Challenges)</h5>
+              <img
+                src="{{ asset('images/schedule/day-1.png') }}"
+                alt="Day 1"
+                style="height: 150px; width: auto;"
+              />
+            </div>
+
+            <!-- ITEM -->
+            <div class="fw-bold text-dark mb-3">Time Day 1</div>
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col text-end text-muted small">
+                <div class="d-flex align-items-center justify-content-end" style="min-height: 20px;">
+                  <span>09.00 - 11.00</span>
+                </div>
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
+                  <div class="card-body py-4 px-4">
+                    <p class="mb-0 fw-medium">
+                      Challenge / Games untuk pengunjung
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- BREAK -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
+                <div class="w-100">
+                  <div>11.00 - 12.00</div>
+                </div>
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
+                  <div class="card-body py-4 px-4">
+                    <p class="mb-0 fw-medium">
+                      Istirahat
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- ITEM -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
+                <div class="w-100">
+                  <div>12.00 – 14.30</div>
+                </div>
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
+                  <div class="card-body py-4 px-4">
+                    <p class="mb-0 fw-medium">
+                      Challenge Hyrox #1 Double Mix - 50
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- BREAK -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
+                <div class="w-100">
+                  <div>14.30 – 16.00</div>
+                </div>
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
+                  <div class="card-body py-4 px-4">
+                    <p class="mb-0 fw-medium">
+                      Istirahat
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- ITEM -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
+                <div class="w-100">
+                  <div>16.00 – 18.30</div>
+                </div>
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
+                  <div class="card-body py-4 px-4">
+                    <p class="mb-0 fw-medium">
+                      Challenge Hyrox #2 Double Man - 50
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- BREAK -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
+                <div class="w-100">
+                  <div>18.30 – 18.45</div>
+                </div>
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
+                  <div class="card-body py-4 px-4">
+                    <p class="mb-0 fw-medium">
+                      Istirahat/Games
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Day 2 -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
+                <div class="w-100">
+                  <div class="fw-bold text-dark mb-3">Time Day 2</div>
+                </div>
+              </div>
+            </div>
+            <!-- ITEM -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
+                <div class="w-100">
+                  <div>09.00 – 11.30</div>
+                </div>
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
+                  <div class="card-body py-4 px-4">
+                    <p class="mb-0 fw-medium">
+                      Challenge Hyrox #3 Single - 50
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- BREAK -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
+                <div class="w-100">
+                  <div>11.30 – 12.00</div>
+                </div>
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
+                  <div class="card-body py-4 px-4">
+                    <p class="mb-0 fw-medium">
+                      Challenge / Games untuk pengunjung
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- ITEM -->
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
+                <div class="w-100 d-flex">
+                  <div>12.00 - Onwards</div>
+                </div>
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
+                  <div class="card-body py-4 px-4">
+                    <p class="mb-0 fw-medium">
+                      Ishoma / Set up untuk registrasi konser
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Bottom Scroll Indicator -->
+        <div class="scroll-indicator scroll-indicator-bottom" id="scrollBottomDay1">
+          <div class="scroll-arrow">
+            <svg viewBox="0 0 24 24">
+              <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DAY 2 -->
+    <div class="tab-pane fade" id="day2">
+      <div style="position: relative;">
+        
+        <!-- Top Scroll Indicator -->
+        <div class="scroll-indicator scroll-indicator-top" id="scrollTopDay2" style="opacity: 0;">
+          <div class="scroll-arrow">
+            <svg viewBox="0 0 24 24">
+              <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- SCROLL AREA -->
+        <div
+          class="hide-scrollbar scroll-content"
+          id="scrollDay2"
+          style="
+            height: 55vh;
+            overflow-y: auto;
+            overflow-x: hidden;
+            padding-right: 8px;
+            -webkit-overflow-scrolling: touch;
+          "
+        >
+          <div class="container-fluid px-0">
+
+            <!-- Label -->
+            <div class="d-flex flex-column justify-content-center align-items-center mb-4">
+              <h5 class="text-center mb-3" style="color: #36AFB2;">(HYROX, Games, and Challenges)</h5>
+>>>>>>> f7f508bd460ef728799f69a99fb74cdcc91364b8
               <img
                 src="{{ asset('images/schedule/day-1.png') }}"
                 alt="Day 1"
@@ -265,7 +481,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col text-end text-muted small">
                 <div class="fw-bold text-dark mb-3">Time Day 1</div>
-                <div class="d-flex align-items-center justify-content-end" style="min-height: 100px;">
+                <div class="d-flex align-items-center justify-content-end" style="min-height: 70px;">
                   <span>11.00 - 11.45</span>
                 </div>
               </div>
@@ -464,8 +680,8 @@
             </div>
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
-                <div class="w-100 d-flex">
-                  <div>12.00 - Onwards</div>
+                <div class="col-3 col-sm-2 time-col text-muted small">
+                  <span>12.00 - Onwards</span>
                 </div>
               </div>
               <div class="col-9 col-sm-9">

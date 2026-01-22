@@ -33,20 +33,12 @@ Wellnest Festival 2026
                 'intro' => 'HYROX with Life Coach adalah area aktivitas highenergy yang menghadirkan pengalaman functional fitness modern dengan pendampingan instruktur profesional dari Life Coach South Quarter. Program ini dirancang fun, inklusif, dan beginner-friendly, sekaligus menjadi magnet engagement dan content engine yang kuat melalui aktivitas fisik terkurasi dan community challenge.',
                 'sections' => [
                   [
-                    'heading' => 'Why It Matters for Brands:',
-                    'bullets' => [
-                      'Menjangkau urban active consumers (20–40)',
-                      'High-visibility, high-engagement on-ground exposure',
-                      'Social-first activation yang mendorong UGC, Reels, dan TikTok',
-                    ],
+                    'heading' => '',
+                    'bullets' => [],
                   ],
                   [
-                    'heading' => 'Brand Integration Opportunity:',
-                    'bullets' => [
-                      'Sports nutrition & supplements brands',
-                      'Wearable & fitness tech',
-                      'Hydration, recovery, active lifestyle brands',
-                    ],
+                    'heading' => '',
+                    'bullets' => [],
                   ],
                 ],
               ],
@@ -58,16 +50,12 @@ Wellnest Festival 2026
               'cta_label' => 'Free',
               'cta_url' => null, // kalau free bisa null
               'content' => [
-                'intro' => 'Panggung utama dengan fokus pada kesehatan, gaya hidup, dan edukasi publik. Menghadirkan rangkaian sesi inspiratif dan interaktif untuk seluruh pengunjung.',
+                'intro' => 'Menutup serangkaian acara dengan menyaksikan konser Adrian Khalif dengan lagu-lagu hits yang di bawakan, 
+                  datang dan saksikan !!',
                 'sections' => [
                   [
-                    'heading' => 'Aktivitas mencakup:',
-                    'bullets' => [
-                      'Talkshow kesehatan & lifestyle',
-                      'Tips make-up & beauty wellness',
-                      'Color analysis session',
-                      'Talkshow finansial keluarga',
-                    ],
+                    'heading' => '',
+                    'bullets' => [],
                   ],
                 ],
               ],
@@ -102,20 +90,12 @@ Wellnest Festival 2026
                 'intro' => 'Wellness Massage adalah zona relaksasi dengan sesi singkat namun impactful, dirancang untuk membantu pengunjung meredakan stres dan memulihkan energi di tengah aktivitas festival. Pengalaman ini memperkuat positioning Wellnest Festival sebagai ruang yang tidak hanya aktif, tetapi juga mindful dan restorative.',
                 'sections' => [
                   [
-                    'heading' => 'Why It Matters for Brands:',
-                    'bullets' => [
-                      'Menyasar audiens yang health-conscious & wellness-oriented',
-                      'Meningkatkan dwell time dan kualitas interaksi brand',
-                      'Relevan untuk brand yang ingin diasosiasikan dengan recovery & self-care',
-                    ],
+                    'heading' => '',
+                    'bullets' => [],
                   ],
                   [
-                    'heading' => 'Brand Integration Opportunity:',
-                    'bullets' => [
-                      'Wellness & recovery products',
-                      'Herbal, aromatherapy, relaxation brands',
-                      'Health & lifestyle services',
-                    ],
+                    'heading' => '',
+                    'bullets' => [],
                   ],
                 ],
               ],
@@ -130,20 +110,12 @@ Wellnest Festival 2026
                 'intro' => 'Photo Booth menjadi titik konten paling viral dalam Wellnest Festival—menghadirkan visual branded yang aesthetic, fun, dan siap dibagikan. Dengan output instan untuk media sosial, zona ini berfungsi sebagai amplification engine yang memperluas jangkauan brand secara organik.',
                 'sections' => [
                   [
-                    'heading' => 'Why It Matters for Brands:',
-                    'bullets' => [
-                      'Mendorong UGC secara masif di IG & TikTok',
-                      'High visibility dengan effort rendah bagi pengunjung',
-                      'Ideal untuk brand yang mengejar reach, impressions, dan social buzz',
-                    ],
+                    'heading' => '',
+                    'bullets' => [],
                   ],
                   [
-                    'heading' => 'Brand Integration Opportunity:',
-                    'bullets' => [
-                      'FMCG & lifestyle brands',
-                      'Beauty, fashion, wellness products',
-                      'Campaign-driven or launch-focused brands',
-                    ],
+                    'heading' => '',
+                    'bullets' => [],
                   ],
                 ],
               ],
@@ -158,20 +130,12 @@ Wellnest Festival 2026
                 'intro' => 'Free Medical Check Up menghadirkan layanan pemeriksaan kesehatan dasar dan konsultasi singkat sebagai bentuk edukasi kesehatan preventif bagi pengunjung. Aktivasi ini memperkuat positioning Wellnest Festival sebagai platform wellness yang kredibel, berdampak, dan berorientasi pada kesehatan jangka panjang.',
                 'sections' => [
                   [
-                    'heading' => 'Why It Matters for Brands:',
-                    'bullets' => [
-                      'Menjangkau audiens health-conscious & familyoriented',
-                      'Membangun trust, credibility, dan social impact perception',
-                      'Relevan untuk brand yang ingin diasosiasikan dengan edukasi dan kepedulian kesehatan',
-                    ],
+                    'heading' => '',
+                    'bullets' => [],
                   ],
                   [
-                    'heading' => 'Brand Integration Opportunity:',
-                    'bullets' => [
-                      'Healthcare & pharmaceutical brands',
-                      'Health insurance & medical services',
-                      'Wellness diagnostics & preventive care brands',
-                    ],
+                    'heading' => '',
+                    'bullets' => [],
                   ],
                 ],
               ],
@@ -186,18 +150,12 @@ Wellnest Festival 2026
                 'intro' => 'Physiotherapy Booth menghadirkan layanan recovery & pencegahan cedera yang terasa langsung relevan.',
                 'sections' => [
                   [
-                    'heading' => 'Why It Matters for Brands:',
-                    'bullets' => [
-                      'Menjangkau audiens luas: office workers, active lifestyle, hingga keluarga',
-                    ],
+                    'heading' => '',
+                    'bullets' => [],
                   ],
                   [
-                    'heading' => 'Brand Integration Opportunity:',
-                    'bullets' => [
-                      'Healthcare & wellness: pain relief/topical, supplements, posture tools',
-                      'Fitness & sports: gym, sportswear, wearables, running/community',
-                      'Insurance & health services: proteksi kesehatan, klinik/telemedicine, check-up',
-                    ],
+                    'heading' => '',
+                    'bullets' => [],
                   ],
                 ],
               ],
@@ -209,23 +167,15 @@ Wellnest Festival 2026
               'cta_label' => 'Free',
               'cta_url' => null, // kalau free bisa null
               'content' => [
-                'intro' => 'Lorem ipsum dolor sit amet consectetur. Eros volutpat vulputate diam blandit aliquam nunc mauris arcu laoreet. Pharetra nulla aliquet eget amet consequat curabitur eu. Turpis nisl tempor nascetur amet urna libero rhoncus.',
+                'intro' => 'Pull Up, Push Up, & Plank Challenge adalah zona aktivitas fisik berbasis bodyweight yang menghadirkan tantangan sederhana namun kompetitif, dirancang untuk menguji kekuatan inti, daya tahan, dan konsistensi gerak. Dengan format challenge singkat dan panduan instruktur, aktivitas ini bersifat inklusif, scalable untuk berbagai level, dan mudah diikuti— menjadikannya magnet engagement sekaligus content engine melalui momen kompetisi ringan dan community participation.',
                 'sections' => [
                   [
-                    'heading' => 'Why It Matters for Brands:',
-                    'bullets' => [
-                      'Menjangkau audiens health-conscious & familyoriented',
-                      'Membangun trust, credibility, dan social impact perception',
-                      'Relevan untuk brand yang ingin diasosiasikan dengan edukasi dan kepedulian kesehatan',
-                    ],
+                    'heading' => '',
+                    'bullets' => [],
                   ],
                   [
-                    'heading' => 'Brand Integration Opportunity:',
-                    'bullets' => [
-                      'Healthcare & pharmaceutical brands',
-                      'Health insurance & medical services',
-                      'Wellness diagnostics & preventive care brands',
-                    ],
+                    'heading' => '',
+                    'bullets' => [],
                   ],
                 ],
               ],
@@ -286,7 +236,7 @@ Wellnest Festival 2026
                   </ul>
                 @endforeach
 
-                <a href="https://event-registration.cnn.co.id"
+                <a href="{{ $item['is_free'] ? 'https://event-registration.cnn.co.id/' : 'https://event.detik.com/1060/cnn-indonesia-wellnest-festival' }}"
                   class="btn text-white fw-semibold py-2 mt-3 d-block"
                   style="background:#5A55EA;border-radius:12px;">
                   {{ $item['is_free'] ? 'Free Registration' : 'Buy Ticket' }}
@@ -326,12 +276,11 @@ Wellnest Festival 2026
               'cta_url' => null, // kalau free bisa null
               'speakers' => [
                 'BUDI GUNADI SADIKIN, MENTERI KESEHATAN INDONESIA',
-                'BRAND REPRESENTATIVE',
-                'AKTRIS & INFLUENCER',
+                'AJENG KAMARATIH, INFLUENCER & HYROX ATHLETE',
               ],
-              'speaker_image' => '',
+              'speaker_image' => 'talkshow1.2.png',
               'content' => [
-                'intro' => 'Talkshow yang menekankan pentingnya membangun fondasi kesehatan anak sebagai bagian dari kesehatan menyeluruh dan investasi jangka panjang. Bersama representatif dari Brand dan Influencer, dengan dukungan Program Cek Kesehatan Gratis Kemenkes, sesi ini membahas peran keluarga dalam membentuk kebiasaan hidup sehat sejak dini untuk menumbuhkan generasi yang kuat dan berdaya.',
+                'intro' => 'Talkshow yang menekankan pentingnya membangun fondasi kesehatan anak sebagai bagian dari kesehatan menyeluruh dan investasi jangka panjang. Bersama Ajeng kamaratih, influencer & hyrox athlete , Budi Gunadi Sadikin, Menteri kesehatan indonesia, dan brand representative dan dengan dengan dukungan Program Cek Kesehatan Gratis Kemenkes, sesi ini membahas peran keluarga dalam membentuk kebiasaan hidup sehat sejak dini untuk menumbuhkan generasi yang kuat dan berdaya.',
               ],
             ],
             [
@@ -357,11 +306,11 @@ Wellnest Festival 2026
               'cta_url' => null, // kalau free bisa null
               'speakers' => [
                 'TARUNA IKRAR, KEPALA BPOM',
-                'DR. OKKY, BENINGS GROUP',
+                'SIDOMUNCUL NATURAL',
               ],
              'speaker_image' => 'talkshow3.2.png',
               'content' => [
-                'intro' => 'Sesi talkshow yang membahas perawatan diri dan kepercayaan diri menyambut tahun baru. Bersama dr. Okky dari Benings dan figur publik, serta dukungan BPOM, audiens mendapatkan insight tentang perawatan yang aman, berbasis medis, dan sesuai regulasi untuk menunjang penampilan dan kesehatan kulit.',
+                'intro' => 'Sehat Itu Pilihan: Menjadi Konsumen Pintar adalah talkshow yang membekali audiens cara memilih produk kesehatan dan perawatan diri secara bijak—aman, legal, dan bertanggung jawab. Dari perspektif regulasi dan industri, sesi ini menyorot cara membaca informasi produk serta menghindari klaim berlebihan, agar wellness routine lebih tenang dan terpercaya.',
               ],
             ],
             [
@@ -381,49 +330,18 @@ Wellnest Festival 2026
               ],
             ],
             [
-              'title' => 'FINANSIAL SEHAT, KARIR MELESAT',
-              'image' => 'talkshow4.png',
-              'is_free' => true,
-              'cta_label' => 'Free',
-              'cta_url' => null, // kalau free bisa null
-               'speakers' => [
-                'FINANCIAL PLANNER',
-                'PEGADAIAN / ASURANSI',
-              ],
-             'speaker_image' => '',
-              'content' => [
-                'intro' => 'Sesi talkshow yang membahas keterkaitan antara kesehatan finansial dan perkembangan karier jangka panjang. Bersama Financial Planner dan perwakilan Pegadaian / Asuransi, audiens diajak memahami strategi pengelolaan keuangan yang aman, terencana, dan adaptif terhadap dinamika karier modern—mulai dari budgeting, manajemen risiko, hingga perencanaan masa depan. Talkshow ini memberikan insight praktis yang relevan bagi profesional dan keluarga urban dalam membangun stabilitas finansial sebagai fondasi produktivitas dan kualitas hidup.',
-              ],
-            ],
-            [
-              'title' => 'MENTAL HEALTH: STAYING SANE FACING 2026',
-              'image' => 'talkshow5.png',
-              'is_free' => true,
-              'cta_label' => 'Free',
-              'cta_url' => null, // kalau free bisa null
-              'speakers' => [
-                'YOUNG MENTAL HEALTH PROFESSIONAL',
-              ],
-             'speaker_image' => '',
-              'content' => [
-                'intro' => 'Talkshow yang membahas kesehatan mental keluarga dalam menghadapi tekanan hidup modern menjelang 2026. Bersama professional mental health muda, sesi ini mengajak orang tua memahami dinamika emosi anak, membangun komunikasi yang sehat, serta menjaga kewarasan dan keseimbangan mental keluarga di tengah perubahan dan tuntutan zaman.',
-              ],
-            ],
-           
-            [
-              'title' => 'BADAN ANTI TUMBANG DI TAHUN BARU',
-              'image' => 'talkshow7.2.png',
+              'title' => 'HEALTHY HABIT, HEALTHY LIFE',
+              'image' => 'talkshow7.png',
               'is_free' => true,
               'cta_label' => 'Free',
               'cta_url' => null, // kalau free bisa null
                'speakers' => [
                 'MIZONE BRAND REPRESENTATIVE',
-                'BRIAN BILDT – FOUNDER & PRESIDENT OF PRIMA FIT GROUP',
-                'DR. ADRIAN SETIAJI (@DOKTERMEDOK)'
+                'BRIAN BILDT – FOUNDER & PRESIDENT OF PRIMA FIT GROUP MEDICAL EXPERT',
               ],
-              'speaker_image' => 'talkshow7.png',
+             'speaker_image' => 'talkshow7.2.png',
               'content' => [
-                'intro' => 'Sesi talkshow yang membahas cara menjaga kebugaran tubuh agar tetap kuat dan produktif di tahun baru. Bersama Brian Bildt (Prima Fit Life Coach) , dr. Adrian Setiaji (@DokterMedok), dan representatif dari Mizone, audiens mendapatkan panduan praktis tentang latihan fisik, pencegahan cedera, dan kebiasaan sehat sebagai resolusi berkelanjutan.',
+                'intro' => 'Sesi talkshow yang membahas cara menjaga kebugaran tubuh agar tetap kuat dan produktif di tahun baru. Bersama Brian Bildt (Prima Fit Life Coach) , Medical expert, dan representatif dari Mizone, audiens mendapatkan panduan praktis tentang latihan fisik, pencegahan cedera, dan kebiasaan sehat sebagai resolusi berkelanjutan.',
               ],
             ],
           ] as $index => $item)
