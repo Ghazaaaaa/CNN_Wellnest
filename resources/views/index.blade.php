@@ -58,7 +58,8 @@ Wellnest Festival 2026
               'cta_label' => 'Free',
               'cta_url' => null, // kalau free bisa null
               'content' => [
-                'intro' => 'Panggung utama dengan fokus pada kesehatan, gaya hidup, dan edukasi publik. Menghadirkan rangkaian sesi inspiratif dan interaktif untuk seluruh pengunjung.',
+                'intro' => 'Menutup serangkaian acara dengan menyaksikan konser Adrian Khalif dengan lagu-lagu hits yang di bawakan, 
+datang dan saksikan !!',
                 'sections' => [
                   [
                     'heading' => 'Aktivitas mencakup:',
