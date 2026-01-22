@@ -44,7 +44,7 @@ Wellnest Festival 2026
               ],
             ],
             [
-              'title' => 'Special performance (Adrian Khalif)',
+              'title' => 'SPECIAL PERFORMANCE<br>ADRIAN KHALIF',
               'image' => 'activity1.png',
               'is_free' => true,
               'cta_label' => 'Free',
@@ -196,7 +196,7 @@ Wellnest Festival 2026
               <div class="card-body-flex px-4 pt-3 pb-3">
 
                 <h6 class="fw-bold text-center mb-3" style="color:#36AFB2;">
-                  {{ strtoupper($item['title']) }}
+                 {!! $item['title'] !!}
                 </h6>
 
                 <!-- BUTTON PALING BAWAH -->
@@ -299,7 +299,7 @@ Wellnest Festival 2026
               ],
             ],
             [
-              'title' => 'TAMPIL MAKSIMAL DI TAHUN BARU',
+              'title' => 'SEHAT ITU PILIHAN: MENJADI KONSUMEN PINTAR',
               'image' => 'talkshow3.png',
               'is_free' => true,
               'cta_label' => 'Free',
@@ -336,12 +336,11 @@ Wellnest Festival 2026
               'cta_label' => 'Free',
               'cta_url' => null, // kalau free bisa null
                'speakers' => [
-                'MIZONE BRAND REPRESENTATIVE',
                 'BRIAN BILDT – FOUNDER & PRESIDENT OF PRIMA FIT GROUP MEDICAL EXPERT',
               ],
              'speaker_image' => 'talkshow7.png',
               'content' => [
-                'intro' => 'Sesi talkshow yang membahas cara menjaga kebugaran tubuh agar tetap kuat dan produktif di tahun baru. Bersama Brian Bildt (Prima Fit Life Coach) , Medical expert, dan representatif dari Mizone, audiens mendapatkan panduan praktis tentang latihan fisik, pencegahan cedera, dan kebiasaan sehat sebagai resolusi berkelanjutan.',
+                'intro' => 'Sesi talkshow yang membahas cara menjaga kebugaran tubuh agar tetap kuat dan produktif di tahun baru. Bersama Brian Bildt (Prima Fit Life Coach) , Medical expert, audiens mendapatkan panduan praktis tentang latihan fisik, pencegahan cedera, dan kebiasaan sehat sebagai resolusi berkelanjutan.',
               ],
             ],
           ] as $index => $item)
