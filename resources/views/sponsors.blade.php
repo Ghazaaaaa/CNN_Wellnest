@@ -44,12 +44,8 @@ document.addEventListener("DOMContentLoaded", function () {
   <div class="container">
 
     <h4 class="fw-bold" style="color:#36AFB2; font-size:2rem;">
-      Official Sponsor
+       Partner By
     </h4>
-    <p class="fw-bold mb-4" style="color:#36AFB2; font-size:24px;">
-      Partner By
-    </p>
-
     <!-- SWIPER -->
     <div class="swiper sponsorSwiper">
         <div class="swiper-wrapper">
@@ -71,13 +67,25 @@ document.addEventListener("DOMContentLoaded", function () {
           </div>
 
           <div class="swiper-slide sponsor-box">
+            <img src="{{ asset('images/sponsor/physiofix-logo.png') }}" class="sponsor-img sponsor-md">
+          </div>
+
+          <div class="swiper-slide sponsor-box">
+            <img src="{{ asset('images/sponsor/coca-logo.png') }}" class="sponsor-img sponsor-sm">
+          </div>
+
+          
+          <div class="swiper-slide sponsor-box">
+            <img src="{{ asset('images/sponsor/betsaidha-logo.png') }}" class="sponsor-img sponsor-sm">
+          </div>
+          
+          <div class="swiper-slide sponsor-box">
             <img src="{{ asset('images/sponsor/sidomuncul-logo.png') }}" class="sponsor-img sponsor-md">
           </div>
 
           <div class="swiper-slide sponsor-box">
-            <img src="{{ asset('images/sponsor/betsaidha-logo.png') }}" class="sponsor-img sponsor-md">
+            <img src="{{ asset('images/sponsor/SQDome-black-logo.jpeg') }}" class="sponsor-img sponsor-md">
           </div>
-
         </div>
       </div>
 
