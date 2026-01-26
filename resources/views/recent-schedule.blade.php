@@ -241,13 +241,13 @@
 
         <!-- SCROLL AREA -->
         <div
-          class="hide-scrollbar scroll-content"
+          class="hide-scrollbar scroll-content px-3"
           id="scrollDay1"
           style="
             height: 55vh;
             overflow-y: auto;
             overflow-x: hidden;
-            padding-right: 8px;
+            /* padding-right: 8px; */
             -webkit-overflow-scrolling: touch;
           "
         >
