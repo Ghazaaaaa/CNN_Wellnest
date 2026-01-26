@@ -58,7 +58,7 @@
   }
 
   .time-col .text-nowrap {
-    white-space: normal !important;
+    /* white-space: normal !important; */
     line-height: 1.3;
   }
 }
@@ -161,6 +161,9 @@
 
     /* Mobile */
     @media (max-width: 576px) {
+      .tab-content{
+        padding: auto 10px;
+        }
       .time-col {
         min-width: 55px;
         white-space: normal;   /* ⬅️ BOLEH TURUN BARIS */
@@ -265,8 +268,8 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col text-end text-muted small">
                 <div class="fw-bold text-dark mb-3">Time Day 1</div>
-                <div class="d-flex align-items-center justify-content-end" style="min-height: 100px;">
-                  <span>11.00 - 11.45</span>
+                <div class="d-flex align-items-center justify-content-center" style="min-height: 100px;">
+                  <span class="text-nowrap">11.00 - 11.45</sp>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -285,9 +288,9 @@
             </div>
             <!-- BREAK -->
             <div class="row mb-4">
-              <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
+              <div class="col-3 col-sm-2 time-col d-flex align-items-end text-end text-muted small">
                 <div class="w-100">
-                  <div>11.30 - 14.30</div>
+                  <div class="text-nowrap">11.30 - 14.30</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -304,7 +307,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>14.30 - 15.15</div>
+                  <div class="text-nowrap">14.30 - 15.15</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -325,7 +328,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>15.15 - 16.00</div>
+                  <div class="text-nowrap">15.15 - 16.00</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -345,7 +348,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100 text-wrap">
-                  <div>16.00 - Onwards</div>
+                  <div class="text-wrap">16.00 - Onwards</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -370,7 +373,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>11.00 - 13.00</div>
+                  <div class="text-nowrap">11.00 - 13.00</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -387,7 +390,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>13.00 - 13.45</div>
+                  <div class="text-nowrap">13.00 - 13.45</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -410,7 +413,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>13.45 - 14.30</div>
+                  <div class="text-nowrap">13.45 - 14.30</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -426,7 +429,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>14.30 - 15.15</div>
+                  <div class="text-nowrap">14.30 - 15.15</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -446,7 +449,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>15.15 - 16.00</div>
+                  <div class="text-nowrap">15.15 - 16.00</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -462,7 +465,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100 text-wrap">
-                  <div>12.00 - Onwards</div>
+                  <div>16.00 - Onwards</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -510,7 +513,7 @@
             -webkit-overflow-scrolling: touch;
           "
         >
-          <div class="container-fluid px-0">
+          <div class="container-fluid px-3">
 
             <!-- Label -->
             <div class="d-flex flex-column justify-content-center align-items-center mb-4">
@@ -527,7 +530,7 @@
               <div class="col-3 col-sm-2 time-col text-end text-muted small">
                 <div class="fw-bold text-dark mb-3">Time Day 1</div>
                 <div class="d-flex align-items-center justify-content-end" style="min-height: 40px;">
-                  <span>9.00 - 11.00</span>
+                  <span class="text-nowrap me-1">9.00 - 11.00</span>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -544,7 +547,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>11.00 - 12.00</div>
+                  <div class="text-nowrap">11.00 - 12.00</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -561,7 +564,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>12.00 - 14.30</div>
+                  <div class="text-nowrap">12.00 - 14.30</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -578,7 +581,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>14.30 - 16.00</div>
+                  <div class="text-nowrap">14.30 - 16.00</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -595,7 +598,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>16.00 - 18.30</div>
+                  <div class="text-nowrap">16.00 - 18.30</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -612,7 +615,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>18.30 - 18.45</div>
+                  <div class="text-nowrap">18.30 - 18.45</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -637,7 +640,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>09.00 - 11.30</div>
+                  <div class="text-nowrap me-1">09.00 - 11.30</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -654,7 +657,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div>11.30 - 12.00</div>
+                  <div class="text-nowrap">11.30 - 12.00</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -671,7 +674,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100 d-flex">
-                  <div>12.00 - Onwards</div>
+                  <div class="me-1">12.00 - Onwards</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
