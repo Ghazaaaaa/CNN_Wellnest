@@ -549,7 +549,9 @@
               <div class="col-3 col-sm-2 time-col text-end text-muted small">
                 <div class="fw-bold text-dark mb-3">Time Day 1</div>
                 <div class="d-flex align-items-center justify-content-end" style="min-height: 40px;">
-                  <span class="text-nowrap me-1">9.00 - 11.00</span>
+                <div class="w-100">
+                  <div class="text-nowrap">09.00 - 11.00</div>
+                </div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
@@ -659,7 +661,7 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div class="text-nowrap me-1">09.00 - 11.30</div>
+                  <div class="text-nowrap">09.00 - 11.30</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
