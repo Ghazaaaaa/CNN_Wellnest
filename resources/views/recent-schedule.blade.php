@@ -34,6 +34,14 @@
   position: relative;
 }
 
+.scroll-content1 {
+  position: relative;
+}
+
+.scroll-content1 .container-fluid {
+  position: relative;
+}
+
 @media (max-width: 576px) {
   .scroll-content .container-fluid::before {
     content: '';
@@ -44,6 +52,17 @@
     width: 2px;
     background: #d0d0d0;
     z-index: 0;
+  }
+  .scroll-content1 .container-fluid::before {
+    content: '';
+    position: absolute;
+    left: calc(25% + 3px);
+    top: 210px;
+    height: calc(100% - 200px);
+    width: 2px;
+    background: #d0d0d0;
+    z-index: 0;
+    margin-left:6px;
   }
 }
 
@@ -290,12 +309,12 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-end text-end text-muted small">
                 <div class="w-100">
-                  <div class="text-nowrap">11.30 - 14.30</div>
+                  <div class="text-nowrap mb-4">11.45 - 14.30</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
-                  <div class="card-body py-4 px-4">
+                  <div class="card-body py-4px-4">
                     <p class="mb-0 fw-medium">
                       Istirahat / Games
                     </p>
@@ -503,7 +522,7 @@
         </div>
         <!-- SCROLL AREA -->
         <div
-          class="hide-scrollbar scroll-content"
+          class="hide-scrollbar scroll-content1"
           id="scrollDay2"
           style="
             height: 55vh;
