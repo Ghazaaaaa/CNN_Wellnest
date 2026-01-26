@@ -160,26 +160,6 @@ Wellnest Festival 2026
                 ],
               ],
             ],
-            [
-              'title' => 'PULL UP, PUSH UP, AND PLANK CHALLENGE',
-              'image' => 'activity7.png',
-              'is_free' => true,
-              'cta_label' => 'Free',
-              'cta_url' => null, // kalau free bisa null
-              'content' => [
-                'intro' => 'Pull Up, Push Up, & Plank Challenge adalah zona aktivitas fisik berbasis bodyweight yang menghadirkan tantangan sederhana namun kompetitif, dirancang untuk menguji kekuatan inti, daya tahan, dan konsistensi gerak. Dengan format challenge singkat dan panduan instruktur, aktivitas ini bersifat inklusif, scalable untuk berbagai level, dan mudah diikuti— menjadikannya magnet engagement sekaligus content engine melalui momen kompetisi ringan dan community participation.',
-                'sections' => [
-                  [
-                    'heading' => '',
-                    'bullets' => [],
-                  ],
-                  [
-                    'heading' => '',
-                    'bullets' => [],
-                  ],
-                ],
-              ],
-            ],
           ] as $index => $item)
 
           <!-- CARD -->
@@ -218,7 +198,7 @@ Wellnest Festival 2026
                   onclick="closeModal('activityModal{{ $index }}')">✕</button>
 
                   <h5 class="text-center fw-bold" style="color:#36AFB2;">
-                    {{ $item['title'] }}
+                     {!! $item['title'] !!}
                   </h5>
 
                 <p style="line-height:1.8;text-align:justify;">
