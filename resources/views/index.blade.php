@@ -24,7 +24,7 @@ Wellnest Festival 2026
 
           @foreach ([
             [
-              'title' => 'HYROX WITH LIFE COACH',
+              'title' => 'HYROX MINI SIMULATION WITH PRIMAFIT ',
               'image' => 'activity2.png',
               'is_free' => false,
               'cta_label' => 'Buy Ticket',
@@ -249,24 +249,10 @@ Wellnest Festival 2026
 
           @foreach ([
             [
-              'title' => 'GENERASI SEHAT, MASA DEPAN HEBAT',
-              'image' => 'talkshow1.png',
-              'is_free' => true,
-              'cta_label' => 'Free',
-              'cta_url' => null, // kalau free bisa null
-              'speakers' => [
-                'BUDI GUNADI SADIKIN, MENTERI KESEHATAN INDONESIA',
-                'AJENG KAMARATIH, INFLUENCER & HYROX ATHLETE',
-              ],
-              'speaker_image' => 'talkshow1.2.png',
-              'content' => [
-                'intro' => 'Talkshow yang menekankan pentingnya membangun fondasi kesehatan anak sebagai bagian dari kesehatan menyeluruh dan investasi jangka panjang. Bersama Ajeng kamaratih, influencer & hyrox athlete , Budi Gunadi Sadikin, Menteri kesehatan indonesia, dan brand representative dan dengan dengan dukungan Program Cek Kesehatan Gratis Kemenkes, sesi ini membahas peran keluarga dalam membentuk kebiasaan hidup sehat sejak dini untuk menumbuhkan generasi yang kuat dan berdaya.',
-              ],
-            ],
-            [
               'title' => 'GIZI ANAK UNTUK MASA DEPAN',
               'image' => 'talkshow2.png',
               'is_free' => true,
+               'show_more' => true,  
               'cta_label' => 'Free',
               'cta_url' => null, // kalau free bisa null
               'speakers' => [
@@ -282,6 +268,7 @@ Wellnest Festival 2026
               'title' => 'SEHAT ITU PILIHAN: MENJADI KONSUMEN PINTAR',
               'image' => 'talkshow3.png',
               'is_free' => true,
+               'show_more' => true,  
               'cta_label' => 'Free',
               'cta_url' => null, // kalau free bisa null
               'speakers' => [
@@ -294,9 +281,24 @@ Wellnest Festival 2026
               ],
             ],
             [
+              'title' => 'CLOSING REMARK BY BUDI GUNADI SADIKIN, MENTERI KESEHATAN INDONESIA',
+              'image' => 'talkshow1.png',
+              'is_free' => true,
+               'show_more' => false,  
+              'cta_label' => 'Free',
+              'cta_url' => null, // kalau free bisa null
+              'speakers' => [
+              ],
+              'speaker_image' => 'talkshow1.2.png',
+              'content' => [
+                'intro' => '',
+              ],
+            ],
+            [
               'title' => 'JANTUNG SEHAT, KELUARGA BAHAGIA',
               'image' => 'talkshow8.png',
               'is_free' => true,
+               'show_more' => true,  
               'cta_label' => 'Free',
               'cta_url' => null, // kalau free bisa null
                'speakers' => [
@@ -313,6 +315,7 @@ Wellnest Festival 2026
               'title' => 'HEALTHY HABIT, HEALTHY LIFE',
               'image' => 'talkshow7.png',
               'is_free' => true,
+               'show_more' => true,  
               'cta_label' => 'Free',
               'cta_url' => null, // kalau free bisa null
                'speakers' => [
@@ -347,14 +350,16 @@ Wellnest Festival 2026
 
               <!-- SELENGKAPNYA (KANAN) -->
               <div class="d-flex justify-content-end">
-                <button
+                @if(!empty($item['show_more']) && $item['show_more'])
+                  <button
                   type="button"
                   class="btn p-0 activity-more"
                   style="color:#FFFFFF !important; font-size:12px; font-weight:600;"
                   data-bs-toggle="modal"
                   data-bs-target="#talkshowModal{{ $index }}">
                   More
-                </button>
+                 </button>
+                @endif
               </div>
             </div>
           </div>

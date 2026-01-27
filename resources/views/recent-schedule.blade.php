@@ -475,6 +475,22 @@
                 </div>
               </div>
             </div>
+            <div class="row mb-4">
+              <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
+                <div class="w-100 text-wrap">
+                  <div>19.00 - Onwards</div>
+                </div>
+              </div>
+              <div class="col-9 col-sm-9">
+                <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
+                  <div class="card-body py-4 px-4">
+                    <p class="mb-0 fw-medium">
+                      Performance: ADRIAN KHALIF
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
         <!-- Bottom Scroll Indicator -->
@@ -684,6 +700,7 @@
                 </div>
               </div>
             </div>
+
           </div>
         </div>
 
