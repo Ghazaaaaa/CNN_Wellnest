@@ -249,7 +249,7 @@ Wellnest Festival 2026
 
           @foreach ([
             [
-              'title' => 'GIZI ANAK UNTUK MASA DEPAN',
+              'title' => 'GIZI ANAK UNTUK <br> MASA DEPAN',
               'image' => 'talkshow2.png',
               'is_free' => true,
                'show_more' => true,  
@@ -295,24 +295,23 @@ Wellnest Festival 2026
               ],
             ],
             [
-              'title' => 'JANTUNG SEHAT, KELUARGA BAHAGIA',
+              'title' => 'METABOLIC LONGEVITY & KESEHATAN VASKULAR: INVESTASI KESEHATAN UNTUK ACTIVE PROFESSIONAL',
               'image' => 'talkshow8.png',
               'is_free' => true,
                'show_more' => true,  
               'cta_label' => 'Free',
               'cta_url' => null, // kalau free bisa null
                'speakers' => [
-                'BETHSAIDA HOSPITAL',
-                'DOKTER SPESIALIS JANTUNG DAN PEMBULUH',
-                'DARAH BETHSAIDA HOSPITAL',
+                'DR. FEBBY ASTARI, MD, IFMCP/ DOKTER AHLI FUNCTIONAL MEDICINE',
+                'DR. SENDI KURNIA T, SP.BVE/ DOKTER SPESIALIS BEDAH VASKULAR',
               ],
              'speaker_image' => 'talkshow8.2.png',
               'content' => [
-                'intro' => 'Sesi talkshow yang membahas pentingnya menjaga kesehatan jantung sebagai fondasi kualitas hidup keluarga. Talkshow ini mengulas peran pencegahan dini, gaya hidup sehat, serta kesadaran terhadap risiko penyakit jantung dalam konteks kehidupan modern keluarga urban. Audiens akan mendapatkan pemahaman praktis mengenai kesehatan jantung yang aplikatif, berbasis medis, dan relevan untuk seluruh anggota keluarga—mulai dari orang tua hingga anak.',
+                'intro' => 'Sesi talkshow yang mengulas metabolic longevity dan kesehatan vaskular sebagai investasi strategis bagi active professional. Diskusi berfokus pada pencegahan dini, optimalisasi metabolisme, serta peran gaya hidup dan manajemen risiko kardiovaskular untuk menjaga performa, produktivitas, dan kualitas hidup jangka panjang di tengah tuntutan kehidupan urban modern.',
               ],
             ],
             [
-              'title' => 'HEALTHY HABIT, HEALTHY LIFE',
+              'title' => 'HEALTHY HABIT, <br> HEALTHY LIFE',
               'image' => 'talkshow7.png',
               'is_free' => true,
                'show_more' => true,  
@@ -622,7 +621,7 @@ function closeModal(id) {
 }
 
 .title-limit {
-  max-width: 220px;   /* atur sesuai kebutuhan */
+  max-width: 250px;   /* atur sesuai kebutuhan */
   margin: 0 auto;     /* supaya tetap center */
 }
 

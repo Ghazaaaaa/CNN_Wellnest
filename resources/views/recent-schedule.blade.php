@@ -333,11 +333,11 @@
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Talkshow 2 – Sehat Itu Pilihan: Menjadi Konsumen Pintar
+                      Talkshow 2 - Sehat Itu Pilihan: Menjadi Konsumen Pintar
                       <br>
                       <span class="ms-2">• Taruna Ikrar, kepala BPOM</span>
                       <br>
-                      <span class="ms-2">• Sidomuncul Natural Representative</span>
+                      <span class="ms-2">• dr Rianti Maharani, M.Si,FINEM,AIFO-K/ Dokter Ahli Herbal Medik</span>
                     </p>
                   </div>
                 </div>
@@ -354,11 +354,11 @@
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Talkshow 3 – Jantung Sehat, Keluarga Bahagia
+                      Talkshow 3 - Metabolic Longevity & Kesehatan Vaskular: Investasi Kesehatan untuk Active Professional
                       <br>
-                      <span class="ms-2">• Bethsaida Hospital representatif</span>
+                      <span class="ms-2">• dr. Febby Astari, MD, IFMCP/ Dokter Ahli Functional Medicine</span>
                       <br>
-                      <span class="ms-2">• Dokter Spesialis Jantung dan Pembuluh Darah Bethsaida Hospital</span>
+                      <span class="ms-2">• dr. Sendi Kurnia T, Sp.BVE/ Dokter Spesialis Bedah Vaskular</span>
                     </p>
                   </div>
                 </div>
@@ -409,42 +409,20 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
-                  <div class="text-nowrap">13.00 - 13.45</div>
+                  <div class="text-nowrap">13.00 - 14.30</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Talkshow 1 – Generasi Sehat, Masa Depan Hebat
-                      <br>
-                      <span class="ms-2">• Budi Gunadi Sadikin, Menteri kesehatan indonesia</span>
-                      <br>
-                      <span class="ms-2">• Brand representative</span>
-                      <br>
-                      <span class="ms-2">• Aktris & Influencer</span>
+                      Booth Activation & Games
                     </p>
                   </div>
                 </div>
               </div>
             </div>
             <!-- ITEM -->
-            <div class="row mb-4">
-              <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
-                <div class="w-100">
-                  <div class="text-nowrap">13.45 - 14.30</div>
-                </div>
-              </div>
-              <div class="col-9 col-sm-9">
-                <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
-                  <div class="card-body py-4 px-4">
-                    <p class="mb-0 fw-medium">
-                      Istirahat / Games
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100">
@@ -455,11 +433,11 @@
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Talkshow 2 – Healthy Habit, Healthy Life
+                      Talkshow – Healthy Habit, Healthy Life
                       <br>
-                      <span class="ms-2">• Brian Bildt - Founder & President of Prima Fit Group</span>
+                      <span class="ms-2">• dr. Febby Astari, MD, IFMCP/ Dokter Ahli Functional Medicine</span>
                       <br>
-                      <span class="ms-2">• Medical Specialist</span>
+                      <span class="ms-2">• dr. Sendi Kurnia T, Sp.BVE/ Dokter Spesialis Bedah Vaskular</span>
                     </p>
                   </div>
                 </div>
@@ -483,15 +461,15 @@
             </div>
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
-                <div class="w-100 text-wrap">
-                  <div>16.00 - Onwards</div>
+                <div class="w-100">
+                  <div class="text-nowrap">17.30 - 18.00</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Persiapan Konser / Games
+                      Closing Remarks: Menteri Kesehatan RI, Budi Gunadi Sadikin
                     </p>
                   </div>
                 </div>
@@ -500,14 +478,14 @@
             <div class="row mb-4">
               <div class="col-3 col-sm-2 time-col d-flex align-items-center text-end text-muted small">
                 <div class="w-100 text-wrap">
-                  <div>19.00 - Onwards</div>
+                  <div>19.00 - 20.00</div>
                 </div>
               </div>
               <div class="col-9 col-sm-9">
                 <div class="card border-0 text-white shadow-lg" style="background:#36AFB2; border-radius: 14px;">
                   <div class="card-body py-4 px-4">
                     <p class="mb-0 fw-medium">
-                      Performance: ADRIAN KHALIF
+                      Guest Star Performance Adrian Khalif
                     </p>
                   </div>
                 </div>
@@ -525,7 +503,8 @@
         </div>
       </div>
     </div>
-    <!-- DAY 2 -->
+
+    <!-- Ground Floor -->
     <div class="tab-pane fade" id="day2">
       <div style="position: relative;">
         <!-- Top Scroll Indicator -->
