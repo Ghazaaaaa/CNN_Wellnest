@@ -281,7 +281,7 @@ Wellnest Festival 2026
               ],
             ],
             [
-              'title' => 'CLOSING REMARK BY BUDI GUNADI SADIKIN, MENTERI KESEHATAN INDONESIA',
+              'title' => 'CLOSING REMARK BY: <br> BUDI GUNAWAN SADIKIN MENTERI KESEHATAN',
               'image' => 'talkshow1.png',
               'is_free' => true,
                'show_more' => false,  
@@ -339,7 +339,7 @@ Wellnest Festival 2026
 
             <div class="px-4 pb-4 card-body-flex pt-3 ">
               <h6 class="fw-bold mt-2 text-center title-limit" style="color:#FFFFFF;">
-                {{ strtoupper($item['title']) }}
+               {!! $item['title'] !!}
               </h6>
 
               <!-- DESKRIPSI -->
